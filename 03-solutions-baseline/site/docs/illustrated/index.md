@@ -70,7 +70,8 @@ The atlas traces this arc:
 | Plate (Life Systems) | Creation: Life Systems - Creation Kinds | Candidate published here; review gates pending |
 | Plate (Life Systems) | Creation: Life Systems - Time Is Not a Mechanism | Candidate published here; review gates pending |
 | Plate (Fall and Covenant) | Creation, Fall, and Redemption - The Fall and the Lapsarian Covenant | Candidate published here; review gates pending |
-| Plate (Day 4) | Creation: The Six Days - Day Four, The Heavens Appointed | Candidate published here; review gates pending |
+| Plate (Day 4) | Creation: The Six Days - Day Four, The Lights in the Heavens | Candidate published here; review gates pending |
+| Plate (Day 4, companion) | Creation: The Six Days - The Mechanism of the Deployed Cosmos | Candidate published here; review gates pending |
 | Archive | First Concepts (cover mock, Spread 001, portrait day plates I, IV, VI) | Archived 13 November 2026 |
 
 ## From this site to the book

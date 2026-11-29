@@ -44,6 +44,14 @@ The canonical Day Three plate: the waters gathered, the dry land appearing, and 
 The canonical Day Four plate: the lights set in the heavens to distinguish day from night and to function as timekeepers, marking signs, seasons, days, and years. The asynchronous deployment model, which the earlier Day Four plate carried as a titled element, stands in the canonical set as its own plate, The Mechanism of the Deployed Cosmos, immediately below.
 
 
+## Day 4 (companion): The Mechanism of the Deployed Cosmos
+
+![Day Four - The Mechanism of the Deployed Cosmos: one creative act in two frames of reference, Earth's frame and the cosmic frame](assets/021-day-4-the-mechanism-of-the-deployed-cosmos-landscape.png)
+
+*Canonical plate (record [BWM-IL-021](https://github.com/jdlongmire/biblical-worldmodel/blob/main/bwm-illustrated/illustrated-plates/021-day-4-the-mechanism-of-the-deployed-cosmos-landscape.md)) - Genesis 1:14-19; Isaiah 42:5.*
+
+The companion plate to Day Four carries the author's asynchronous deployment model on its own: one creative act read in two frames of reference, Earth's frame at about twenty-four hours and the cosmic frame at billions of years, synchronised at the source. Its distinctions are the model's own: deployment, not delay; design, not distance. The model is the author's Designed Functional Maturity hypothesis, and its status is recorded as such in the plate's record.
+
 !!! note "Status of these plates"
     Concept plates at web resolution, with review gates pending; not print-ready. The day plates are the author's canonical set, adopted 28 November 2026; each plate's record carries its audit, provenance, and any disclosures. Earlier generations remain in the repository's history and in the plates' records.
 
