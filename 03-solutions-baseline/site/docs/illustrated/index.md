@@ -74,6 +74,7 @@ The atlas traces this arc:
 | Plate (Day 4, companion) | Creation: The Six Days - The Mechanism of the Deployed Cosmos | Candidate published here; review gates pending |
 | Plate (Day 5) | Creation: The Six Days - Day Five, Life in the Waters and Skies | Candidate published here; review gates pending |
 | Plate (Day 6) | Creation: The Six Days - Day Six, Land Life and Humanity | Candidate published here; review gates pending |
+| Plate (Day 6, companion) | Creation: The Six Days - Day Six, The Creation of Humanity (Genesis 2) | Candidate published here; review gates pending |
 | Plate (Day 7) | Creation: The Six Days - Day Seven, The Day of Rest | Candidate published here; review gates pending |
 | Archive | First Concepts (cover mock, Spread 001, portrait day plates I, IV, VI) | Archived 13 November 2026 |
 
