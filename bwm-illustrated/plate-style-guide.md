@@ -6,7 +6,7 @@
 
 JD adopted the guide's visual direction and editorial governance on 2026-11-13, with two amendments that govern wherever the source text differs:
 
-- **Amendment A - format.** The production page is a **landscape page, 12 x 9 in** (JD's trim ruling of 2026-11-13), not the portrait page the source text assumes. The guide's composition rules apply transposed to the landscape page: the dominant illustration is composed for the landscape field, the chronology runs as a horizontal strip, and the small compartments sit in a bottom band. Individual page plates are the production format; two-page spreads were the first published iteration and are not the production unit.
+- **Amendment A - format.** The production page is a **landscape page, 14 x 11 in** (JD's revised trim ruling of 2026-11-29; supersedes 12 x 9), not the portrait page the source text assumes. The guide's composition rules apply transposed to the landscape page: the dominant illustration is composed for the landscape field, the chronology runs as a horizontal strip, and the small compartments sit in a bottom band. Individual page plates are the production format; two-page spreads were the first published iteration and are not the production unit.
 - **Amendment B - numbering.** **No plate number appears on the plate** (JD's ruling of 2026-11-13). The running header carries the series line and the precise biblical reference, without a numeral. Numbering lives in the companion record, the plate register, and captions.
 
 ## 2. Visual language
@@ -55,9 +55,13 @@ JD approved the second dinosaur background correction as the color acceptance re
 
 - Fixed page material: neutral antique ivory, subtle beige aging and foxing; eliminate yellow-gold and orange casts. Banners and panel backgrounds share the same paper family.
 - Fine dark sepia ink and restrained ornamentation; no metallic gold, glossy rendering or saturated yellow borders. Preserve muted hand-tinted watercolor, with subject-specific illustration colors.
-- Keep 12 x 9 landscape format, approved text, citations, composition, artwork, dimensions and linework. No internal references or plate numbers on the face.
+- Keep approved landscape composition, approved text, citations, composition, artwork, dimensions and linework. No internal references or plate numbers on the face.
 - Prefer deterministic masked color correction on existing raster proofs; isolate paper and ornaments from illustrations and protect glyphs. Never regenerate text merely to change paper color. The approved second candidate was generatively edited and is accepted for color, not certified for exact content fidelity.
 - Stage corrected copies in the owner's Plate-Background-Fix folder; retain originals and prior candidates. Inventory sources, record transformations and compare each result to its source at native resolution. Verify text character by character, citations, artwork and layout; reject any unintended changes. Confirm visual color match and obtain owner acceptance before replacement. Production masters remain subject to section 5.
 - Cover and frontispiece require separate assessment; do not assume they need correction.
+
+## 8. Print production
+
+The [print-production specification](print-production-specification.md) governs 14 x 11 trim masters, vendor-specific bleed and cover templates, PNG normalization, PDF compilation and proof acceptance. Preserve canonical source artwork separately.
 
 Human-Curated, AI-Enabled (HCAE)
