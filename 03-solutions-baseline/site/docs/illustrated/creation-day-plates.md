@@ -52,6 +52,14 @@ The canonical Day Four plate: the lights set in the heavens to distinguish day f
 
 The companion plate to Day Four carries the author's asynchronous deployment model on its own: one creative act read in two frames of reference, Earth's frame at about twenty-four hours and the cosmic frame at billions of years, synchronised at the source. Its distinctions are the model's own: deployment, not delay; design, not distance. The model is the author's Designed Functional Maturity hypothesis, and its status is recorded as such in the plate's record.
 
+## Day 5: Life in the Waters and Skies
+
+![Day Five - Life in the Waters and Skies: a breaching whale, dolphins, turtles, fish, and birds over and under a sunrise sea](assets/014-day-5-sea-life-and-birds-landscape.png)
+
+*Canonical plate (record [BWM-IL-014](https://github.com/jdlongmire/biblical-worldmodel/blob/main/bwm-illustrated/illustrated-plates/014-day-5-sea-life-and-birds-landscape.md)) - Genesis 1:20-23.*
+
+The canonical Day Five plate: the waters abound with living creatures and birds fly above the earth across the expanse, each according to its kind, under the first blessing. Its timeline runs from the waters prepared on Day Two, through the aquatic life and the birds created, to the abundant, ordered life of the blessing.
+
 ## Day 6: Land Life and Humanity
 
 ![Day Six - Land Life and Humanity: Adam and Eve in the stocked garden, with the land animals according to their kinds](assets/013-day-6-land-animals-and-mankind-landscape.png)
