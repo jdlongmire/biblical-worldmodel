@@ -86,7 +86,6 @@ The atlas traces this arc:
 | Plate (Day 5) | [Creation: The Six Days - Day Five, Life in the Waters and Skies](creation-day-plates.md#day-5-life-in-the-waters-and-skies) | Candidate published here; review gates pending |
 | Plate (Day 6) | [Creation: The Six Days - Day Six, Land Life and Humanity](creation-day-plates.md#day-6-land-life-and-humanity) | Candidate published here; review gates pending |
 | Plate (Day 6, companion) | [Creation: The Six Days - Day Six, The Creation of Humanity (Genesis 2)](creation-day-plates.md#day-6-companion-the-creation-of-humanity-genesis-2) | Candidate published here; review gates pending |
-| Plate (Day 6, subject) | [Creation: The Six Days - Day Six, What About the Dinosaurs?](creation-day-plates.md#day-6-subject-what-about-the-dinosaurs) | Candidate published here; review gates pending |
 | Plate (Day 7) | [Creation: The Six Days - Day Seven, The Day of Rest](creation-day-plates.md#day-7-the-day-of-rest) | Candidate published here; review gates pending |
 | Plate (Framework) | [Creation: The Six Days - The Model of Designed Functional Maturity](creation-day-plates.md#the-framework-the-model-of-designed-functional-maturity) | Candidate published here; review gates pending |
 | Archive | [First Concepts (cover mock, Spread 001, portrait day plates I, IV, VI)](first-concepts.md) | Archived 13 November 2026 |
