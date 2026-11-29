@@ -17,15 +17,14 @@ The first day plates, in an earlier portrait concept format, are kept on the [Fi
 The canonical Day One plate. Its Key Scripture panel quotes Genesis 1:3-4; its timeline runs from the unformed and dark earth, through the command of light and the separation, to the order of the first day. God is the source of the first light, before any luminary exists, and the plate's ribbon line carries the bookend of the light itself: "God supplied the light as He will in redeemed Creation" - the first light and the light of the New Creation stand in one category, as the author's writing keeps it, without claiming a shared mechanism. No plate number appears on it, per the author's ruling. The plate it replaced, the first generation of the restarted production and that line's style benchmark, is preserved in the repository's history and in the plate's record.
 
 
-## Landscape candidate - Day 2: The Expanse
+## Day 2: The Expanse
 
-![Day Two - The Expanse: the vaulted expanse over the sea, the waters separated above and below](assets/008-day-2-the-expanse-landscape.jpg)
+![Day Two - The Expanse: the expanse over the global ocean, the waters above and the waters below](assets/008-day-2-the-expanse-landscape.png)
 
-*Landscape candidate (record [BWM-IL-008](https://github.com/jdlongmire/biblical-worldmodel/blob/main/bwm-illustrated/illustrated-plates/008-day-2-the-expanse-landscape.md)) - Genesis 1:6-8.*
+*Canonical plate (record [BWM-IL-008](https://github.com/jdlongmire/biblical-worldmodel/blob/main/bwm-illustrated/illustrated-plates/008-day-2-the-expanse-landscape.md)) - Genesis 1:6-8.*
 
-The second plate of the production line, on the Day One pattern: the account of the expanse, its key elements, the ordering of the second day, the structure of the expanse (waters above, Heaven, waters below), a Designed Functional Maturity panel, and an interpretive status panel. The theological panel carries the light arc forward: these heavens stand under the light God gave on Day One, before sun or moon, and the heaven of the renewed creation needs no sun (Rev. 21:23; 22:5). One line in its theological panel was garbled in the generation and was repaired from the preceding generation's rendering of the same line; an earlier repair attempt missed and was itself corrected, and the full history is disclosed in the plate's record.
+The canonical Day Two plate. Its scene is lettered in three bands - waters above, the expanse, waters below - and its timeline runs from the one unified body of waters, through the creation of the expanse, to the waters above and below. The plate it replaced, a generation of the restarted production with a disclosed two-stage line repair, is preserved in the repository's history and in the plate's record.
 
-> "Praise him, you highest heavens, and you waters above the heavens!" - Psalm 148:4 (ESV)
 
 ## Landscape candidate - Day 3: The Dry Land and the Seas
 
