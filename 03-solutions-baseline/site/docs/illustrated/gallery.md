@@ -10,6 +10,14 @@ Every plate published in the atlas so far, gathered on one page. Each plate belo
 
 *BWM-IL-007 - -. [On the landing page](index.md) - [Plate record](https://github.com/jdlongmire/biblical-worldmodel/blob/main/bwm-illustrated/illustrated-plates/007-cover-landscape.md)*
 
+## Front Plate
+
+### The Covenants of God
+
+![The Covenants of God](assets/018-the-covenants-of-god-landscape.jpg)
+
+*BWM-IL-018 - Heb. 13:20; Gen. 2:16-17; 3:15, 21; Ex. 24:8; Lk. 22:20. [On the landing page](index.md#front-plate-the-covenants-of-god) - [Plate record](https://github.com/jdlongmire/biblical-worldmodel/blob/main/bwm-illustrated/illustrated-plates/018-the-covenants-of-god-landscape.md)*
+
 ## The Six Days
 
 ### Day One: Light and Order

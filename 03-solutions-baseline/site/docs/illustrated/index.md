@@ -41,6 +41,14 @@ Where the plates stand so far:
   covenant plates gather here as the line grows.
 - The Flood, Nations, and The World to Come await their plates.
 
+## Front plate: The Covenants of God
+
+![The Covenants of God: one eternal covenant of grace, unfolded in time, from Eden to the New Covenant](assets/018-the-covenants-of-god-landscape.jpg)
+
+*Front plate (record [BWM-IL-018](https://github.com/jdlongmire/biblical-worldmodel/blob/main/bwm-illustrated/illustrated-plates/018-the-covenants-of-god-landscape.md)) - Hebrews 13:20.*
+
+The book's backbone on one plate: one eternal covenant of grace, purposed before time and unfolded through the covenants in time, Edenic, lapsarian, Noahian, Abrahamic, Mosaic, Davidic, and New, sealed by the Mediator's death. Its Interpretive Summary keeps the grades distinct: what Scripture states directly, what is theological inference, and what stands as proposed synthesis.
+
 ## Start reading
 
 - [Plate Gallery](gallery.md) - every published plate on one page, each linked to its place in the book and to its record.
@@ -64,6 +72,7 @@ The atlas traces this arc:
 | Item | Title | State |
 |---|---|---|
 | Cover | [The Biblical World Model](gallery.md#the-cover) | Candidate published here - canonical cover adopted 28 November 2026; review gates pending |
+| Front plate | [The Covenants of God](#front-plate-the-covenants-of-god) | Candidate published here; review gates pending |
 | Plate (Day 1) | [Creation: The Six Days - Day One, Light and Order](creation-day-plates.md#day-1-light-and-order) | Candidate published here; review gates pending |
 | Plate (Day 2) | [Creation: The Six Days - Day Two, The Expanse](creation-day-plates.md#day-2-the-expanse) | Candidate published here; review gates pending |
 | Plate (Day 3) | [Creation: The Six Days - Day Three, The Dry Land and the Seas](creation-day-plates.md#day-3-land-seas-and-vegetation) | Candidate published here; review gates pending |
