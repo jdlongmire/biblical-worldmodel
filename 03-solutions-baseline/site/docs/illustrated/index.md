@@ -76,6 +76,7 @@ The atlas traces this arc:
 | Plate (Day 6) | Creation: The Six Days - Day Six, Land Life and Humanity | Candidate published here; review gates pending |
 | Plate (Day 6, companion) | Creation: The Six Days - Day Six, The Creation of Humanity (Genesis 2) | Candidate published here; review gates pending |
 | Plate (Day 7) | Creation: The Six Days - Day Seven, The Day of Rest | Candidate published here; review gates pending |
+| Plate (Framework) | Creation: The Six Days - The Model of Designed Functional Maturity | Candidate published here; review gates pending |
 | Archive | First Concepts (cover mock, Spread 001, portrait day plates I, IV, VI) | Archived 13 November 2026 |
 
 ## From this site to the book

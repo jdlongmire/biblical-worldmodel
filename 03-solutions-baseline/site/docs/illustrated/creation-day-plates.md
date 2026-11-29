@@ -84,6 +84,13 @@ The companion plate to Day Six gives the day's close-up account: Genesis 1 is th
 
 The closing plate of the day line. Its Key Scripture panel quotes Genesis 2:3, and its timeline gathers the whole week, day by day, under the line "The Complete Creation Week". Day Seven had no plate in the earlier production; the canonical set completes the week.
 
+## The Framework: The Model of Designed Functional Maturity
+
+![The Model of Designed Functional Maturity: the framework plate of the day line, a mature creation panorama under the model's three phases](assets/016-model-of-dfm-landscape.jpg)
+
+*Plate supplied by the author (record [BWM-IL-016](https://github.com/jdlongmire/biblical-worldmodel/blob/main/bwm-illustrated/illustrated-plates/016-model-of-dfm-landscape.md)) - Genesis 1-2.*
+
+The framework plate of the day line. It presents Designed Functional Maturity as what it is, a model: a purposeful creation with cosmic readiness, operational function, and planned progression, resting on its stated biblical basis and keeping its distinctions plain (not a day-age model, and not millions of years of trial-and-error). Its Creation Sequence band gathers the six days of the plates above under the model's three phases. One stray garbled token in its Day 3 tile was erased with matched paper at the author's direction; the repair is disclosed in full in the plate's record.
 !!! note "Status of these plates"
     Concept plates at web resolution, with review gates pending; not print-ready. The day plates are the author's canonical set, adopted 28 November 2026; each plate's record carries its audit, provenance, and any disclosures. Earlier generations remain in the repository's history and in the plates' records.
 
