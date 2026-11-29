@@ -3,8 +3,8 @@ id: BWM-IL-023
 title: "What About the Dinosaurs? (landscape)"
 kind: plate
 series: "Life Systems"
-status: concept-prototype - first filing 2026-11-29; plate supplied by JD in his Drive folder 'BWM Illustrated' as the latest approved revision, incorporating both reptilian-kind terminology corrections; unreviewed, not print-ready
-version: 0.1
+status: concept-prototype - first filing 2026-11-29; plate supplied by JD in his Drive folder 'BWM Illustrated' as the latest approved revision, incorporating both reptilian-kind terminology corrections; unreviewed, not print-ready; background-color revision adopted 2026-11-29 (JD supply)
+version: 0.2
 date: 2026-11-29
 owner: "James (JD) Longmire"
 authority: "Genesis 1:24-25; 6:19-20; 7:2-3; 7:21-23 (ESV) as cited on the plate. Plate supplied and approved by JD; the revision of record was uploaded to the Drive folder on 2026-11-29."
@@ -13,8 +13,8 @@ scripture: "Genesis 1:24-25; 6:19-20; 7:2-3; 7:21-23 (ESV)"
 asset_file: 023-what-about-the-dinosaurs-landscape.png
 asset_format: PNG
 asset_dimensions_px: "1448 x 1086"
-asset_bytes: 3582400
-asset_sha256: 31b8cd79132e42625aba5dca23fda8f09b050d2ccdf99bca0da3ec85164b8e03
+asset_bytes: 3765598
+asset_sha256: 80d681152177c98e6903ef5461fa2297b0d0bcc2a070c405bb8a8ebfc3aa0a38
 provenance: "Supplied plate, filed verbatim. JD uploaded the plate to his Google Drive folder 'BWM Illustrated' as what-about-the-dinosaurs.png (3,582,400 bytes), identifying it as the latest approved revision, incorporating both reptilian-kind terminology corrections; downloaded and filed byte-identical. No repair, retouch, or alteration of any kind was applied by the filer."
 print_status: "Not print-ready. The plate is 1448 x 1086 px (4:3, the ruled 12 x 9 in landscape trim aspect) at about 120 dpi across the trim; a print master is a recomposition at 3600 x 2700 px with typeset lettering, not an upscale. Embedded lettering is part of the artwork."
 claim_status: "The biblical frame (class T): God created the land animals, including diverse reptiles, according to their kinds (Gen. 1:24-25); representatives of each created kind, including reptilian kinds, were brought onto the Ark (Gen. 6-7); the rest perished in the global Flood (Gen. 7:21-23), which brought widespread destruction on land, in the skies, and in the seas (Gen. 7-8). The hydrotectonic explanation (class M, the atlas's model, continuous with the Earth Systems plates and the DFM framework): a global catastrophic event, massive erosion, transport, and burial, and rapid sedimentation in land, marine, and transitional environments, producing the widespread and often well-preserved fossil record. The comparison panel states the conventional geological view in its own terms (millions of years of gradual change; fossils forming slowly over extended time). The key takeaway is the plate's summary: the dinosaurs were real, they lived within God's creation, and their fossils bear witness to a world that perished. This record is a filing instrument, not a review-gate pass."
@@ -46,6 +46,8 @@ Running head: "The Biblical World Model / Creation - Flood - Fossil Record" - no
 - **Key Takeaway:** "The dinosaurs were real, They lived within God's creation, and their fossils bear witness to a world that perished."
 
 ## Record notes
+
+- **Background-color revision (2026-11-29):** JD supplied a background-color revision of this plate in his Drive folder 'BWM Illustrated'. Pixel comparison against the previous canonical file confirms the same artwork with an improved background grade (mean absolute difference 13.2 of 255); no content or lettering change was found on audit. The revised file is adopted as the canonical asset (3765598 bytes, SHA-256 80d681152177c98e6903ef5461fa2297b0d0bcc2a070c405bb8a8ebfc3aa0a38); the previous canonical file stands in the Drive folder's archive subfolder and in this repository's history.
 
 - The plate joins the Life Systems line, alongside the Creation Kinds plate (BWM-IL-012), whose kinds framework its preservation account uses; its hydrotectonic panel is the same model carried by the Earth Systems plates.
 - At JD's direction (2026-11-29) the plate also stands on the Creation Day Plates page, after the Day Six companion plate, as the Day Six subject plate: the dinosaurs are Day Six land animals in its account.
