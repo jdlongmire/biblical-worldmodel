@@ -66,7 +66,15 @@ The canonical Day Five plate: the waters abound with living creatures and birds 
 
 *Canonical plate (record [BWM-IL-013](https://github.com/jdlongmire/biblical-worldmodel/blob/main/bwm-illustrated/illustrated-plates/013-day-6-land-animals-and-mankind-landscape.md)) - Genesis 1:24-31.*
 
-The canonical Day Six plate: the land animals according to their kinds, and man created in God's image, a mature, full human being, male and female. Its timeline carries the day in four vignettes, from the land animals created, through Adam created and Eve created, to the commission to multiply and steward. The Genesis 2 ordering of the day is treated at length by its companion plate, in preparation.
+The canonical Day Six plate: the land animals according to their kinds, and man created in God's image, a mature, full human being, male and female. Its timeline carries the day in four vignettes, from the land animals created, through Adam created and Eve created, to the commission to multiply and steward. The Genesis 2 ordering of the day is treated at length by its companion plate, immediately below.
+
+## Day 6 (companion): The Creation of Humanity, Genesis 2
+
+![Day Six - The Creation of Humanity: Adam and Eve in the garden, the close-up account of Genesis 2 across a single day](assets/015-day-6-genesis-2-formation-landscape.png)
+
+*Canonical plate (record [BWM-IL-015](https://github.com/jdlongmire/biblical-worldmodel/blob/main/bwm-illustrated/illustrated-plates/015-day-6-genesis-2-formation-landscape.md)) - Genesis 1:24-27; Genesis 2:4-25.*
+
+The companion plate to Day Six gives the day's close-up account: Genesis 1 is the day's summary and Genesis 2 its focused, sequential record, set out across a single ordinary terrestrial day, morning, mid-day, and evening, and then tile by tile through Genesis 2:5-25, from the setting to the marriage established. Its Integration panel states the reading the atlas holds: Genesis 2 is not a separate creation event, but an inspired close-up of Day Six. The plate is filed as supplied; two small lettering defects found on audit are recorded in its record.
 
 ## Day 7: The Day of Rest
 
