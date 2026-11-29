@@ -6,9 +6,9 @@ description: The Biblical World Model - An Illustrated Atlas of Creation, Histor
 
 **The Biblical World Model: An Illustrated Atlas of Creation, History, and Reality**
 
-![The cover of the restarted atlas - The Biblical World Model: An Illustrated Atlas of Creation, History, and Reality, with the six medallions of its arc](assets/007-cover-landscape.jpg)
+![The cover of the atlas - The Biblical World Model: A Christian Designist Perspective; the Earth ringed by the orbits of the planets, with galaxies at the corners](assets/007-cover-landscape.jpg)
 
-*The cover of the restarted atlas, the first filing of the new production. Record [BWM-IL-007](https://github.com/jdlongmire/biblical-worldmodel/blob/main/bwm-illustrated/illustrated-plates/007-cover-landscape.md). The first plate of the line, Day One - Light and Order ([BWM-IL-006](https://github.com/jdlongmire/biblical-worldmodel/blob/main/bwm-illustrated/illustrated-plates/006-day-1-light-and-order-landscape.md)), is on the day plates page.*
+*The cover of the atlas, adopted 28 November 2026 as the canonical cover. Record [BWM-IL-007](https://github.com/jdlongmire/biblical-worldmodel/blob/main/bwm-illustrated/illustrated-plates/007-cover-landscape.md). The first plate of the line, Day One - Light and Order ([BWM-IL-006](https://github.com/jdlongmire/biblical-worldmodel/blob/main/bwm-illustrated/illustrated-plates/006-day-1-light-and-order-landscape.md)), is on the day plates page.*
 
 This sub-site is the home of *BWM Illustrated*, a coffee-table book in the making. The book is built from individual landscape plates - a large hand-coloured plate, concise prose panels, Scripture references, and a statement of what the text states, what is inferred, and what remains a proposal - and this site is where each plate is first published.
 
@@ -16,7 +16,7 @@ This sub-site is the home of *BWM Illustrated*, a coffee-table book in the makin
     The atlas's first round of concept artwork (a cover mock, a two-page spread, and three portrait day plates) was archived on 13 November 2026 and production restarted from the beginning in the ruled format: 12 x 9 in landscape plates under the book's adopted style guide, no plate numbers on the artwork. The archived concepts are kept openly at [First Concepts (Archived)](first-concepts.md). Every production plate passes editorial review gates (Scripture checked, theological review, visual accuracy, print proof) before it counts as final.
 
 The plates of this atlas tell one story. The meta-narrative of
-Scripture runs in the six movements the cover names: Creation,
+Scripture runs in six movements: Creation,
 Humanity, The Flood, Nations, Redemption, and The World to Come.
 The covenant is the backbone of that story: purposed in eternity,
 instituted at the fall, and carried through history to its
@@ -49,7 +49,7 @@ Where the plates stand so far:
 
 ## The arc of the book
 
-The atlas traces the arc its cover names:
+The atlas traces this arc:
 
 - **Creation** - the world made ordered, functional, and good.
 - **Humanity** - man in the image of God, placed, tasked, and fallen.
@@ -62,7 +62,7 @@ The atlas traces the arc its cover names:
 
 | Item | Title | State |
 |---|---|---|
-| Cover | The Biblical World Model | Candidate published here - first filing of the restarted production |
+| Cover | The Biblical World Model | Candidate published here - canonical cover adopted 28 November 2026; review gates pending |
 | Plate (Day 1) | Creation: The Six Days - Day One, Light and Order | Candidate published here; review gates pending |
 | Plate (Day 2) | Creation: The Six Days - Day Two, The Expanse | Candidate published here; review gates pending |
 | Plate (Day 3) | Creation: The Six Days - Day Three, The Dry Land and the Seas | Candidate published here; review gates pending |
