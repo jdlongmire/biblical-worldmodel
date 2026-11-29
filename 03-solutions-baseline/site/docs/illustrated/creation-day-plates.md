@@ -76,6 +76,14 @@ The canonical Day Six plate: the land animals according to their kinds, and man 
 
 The companion plate to Day Six gives the day's close-up account: Genesis 1 is the day's summary and Genesis 2 its focused, sequential record, set out across a single ordinary terrestrial day, morning, mid-day, and evening, and then tile by tile through Genesis 2:5-25, from the setting to the marriage established. Its Integration panel states the reading the atlas holds: Genesis 2 is not a separate creation event, but an inspired close-up of Day Six. The plate is filed as supplied; two small lettering defects found on audit are recorded in its record.
 
+## Day 6 (subject): What About the Dinosaurs?
+
+![What About the Dinosaurs: real creatures of the creation week, kinds preserved on the Ark, the rest perished in the Flood, their fossils a record of judgment](assets/023-what-about-the-dinosaurs-landscape.png)
+
+*Plate supplied by the author (record [BWM-IL-023](https://github.com/jdlongmire/biblical-worldmodel/blob/main/bwm-illustrated/illustrated-plates/023-what-about-the-dinosaurs-landscape.md)) - Genesis 1:24-25; 6:19-20; 7:2-3; 7:21-23.*
+
+The dinosaurs belong to this day: land animals, created according to their kinds in the "very good" creation. This plate follows their account through the Flood, their kinds preserved on the Ark and the rest perished, to the fossil record their buried remains left behind, and sets the model's hydrotectonic explanation beside the conventional geological view. The plate also stands in the Life Systems line, where its preservation account runs on the kinds framework.
+
 ## Day 7: The Day of Rest
 
 ![Day Seven - The Day of Rest: Adam and Eve at rest under the tree, with the lion and the lamb, at the close of the creation week](assets/022-day-7-the-day-of-rest-landscape.png)
