@@ -43,6 +43,7 @@ Where the plates stand so far:
 
 ## Start reading
 
+- [Plate Gallery](gallery.md) - every published plate on one page, each linked to its place in the book and to its record.
 - [The Creation Day Plates](creation-day-plates.md) - the production line, beginning with Day One: Light and Order.
 - [First Concepts (Archived)](first-concepts.md) - the first round of concept artwork, kept as the record of how the book's visual language was worked out.
 - [Building the Book](building-the-book.md) - the production routes from this site to the printed book, and the gates each one requires.
@@ -62,23 +63,24 @@ The atlas traces this arc:
 
 | Item | Title | State |
 |---|---|---|
-| Cover | The Biblical World Model | Candidate published here - canonical cover adopted 28 November 2026; review gates pending |
-| Plate (Day 1) | Creation: The Six Days - Day One, Light and Order | Candidate published here; review gates pending |
-| Plate (Day 2) | Creation: The Six Days - Day Two, The Expanse | Candidate published here; review gates pending |
-| Plate (Day 3) | Creation: The Six Days - Day Three, The Dry Land and the Seas | Candidate published here; review gates pending |
-| Plate (Earth Systems) | Creation: Earth Systems - Radiogenic Heat Budget and Radiometric Decay | Candidate published here; review gates pending |
-| Plate (Life Systems) | Creation: Life Systems - Creation Kinds | Candidate published here; review gates pending |
-| Plate (Life Systems) | Creation: Life Systems - Time Is Not a Mechanism | Candidate published here; review gates pending |
-| Plate (Life Systems) | Life Systems - What About the Dinosaurs? | Candidate published here; review gates pending |
-| Plate (Fall and Covenant) | Creation, Fall, and Redemption - The Fall and the Lapsarian Covenant | Candidate published here; review gates pending |
-| Plate (Day 4) | Creation: The Six Days - Day Four, The Lights in the Heavens | Candidate published here; review gates pending |
-| Plate (Day 4, companion) | Creation: The Six Days - The Mechanism of the Deployed Cosmos | Candidate published here; review gates pending |
-| Plate (Day 5) | Creation: The Six Days - Day Five, Life in the Waters and Skies | Candidate published here; review gates pending |
-| Plate (Day 6) | Creation: The Six Days - Day Six, Land Life and Humanity | Candidate published here; review gates pending |
-| Plate (Day 6, companion) | Creation: The Six Days - Day Six, The Creation of Humanity (Genesis 2) | Candidate published here; review gates pending |
-| Plate (Day 7) | Creation: The Six Days - Day Seven, The Day of Rest | Candidate published here; review gates pending |
-| Plate (Framework) | Creation: The Six Days - The Model of Designed Functional Maturity | Candidate published here; review gates pending |
-| Archive | First Concepts (cover mock, Spread 001, portrait day plates I, IV, VI) | Archived 13 November 2026 |
+| Cover | [The Biblical World Model](gallery.md#the-cover) | Candidate published here - canonical cover adopted 28 November 2026; review gates pending |
+| Plate (Day 1) | [Creation: The Six Days - Day One, Light and Order](creation-day-plates.md#day-1-light-and-order) | Candidate published here; review gates pending |
+| Plate (Day 2) | [Creation: The Six Days - Day Two, The Expanse](creation-day-plates.md#day-2-the-expanse) | Candidate published here; review gates pending |
+| Plate (Day 3) | [Creation: The Six Days - Day Three, The Dry Land and the Seas](creation-day-plates.md#day-3-land-seas-and-vegetation) | Candidate published here; review gates pending |
+| Plate (Earth Systems) | [Creation: Earth Systems - Radiogenic Heat Budget and Radiometric Decay](earth-systems.md#radiogenic-heat-budget-and-radiometric-decay) | Candidate published here; review gates pending |
+| Plate (Life Systems) | [Creation: Life Systems - Creation Kinds](life-systems.md#creation-kinds) | Candidate published here; review gates pending |
+| Plate (Life Systems) | [Creation: Life Systems - Time Is Not a Mechanism](life-systems.md#time-is-not-a-mechanism) | Candidate published here; review gates pending |
+| Plate (Life Systems) | [Life Systems - What About the Dinosaurs?](life-systems.md#what-about-the-dinosaurs) | Candidate published here; review gates pending |
+| Plate (Fall and Covenant) | [Creation, Fall, and Redemption - The Fall and the Lapsarian Covenant](fall-and-covenant.md#the-fall-and-the-lapsarian-covenant) | Candidate published here; review gates pending |
+| Plate (Day 4) | [Creation: The Six Days - Day Four, The Lights in the Heavens](creation-day-plates.md#day-4-the-lights-in-the-heavens) | Candidate published here; review gates pending |
+| Plate (Day 4, companion) | [Creation: The Six Days - The Mechanism of the Deployed Cosmos](creation-day-plates.md#day-4-companion-the-mechanism-of-the-deployed-cosmos) | Candidate published here; review gates pending |
+| Plate (Day 5) | [Creation: The Six Days - Day Five, Life in the Waters and Skies](creation-day-plates.md#day-5-life-in-the-waters-and-skies) | Candidate published here; review gates pending |
+| Plate (Day 6) | [Creation: The Six Days - Day Six, Land Life and Humanity](creation-day-plates.md#day-6-land-life-and-humanity) | Candidate published here; review gates pending |
+| Plate (Day 6, companion) | [Creation: The Six Days - Day Six, The Creation of Humanity (Genesis 2)](creation-day-plates.md#day-6-companion-the-creation-of-humanity-genesis-2) | Candidate published here; review gates pending |
+| Plate (Day 6, subject) | [Creation: The Six Days - Day Six, What About the Dinosaurs?](creation-day-plates.md#day-6-subject-what-about-the-dinosaurs) | Candidate published here; review gates pending |
+| Plate (Day 7) | [Creation: The Six Days - Day Seven, The Day of Rest](creation-day-plates.md#day-7-the-day-of-rest) | Candidate published here; review gates pending |
+| Plate (Framework) | [Creation: The Six Days - The Model of Designed Functional Maturity](creation-day-plates.md#the-framework-the-model-of-designed-functional-maturity) | Candidate published here; review gates pending |
+| Archive | [First Concepts (cover mock, Spread 001, portrait day plates I, IV, VI)](first-concepts.md) | Archived 13 November 2026 |
 
 ## From this site to the book
 
