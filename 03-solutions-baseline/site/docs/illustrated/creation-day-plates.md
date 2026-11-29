@@ -35,15 +35,14 @@ The canonical Day Two plate. Its scene is lettered in three bands - waters above
 The canonical Day Three plate: the waters gathered, the dry land appearing, and the earth bringing forth vegetation according to their kinds, in a timeline of four vignettes. The plate it replaced was a disclosed hybrid built at the author's direction in the first production round, whose central view carried the single Pangea-type landmass the author had specified; the canonical plate's coastline view stands as the author supplied it in his corrected replacement of 28 November 2026, and the difference is recorded in the plate's record.
 
 
-## Landscape candidate - Day 4: The Heavens Appointed
+## Day 4: The Lights in the Heavens
 
-![Day Four - The Heavens Appointed: the sun over the sea in daylight on the left, the moon and stars in a deep night sky on the right, the heavens appointed as governors of time](assets/010-day-4-the-heavens-appointed-landscape.jpg)
+![Day Four - The Lights in the Heavens: the sun over the land by day, the moon and stars by night, appointed to mark seasons, days, and years](assets/010-day-4-the-heavens-appointed-landscape.png)
 
-*Landscape candidate (record [BWM-IL-010](https://github.com/jdlongmire/biblical-worldmodel/blob/main/bwm-illustrated/illustrated-plates/010-day-4-the-heavens-appointed-landscape.md)) - Genesis 1:14-19.*
+*Canonical plate (record [BWM-IL-010](https://github.com/jdlongmire/biblical-worldmodel/blob/main/bwm-illustrated/illustrated-plates/010-day-4-the-heavens-appointed-landscape.md)) - Genesis 1:14-19.*
 
-The fourth plate of the production line. This plate was supplied by the author and is filed as supplied. It carries the fullest Day Four structure in the series: the six appointed functions of the lights, the Unfolding Heavens strip presenting the asynchronous deployment model under its own title, the two temporal domains side by side (about one day; about 13.8 billion years), and the theological significance, Designed Functional Maturity, and interpretive status panels. Its biblical account column is abridged with ellipses, where the earlier plates carry the day text in full; the plate is otherwise letter-clean as audited, and the full audit is recorded in its record.
+The canonical Day Four plate: the lights set in the heavens to distinguish day from night and to function as timekeepers, marking signs, seasons, days, and years. The asynchronous deployment model, which the earlier Day Four plate carried as a titled element, stands in the canonical set as its own plate, The Mechanism of the Deployed Cosmos, immediately below.
 
-> "The heavens declare the glory of God, and the sky above proclaims his handiwork." - Psalm 19:1 (ESV)
 
 !!! note "Status of these plates"
     Concept plates at web resolution, with review gates pending; not print-ready. The day plates are the author's canonical set, adopted 28 November 2026; each plate's record carries its audit, provenance, and any disclosures. Earlier generations remain in the repository's history and in the plates' records.
