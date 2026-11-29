@@ -6,7 +6,7 @@
 
 JD adopted the guide's visual direction and editorial governance on 2026-11-13, with two amendments that govern wherever the source text differs:
 
-- **Amendment A - format.** The production page is a **landscape page, 12 x 9 in** (JD's trim ruling of 2026-11-13), not the portrait page the source text assumes. The guide's composition rules apply transposed to the landscape page: the dominant illustration is composed for the landscape field, the chronology runs as a horizontal strip, and the small compartments sit in a bottom band. Individual page plates are the production format; two-page spreads were the first published iteration and are not the production unit.
+- **Amendment A - format.** The production page is a **landscape page, 14 x 11 in** (JD's revised trim ruling of 2026-11-29; supersedes 12 x 9), not the portrait page the source text assumes. The guide's composition rules apply transposed to the landscape page: the dominant illustration is composed for the landscape field, the chronology runs as a horizontal strip, and the small compartments sit in a bottom band. Individual page plates are the production format; two-page spreads were the first published iteration and are not the production unit.
 - **Amendment B - numbering.** **No plate number appears on the plate** (JD's ruling of 2026-11-13). The running header carries the series line and the precise biblical reference, without a numeral. Numbering lives in the companion record, the plate register, and captions.
 
 ## 2. Visual language
@@ -48,5 +48,20 @@ Model timing, created-kind counts, historical geography, asynchronous cosmology,
 ## 6. Aesthetic reference - status
 
 The source handoff reports that JD approved a Day 6 generation in this ivory style as the aesthetic reference. That raster is not in this repository: it was not attached to the handoff, and no file answering to it has been received here. BWM-IL-005, the Day 6 plate on file, is an earlier concept in a richer, more saturated style and is **not** designated the approved aesthetic prototype. When the approved raster is supplied it will be filed in the plate register with an aesthetic-reference role, and this section will be updated.
+
+## 7. Canonical color acceptance and remediation (2026-11-29)
+
+JD approved the second dinosaur background correction as the color acceptance reference. The earlier Fall plate supplies the material and watercolor direction. This supersedes earlier aesthetic references for page color only. The approved raster is filed in this repository as BWM-IL-023, its SHA-256 recorded in its companion record; the full background-grade set was adopted and published on 2026-11-29 (see the background remediation work package, reconciliation note).
+
+- Fixed page material: neutral antique ivory, subtle beige aging and foxing; eliminate yellow-gold and orange casts. Banners and panel backgrounds share the same paper family.
+- Fine dark sepia ink and restrained ornamentation; no metallic gold, glossy rendering or saturated yellow borders. Preserve muted hand-tinted watercolor, with subject-specific illustration colors.
+- Keep approved landscape composition, approved text, citations, composition, artwork, dimensions and linework. No internal references or plate numbers on the face.
+- Prefer deterministic masked color correction on existing raster proofs; isolate paper and ornaments from illustrations and protect glyphs. Never regenerate text merely to change paper color. The approved second candidate was generatively edited and is accepted for color. On adoption the filing lane verified it as the same artwork by pixel comparison and terminology zone audit, with the plate's corrected reptilian-kind wording intact at all three occurrences; independent character-level text QA remains outstanding.
+- Corrected copies were staged in the owner's Drive collection (BWM Illustrated); originals and prior candidates are retained in that collection's archive subfolder and in this repository's history. Inventory sources, record transformations and compare each result to its source at native resolution. Verify text character by character, citations, artwork and layout; reject any unintended changes. Confirm visual color match and obtain owner acceptance before replacement. Production masters remain subject to section 5.
+- Cover and frontispiece require separate assessment; do not assume they need correction.
+
+## 8. Print production
+
+The [print-production specification](print-production-specification.md) governs 14 x 11 trim masters, vendor-specific bleed and cover templates, PNG normalization, PDF compilation and proof acceptance. Preserve canonical source artwork separately.
 
 Human-Curated, AI-Enabled (HCAE)

@@ -36,6 +36,7 @@ This register is the repository front-door index for governed BWM work. Individu
 | [WP-BWM-0034](WP-BWM-0034-initialization-age-essay/README.md) | Public essay on initialization, functional maturity, retrodictive age, and the YEC/OEC degree claim | Implemented on feature branch; review pending | WP-BWM-0009 + WP-BWM-0011 + WP-BWM-0028 + WP-BWM-0033 + DFM interface |
 
 | [WP-BWM-0035](WP-BWM-0035-antediluvian-human-diversity/README.md) | Antediluvian human diversity: creationist models, archaic genomics, Flood bottleneck and fossil chronology | Proposed / research initiated | WP-BWM-0009 + WP-BWM-0014 + Flood interface |
+| [WP-BWM-0038](WP-BWM-0038-print-production/README.md) | BWM Illustrated print production: 14 x 11 layflat hardcover print masters, PDF compilation, and proof | Registered 2026-11-29; specification approved, execution planned | Illustrated plate register + print-production specification |
 
 ## Register rules
 

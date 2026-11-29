@@ -1,0 +1,34 @@
+id: WP-BWM-0038
+title: BWM Illustrated print production
+status: approved
+scope: >
+  Produce print masters for the BWM Illustrated atlas (18 filed plates) at the
+  14 x 11 inch landscape layflat hardcover baseline: vendor verification,
+  source inventory with hashes and effective PPI, a text-heavy pilot,
+  batch normalization to deterministic derivatives, book sequencing and PDF
+  compilation, cover preparation, and a physical proof. Derivatives only:
+  canonical artwork in the plate records and the owner's Drive collection is
+  never overwritten. No purchase, public release, or source deletion.
+authority_boundary: >
+  JD approved the print baseline and specification on 2026-11-29. Vendor
+  verification, pilot, and batch normalization sit with the thinx-gpt lane;
+  repository filings and register upkeep sit with the thinx-muse lane.
+  Purchase of the physical proof requires separate JD authorization. The
+  style guide text-layer rule is not waived by this package; its application
+  to the existing raster plates is recorded in the print production work
+  package's reconciliation note and remains a JD decision if ever proposed.
+actions:
+  - Verify current PrestoPhoto product, paper, bleed, safe zones, cover and PDF requirements from primary vendor documentation
+  - Inventory the 18 active images: dimensions, format, checksum, native effective PPI, editorial status
+  - Produce a representative text-heavy pilot and obtain owner visual acceptance
+  - Batch normalize the remaining interior plates and stage with a transformation manifest
+  - Sequence the book, establish final page count, and obtain owner sequence acceptance
+  - Prepare the cover on the product-specific template and compile the PDF
+  - Physical proof under separate purchase authorization
+verification: >
+  A transformation manifest recording source and output hashes, dimensions,
+  color profile, resampling and padding parameters for every plate; exact
+  dimension and format checks on every output; visual QA against sources;
+  Drive readback of staged files; vendor preview and physical proof
+  inspection before any production release.
+disposition: open
