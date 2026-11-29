@@ -81,6 +81,7 @@ The atlas traces this arc:
 | Plate (Life Systems) | [Creation: Life Systems - Time Is Not a Mechanism](life-systems.md#time-is-not-a-mechanism) | Candidate published here; review gates pending |
 | Plate (Life Systems) | [Life Systems - What About the Dinosaurs?](life-systems.md#what-about-the-dinosaurs) | Candidate published here; review gates pending |
 | Plate (Fall and Covenant) | [Creation, Fall, and Redemption - The Fall and the Lapsarian Covenant](fall-and-covenant.md#the-fall-and-the-lapsarian-covenant) | Candidate published here; review gates pending |
+| Plate (Fall and Covenant) | [Creation, Fall, and Redemption - The Fall and the Promise](fall-and-covenant.md#the-fall-and-the-promise) | Candidate published here; review gates pending |
 | Plate (Day 4) | [Creation: The Six Days - Day Four, The Lights in the Heavens](creation-day-plates.md#day-4-the-lights-in-the-heavens) | Candidate published here; review gates pending |
 | Plate (Day 4, companion) | [Creation: The Six Days - The Mechanism of the Deployed Cosmos](creation-day-plates.md#day-4-companion-the-mechanism-of-the-deployed-cosmos) | Candidate published here; review gates pending |
 | Plate (Day 5) | [Creation: The Six Days - Day Five, Life in the Waters and Skies](creation-day-plates.md#day-5-life-in-the-waters-and-skies) | Candidate published here; review gates pending |

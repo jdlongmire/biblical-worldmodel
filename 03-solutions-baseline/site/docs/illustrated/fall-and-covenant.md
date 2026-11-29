@@ -28,3 +28,11 @@ eternal Covenant of Grace entering time.
 
 !!! note "Status of these plates"
     Concept candidates at web resolution, with review gates pending; not print-ready. This plate was supplied by the author and filed as supplied; its filing audit is recorded in its record.
+
+## The Fall and the Promise
+
+![The Fall and the Promise: Genesis 3, the transgression and the judgments, with the promise of the Seed inside the judgment](assets/017-the-fall-landscape.jpg)
+
+*Plate supplied by the author (record [BWM-IL-017](https://github.com/jdlongmire/biblical-worldmodel/blob/main/bwm-illustrated/illustrated-plates/017-the-fall-landscape.md)) - Genesis 3.*
+
+The narrative plate of the Fall line: Genesis 3 itself, the temptation and the transgression, the serpent's deception and the pair's eating, the judgments that follow, and inside the judgment the promise, the Seed who will bruise the serpent's head (Gen. 3:15), with the pair clothed by God's own hand in garments of skins (Gen. 3:21). The covenant treatment above draws out what this plate sets down: the Edenic covenant broken, and the covenant of grace set at the Fall as the lapsarian covenant, sealed by death.
