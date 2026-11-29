@@ -48,6 +48,7 @@ Running head: "The Biblical World Model / Creation - Flood - Fossil Record" - no
 ## Record notes
 
 - The plate joins the Life Systems line, alongside the Creation Kinds plate (BWM-IL-012), whose kinds framework its preservation account uses; its hydrotectonic panel is the same model carried by the Earth Systems plates.
+- At JD's direction (2026-11-29) the plate also stands on the Creation Day Plates page, after the Day Six companion plate, as the Day Six subject plate: the dinosaurs are Day Six land animals in its account.
 - The reptilian-kind terminology stands consistently at all three places it occurs, as JD's revision directed; the audit verified each occurrence at magnification.
 - The plate number appears nowhere on the plate, per JD's ruling of 2026-11-13.
 
