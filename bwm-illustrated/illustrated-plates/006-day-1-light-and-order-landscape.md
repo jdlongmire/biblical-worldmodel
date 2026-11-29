@@ -7,8 +7,8 @@ plate_series: "Creation: The Six Days - day plates (landscape)"
 plate_numeral: null
 numbering_on_plate: "None printed, by design, per JD's ruling of 2026-11-13 that plate numbers are not to appear on plate artwork."
 day: 1
-status: concept-prototype - canonical plate adopted 2026-11-28 under JD's canonical-image ruling, replacing the generated candidate of 2026-11-13 (v0.1, preserved in git history); unreviewed, not print-ready
-version: 0.2
+status: concept-prototype - canonical plate adopted 2026-11-28 under JD's canonical-image ruling, replacing the generated candidate of 2026-11-13 (v0.1, preserved in git history); unreviewed, not print-ready; background-color revision adopted 2026-11-29 (JD supply)
+version: 0.3
 date: 2026-11-13
 owner: "James (JD) Longmire"
 authority: "Genesis 1:1-5 (ESV); the plate's Key Scripture panel prints Genesis 1:3-4; the ribbon line states the light bookend of Revelation 21:23 and 22:5 in substance"
@@ -27,8 +27,8 @@ scripture:
 asset_file: 006-day-1-light-and-order-landscape.png
 asset_format: PNG
 asset_dimensions_px: "1448 x 1086"
-asset_bytes: 2412280
-asset_sha256: 836ad7f78c10e6ddac4f4d0bed7cc30335c090bd1eb34cc31eef23158bcfb39e
+asset_bytes: 3183810
+asset_sha256: 3fce14f349ff2deb15b61f2ab8957d132d3355498cae4e30ed4736e6f29ecd13
 provenance: "Canonical plate supplied by JD in his Google Drive folder 'BWM Illustrated', declared canonical 2026-11-28 and adopted for this record the same day. It replaces the plate generated in-session on 2026-11-13 (v0.1 of this record; SHA-256 501666514cf8ad6526f946cffb71d70a066f40b4ada21d7184f04e0081813f61), which JD approved at the time as the style benchmark of the first landscape line and which is preserved in this repository's git history. The v0.1 repair disclosure stands in the record notes below as the history of that superseded image."
 print_status: "Not print-ready. The canonical plate is 1448 x 1086 px (4:3, the ruled 12 x 9 in landscape trim aspect) at about 120 dpi across the trim; a print master is a recomposition at 3600 x 2700 px, not an upscale. Embedded lettering is part of the artwork, not editable typesetting."
 claim_status: "The canonical plate carries no interpretive-status compartment. Its Key Scripture panel quotes Genesis 1:3-4 (ESV). Its ribbon line, 'God supplied the light as He will in redeemed Creation', states JD's canonical bookend (the first light and the light of the New Creation) as a category, not a shared mechanism; the Designed Functional Maturity reading of the day is carried in this record and in JD's corpus, not lettered on the plate."
@@ -60,6 +60,8 @@ Header: "The Biblical World Model / Creation - Day One" - no plate number, by de
 - **Theological Themes:** God's sovereign authority and creative power; the goodness of God's creation; purpose and order from the beginning; the unfolding of God's redemptive design.
 
 ## Record notes
+
+- **Background-color revision (2026-11-29):** JD supplied a background-color revision of this plate in his Drive folder 'BWM Illustrated'. Pixel comparison against the previous canonical file confirms the same artwork with an improved background grade (mean absolute difference 5.6 of 255); no content or lettering change was found on audit. The revised file is adopted as the canonical asset (3183810 bytes, SHA-256 3fce14f349ff2deb15b61f2ab8957d132d3355498cae4e30ed4736e6f29ecd13); the previous canonical file stands in the Drive folder's archive subfolder and in this repository's history.
 
 - **Replacement (2026-11-28):** the canonical plate replaced the v0.1 generation under JD's canonical-image ruling. The audit behind the adoption is filed with the canonical set (full-plate read and zone crops; all zones clean).
 - **v0.1 repair disclosure (2026-11-13, history of the superseded image):** the raw generation printed "canorical" for "canonical" in its theological significance compartment. At JD's direction the word was repaired in place from the plate's own glyphs, after a first repair in a computer serif face was rejected by JD as off-style. The unrepaired generation was retained outside the repository (SHA-256 e4330190518d7da7d08d42d9156ca70a123400f28e6221c0fd771ddaf37fd0d0).
