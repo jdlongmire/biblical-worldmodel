@@ -3,8 +3,8 @@ id: BWM-IL-014
 title: "Day 5 - Life in the Waters and Skies (landscape)"
 kind: plate
 series: "Creation: The Six Days"
-status: concept-prototype - canonical plate adopted 2026-11-28 under JD's canonical-image ruling, replacing the supplied plate of 2026-11-13 (v0.1, staged with one disclosed letter repair, preserved in the staging workspace); first filing 2026-11-29; unreviewed, not print-ready
-version: 0.2
+status: concept-prototype - canonical plate adopted 2026-11-28 under JD's canonical-image ruling, replacing the supplied plate of 2026-11-13 (v0.1, staged with one disclosed letter repair, preserved in the staging workspace); first filing 2026-11-29; unreviewed, not print-ready; background-color revision adopted 2026-11-29 (JD supply)
+version: 0.3
 date: 2026-11-13
 owner: "James (JD) Longmire"
 authority: "Genesis 1:20-23 (ESV); the plate's Key Scripture panel prints Genesis 1:20, cited as Genesis 1:20-23. Canonical adoption: JD's ruling of 2026-11-28."
@@ -15,8 +15,8 @@ scripture: "Genesis 1:20-23 (ESV)"
 asset_file: 014-day-5-sea-life-and-birds-landscape.png
 asset_format: PNG
 asset_dimensions_px: "1448 x 1086"
-asset_bytes: 2604454
-asset_sha256: d8258a5735963fb05b2dc267a60d362dd7c673275f2297ae1babdd8bef98bb63
+asset_bytes: 3259311
+asset_sha256: 66d3a70d412c9d25bdf050d886a5c0caab1db66935b6f1970389bdb39056369f
 provenance: "Canonical plate supplied by JD in his Google Drive folder 'BWM Illustrated', declared canonical 2026-11-28 and adopted for this staged record the same day. It replaces the plate JD supplied on 2026-11-13 and staged with one disclosed letter repair at his direction (v0.1 of this record; 620,254 bytes, SHA-256 8b21380ed926afae6985f82eba047489b51c428a4b0a694b67a69a2e8a05c69e), which is preserved in the staging workspace under a superseded filename; the repair history stands in the record notes."
 print_status: "Not print-ready. The canonical plate is 1448 x 1086 px (4:3, the ruled 12 x 9 in landscape trim aspect) at about 120 dpi across the trim; a print master is a recomposition at 3600 x 2700 px with typeset lettering, not an upscale. Embedded lettering is part of the artwork. No human or divine figures are depicted."
 claim_status: "Genesis 1:20-23 (class T): the waters abound with living creatures and birds fly above the earth across the expanse, each according to their kinds, under the first blessing. The canonical plate carries no interpretive-summary or DFM compartment; the functional-maturity reading of the day stands in JD's corpus and in this record's series context, not lettered on the plate."
@@ -48,6 +48,8 @@ Header: "The Biblical World Model / Creation - Day Five" - no plate number, by d
 - **Theological Themes:** God's sovereign word brings forth abundant life; life is created according to distinct kinds; the seas and skies are ordered realms of life; creation reflects God's goodness, wisdom, and generosity.
 
 ## Record notes
+
+- **Background-color revision (2026-11-29):** JD supplied a background-color revision of this plate in his Drive folder 'BWM Illustrated'. Pixel comparison against the previous canonical file confirms the same artwork with an improved background grade (mean absolute difference 3.8 of 255); no content or lettering change was found on audit. The revised file is adopted as the canonical asset (3259311 bytes, SHA-256 66d3a70d412c9d25bdf050d886a5c0caab1db66935b6f1970389bdb39056369f); the previous canonical file stands in the Drive folder's archive subfolder and in this repository's history.
 
 - **Replacement (2026-11-28):** the canonical plate replaced the v0.1 supplied plate under JD's canonical-image ruling.
 - **v0.1 repair history (superseded staged image):** the supplied plate's account column read "hird" for "bird" in its last line. At JD's direction the single letter was repaired from the plate's own glyphs (the "b" of "birds" in the same column, transplanted after a first attempt that clipped the donor's ascender was caught by JD and rebuilt); the changed zone and verification are disclosed in full in the v0.1 record in the session record. The repaired v0.1 file is preserved in the staging workspace under a superseded filename.
