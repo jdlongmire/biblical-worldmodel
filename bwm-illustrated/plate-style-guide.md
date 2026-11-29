@@ -49,4 +49,15 @@ Model timing, created-kind counts, historical geography, asynchronous cosmology,
 
 The source handoff reports that JD approved a Day 6 generation in this ivory style as the aesthetic reference. That raster is not in this repository: it was not attached to the handoff, and no file answering to it has been received here. BWM-IL-005, the Day 6 plate on file, is an earlier concept in a richer, more saturated style and is **not** designated the approved aesthetic prototype. When the approved raster is supplied it will be filed in the plate register with an aesthetic-reference role, and this section will be updated.
 
+## 7. Canonical color acceptance and remediation (2026-11-29)
+
+JD approved the second dinosaur background correction as the color acceptance reference. The earlier Fall plate supplies the material and watercolor direction. This supersedes earlier aesthetic references for page color only. The approved raster is held in the owner's Drive staging collection; repository archival and checksum are pending.
+
+- Fixed page material: neutral antique ivory, subtle beige aging and foxing; eliminate yellow-gold and orange casts. Banners and panel backgrounds share the same paper family.
+- Fine dark sepia ink and restrained ornamentation; no metallic gold, glossy rendering or saturated yellow borders. Preserve muted hand-tinted watercolor, with subject-specific illustration colors.
+- Keep 12 x 9 landscape format, approved text, citations, composition, artwork, dimensions and linework. No internal references or plate numbers on the face.
+- Prefer deterministic masked color correction on existing raster proofs; isolate paper and ornaments from illustrations and protect glyphs. Never regenerate text merely to change paper color. The approved second candidate was generatively edited and is accepted for color, not certified for exact content fidelity.
+- Stage corrected copies in the owner's Plate-Background-Fix folder; retain originals and prior candidates. Inventory sources, record transformations and compare each result to its source at native resolution. Verify text character by character, citations, artwork and layout; reject any unintended changes. Confirm visual color match and obtain owner acceptance before replacement. Production masters remain subject to section 5.
+- Cover and frontispiece require separate assessment; do not assume they need correction.
+
 Human-Curated, AI-Enabled (HCAE)
