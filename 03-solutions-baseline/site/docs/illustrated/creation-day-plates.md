@@ -52,6 +52,14 @@ The canonical Day Four plate: the lights set in the heavens to distinguish day f
 
 The companion plate to Day Four carries the author's asynchronous deployment model on its own: one creative act read in two frames of reference, Earth's frame at about twenty-four hours and the cosmic frame at billions of years, synchronised at the source. Its distinctions are the model's own: deployment, not delay; design, not distance. The model is the author's Designed Functional Maturity hypothesis, and its status is recorded as such in the plate's record.
 
+## Day 7: The Day of Rest
+
+![Day Seven - The Day of Rest: Adam and Eve at rest under the tree, with the lion and the lamb, at the close of the creation week](assets/022-day-7-the-day-of-rest-landscape.png)
+
+*Canonical plate (record [BWM-IL-022](https://github.com/jdlongmire/biblical-worldmodel/blob/main/bwm-illustrated/illustrated-plates/022-day-7-the-day-of-rest-landscape.md)) - Genesis 2:2-3.*
+
+The closing plate of the day line. Its Key Scripture panel quotes Genesis 2:3, and its timeline gathers the whole week, day by day, under the line "The Complete Creation Week". Day Seven had no plate in the earlier production; the canonical set completes the week.
+
 !!! note "Status of these plates"
     Concept plates at web resolution, with review gates pending; not print-ready. The day plates are the author's canonical set, adopted 28 November 2026; each plate's record carries its audit, provenance, and any disclosures. Earlier generations remain in the repository's history and in the plates' records.
 
