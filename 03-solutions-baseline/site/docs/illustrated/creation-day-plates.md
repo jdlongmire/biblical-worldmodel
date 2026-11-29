@@ -52,6 +52,14 @@ The canonical Day Four plate: the lights set in the heavens to distinguish day f
 
 The companion plate to Day Four carries the author's asynchronous deployment model on its own: one creative act read in two frames of reference, Earth's frame at about twenty-four hours and the cosmic frame at billions of years, synchronised at the source. Its distinctions are the model's own: deployment, not delay; design, not distance. The model is the author's Designed Functional Maturity hypothesis, and its status is recorded as such in the plate's record.
 
+## Day 6: Land Life and Humanity
+
+![Day Six - Land Life and Humanity: Adam and Eve in the stocked garden, with the land animals according to their kinds](assets/013-day-6-land-animals-and-mankind-landscape.png)
+
+*Canonical plate (record [BWM-IL-013](https://github.com/jdlongmire/biblical-worldmodel/blob/main/bwm-illustrated/illustrated-plates/013-day-6-land-animals-and-mankind-landscape.md)) - Genesis 1:24-31.*
+
+The canonical Day Six plate: the land animals according to their kinds, and man created in God's image, a mature, full human being, male and female. Its timeline carries the day in four vignettes, from the land animals created, through Adam created and Eve created, to the commission to multiply and steward. The Genesis 2 ordering of the day is treated at length by its companion plate, in preparation.
+
 ## Day 7: The Day of Rest
 
 ![Day Seven - The Day of Rest: Adam and Eve at rest under the tree, with the lion and the lamb, at the close of the creation week](assets/022-day-7-the-day-of-rest-landscape.png)
