@@ -4,7 +4,7 @@
 
 ## The page
 
-One plate per page. Trim 12 x 9 in landscape (see `production-specification.md`): art master 3600 x 2700 px at 300 ppi before bleed. Composition follows the style guide: editorial page, abundant ivory negative space, thin sepia frame, aligned grid, no ornament competing with the illustration.
+One plate per page. Trim 14 x 11 in landscape (JD's revised trim ruling of 2026-11-29, superseding the 12 x 9 ruling of 2026-11-13; see `print-production-specification.md`): trim master 4200 x 3300 px at a 300 ppi target before bleed. Composition follows the style guide: editorial page, abundant ivory negative space, thin sepia frame, aligned grid, no ornament competing with the illustration.
 
 ## Page anatomy
 

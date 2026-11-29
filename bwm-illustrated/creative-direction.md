@@ -2,7 +2,7 @@
 
 ## Format
 
-Ruled by JD on 2026-11-13: **12 x 9 in landscape hardcover**; premium matte stock. The production unit is the individual landscape page plate (see `plate-style-guide.md` and `plate-template.md`); two-page spreads were the first published iteration (Spread 001) and remain part of the book's published record. Pagination, production economics, and printer are undecided.
+Ruled by JD on 2026-11-13: **12 x 9 in landscape hardcover**; premium matte stock. The production unit is the individual landscape page plate (see `plate-style-guide.md` and `plate-template.md`); two-page spreads were the first published iteration (Spread 001) and remain part of the book's published record. Pagination, production economics, and printer are undecided. Superseded in part on 2026-11-29: JD's revised trim ruling sets the book at **14 x 11 in landscape**, with PrestoPhoto layflat hardcover as the reference provider (see `print-production-specification.md`); the 2026-11-13 ruling above stands as the format history.
 
 ## Visual vocabulary
 
