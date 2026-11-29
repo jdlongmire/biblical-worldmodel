@@ -69,6 +69,7 @@ The atlas traces this arc:
 | Plate (Earth Systems) | Creation: Earth Systems - Radiogenic Heat Budget and Radiometric Decay | Candidate published here; review gates pending |
 | Plate (Life Systems) | Creation: Life Systems - Creation Kinds | Candidate published here; review gates pending |
 | Plate (Life Systems) | Creation: Life Systems - Time Is Not a Mechanism | Candidate published here; review gates pending |
+| Plate (Life Systems) | Life Systems - What About the Dinosaurs? | Candidate published here; review gates pending |
 | Plate (Fall and Covenant) | Creation, Fall, and Redemption - The Fall and the Lapsarian Covenant | Candidate published here; review gates pending |
 | Plate (Day 4) | Creation: The Six Days - Day Four, The Lights in the Heavens | Candidate published here; review gates pending |
 | Plate (Day 4, companion) | Creation: The Six Days - The Mechanism of the Deployed Cosmos | Candidate published here; review gates pending |

@@ -48,3 +48,11 @@ possibility is not demonstration.
 
 !!! note "Status of these plates"
     Concept candidates at web resolution, with review gates pending; not print-ready. This plate was supplied by the author and filed as supplied; its filing audit is recorded in its record.
+
+## What About the Dinosaurs?
+
+![What About the Dinosaurs: real creatures of the creation week, kinds preserved on the Ark, the rest perished in the Flood, their fossils a record of judgment](assets/023-what-about-the-dinosaurs-landscape.png)
+
+*Plate supplied by the author (record [BWM-IL-023](https://github.com/jdlongmire/biblical-worldmodel/blob/main/bwm-illustrated/illustrated-plates/023-what-about-the-dinosaurs-landscape.md)) - Genesis 1:24-25; 6:19-20; 7:2-3; 7:21-23.*
+
+The dinosaurs stand inside the biblical account, not outside it: genuine creatures of the creation week, made according to their kinds; their kinds preserved on the Ark; the rest perished in the Flood, and their rapidly buried remains are the fossil record, a testimony to a world that perished. The plate sets the model's hydrotectonic explanation beside the conventional geological view in the view's own terms, and its preservation account uses the kinds framework of the Creation Kinds plate above. It is the latest approved revision, carrying the corrected reptilian-kind terminology throughout.
