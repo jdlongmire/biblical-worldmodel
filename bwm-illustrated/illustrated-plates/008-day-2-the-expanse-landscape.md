@@ -3,8 +3,8 @@ id: BWM-IL-008
 title: "Day 2 - The Expanse (landscape)"
 kind: illustrated-plate
 series: BWM Illustrated
-status: concept-prototype - canonical plate adopted 2026-11-28 under JD's canonical-image ruling, replacing the generated candidate of 2026-11-13 (v0.2, preserved in git history); unreviewed, not print-ready
-version: 0.3
+status: concept-prototype - canonical plate adopted 2026-11-28 under JD's canonical-image ruling, replacing the generated candidate of 2026-11-13 (v0.2, preserved in git history); unreviewed, not print-ready; background-color revision adopted 2026-11-29 (JD supply)
+version: 0.4
 date: 2026-11-13
 owner: "James (JD) Longmire"
 authority: "Genesis 1:6-8 (ESV); the plate's Key Scripture panel prints Genesis 1:6 under the citation Genesis 1:6-8"
@@ -18,8 +18,8 @@ scripture:
 asset_file: 008-day-2-the-expanse-landscape.png
 asset_format: PNG
 asset_dimensions_px: "1448 x 1086"
-asset_bytes: 2356976
-asset_sha256: b5a42d9415df478261adb358606cae22c5dbc36f228816ee654d1f4c28a20659
+asset_bytes: 3120408
+asset_sha256: f09beeb248f3871ae8074c5220b316b679ba910fb8c1534c950debc79d2da33e
 provenance: "Canonical plate supplied by JD in his Google Drive folder 'BWM Illustrated', declared canonical 2026-11-28 and adopted for this record the same day. It replaces the plate generated in-session on 2026-11-13 (v0.2 of this record; SHA-256 53d04447f446d35879a2e1e62f38674afe2a730a840b87844101839b96bd0d5b), whose generation and two-stage line-repair history is preserved in this repository's git history and summarised in the record notes."
 print_status: "Not print-ready. The canonical plate is 1448 x 1086 px (4:3, the ruled 12 x 9 in landscape trim aspect) at about 120 dpi across the trim; a print master is a recomposition at 3600 x 2700 px with typeset lettering, not an upscale. Embedded lettering is part of the artwork."
 claim_status: "The canonical plate carries no interpretive-status compartment. The separation itself is lettered in the scene (Waters Above: clouds, vapors, and atmospheric waters; The Expanse (Raqia'); Waters Below: the global ocean), which presents the expanse as the sky and atmospheric system; the physical nature of the expanse and the waters above, an interpretive question in JD's corpus, is not separately labelled on this plate."
@@ -50,6 +50,8 @@ Header: "The Biblical World Model / Creation - Day Two" - no plate number, by de
 - **Theological Themes:** God's sovereign authority brings structure out of chaos; order precedes life; the expanse reveals God's wise design; creation unfolds progressively, by His word.
 
 ## Record notes
+
+- **Background-color revision (2026-11-29):** JD supplied a background-color revision of this plate in his Drive folder 'BWM Illustrated'. Pixel comparison against the previous canonical file confirms the same artwork with an improved background grade (mean absolute difference 5.2 of 255); no content or lettering change was found on audit. The revised file is adopted as the canonical asset (3120408 bytes, SHA-256 f09beeb248f3871ae8074c5220b316b679ba910fb8c1534c950debc79d2da33e); the previous canonical file stands in the Drive folder's archive subfolder and in this repository's history.
 
 - **Replacement (2026-11-28):** the canonical plate replaced the v0.2 generation under JD's canonical-image ruling. The audit behind the adoption is filed with the canonical set (full-plate read and zone crops; all zones clean, one diacritic observation recorded in the QA findings).
 - **v0.2 history (superseded image):** the 2026-11-13 generation carried a garbled word in its theological compartment ("gives", Rev. 21:23). A first repair (record v0.1) mislocated the word and was itself superseded; the corrected repair (v0.2) transplanted the preceding generation's own rendering of the affected line in native pixels, verified by component-level comparison. The full disclosure stands in the v0.2 record in git history.
