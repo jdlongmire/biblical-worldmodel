@@ -3,8 +3,8 @@ id: BWM-IL-015
 title: "Day 6 - The Creation of Humanity: Genesis 2, The Close-Up Account (landscape)"
 kind: plate
 series: "Creation: The Six Days"
-status: concept-prototype - canonical plate adopted 2026-11-28 under JD's canonical-image ruling, replacing the supplied plate of 2026-11-13 (v0.1, preserved in the staging workspace); first filing 2026-11-29, filed as supplied at JD's direction with two lettering defects recorded in the QA findings; unreviewed, not print-ready
-version: 0.2
+status: concept-prototype - canonical plate adopted 2026-11-28 under JD's canonical-image ruling, replacing the supplied plate of 2026-11-13 (v0.1, preserved in the staging workspace); first filing 2026-11-29, filed as supplied at JD's direction with two lettering defects recorded in the QA findings; unreviewed, not print-ready; background-color revision adopted 2026-11-29 (JD supply)
+version: 0.3
 date: 2026-11-13
 owner: "James (JD) Longmire"
 authority: "Genesis 1:24-27 and Genesis 2:4-25 (ESV) as carried on the plate. Canonical adoption: JD's ruling of 2026-11-28. Filing disposition (as supplied, defects recorded): JD's direction of 2026-11-29."
@@ -15,8 +15,8 @@ scripture: "Genesis 1:24-27; Genesis 2:4-25 (ESV)"
 asset_file: 015-day-6-genesis-2-formation-landscape.png
 asset_format: PNG
 asset_dimensions_px: "1448 x 1086"
-asset_bytes: 2848862
-asset_sha256: ac5708a7d66921e17021c0cfe5a059dbd341478aeef39eca0944da59e82b1542
+asset_bytes: 3414502
+asset_sha256: c1df06be6211c99fb8836c6c5edb949ccdd0a2314ac632e1369531b005a0fa7a
 provenance: "Canonical plate supplied by JD in his Google Drive folder 'BWM Illustrated', declared canonical 2026-11-28 and adopted for this record the same day. It replaces the plate JD supplied on 2026-11-13 (v0.1 of this record; 653,412 bytes, SHA-256 8a1506048dfa84ea6d3cb9a26d6c4c44b5b72486c0144858d7e7f531661ee430), which is preserved in the staging workspace under a superseded filename. Filed byte-identical to the canonical file; no repair, retouch, or alteration of any kind was applied, per JD's disposition of 2026-11-29."
 print_status: "Not print-ready. The canonical plate is 1448 x 1086 px (4:3, the ruled 12 x 9 in landscape trim aspect) at about 120 dpi across the trim; a print master is a recomposition at 3600 x 2700 px with typeset lettering, not an upscale. Embedded lettering is part of the artwork. The first pair are depicted tastefully; the Adam Created tile shows hands above the forming man, recorded as an observation for the theological and visual accuracy gates."
 claim_status: "Genesis 1:24-27 and Genesis 2:5-25 (class T): the day's summary and its close-up account - the man formed from the dust and enlivened, the garden planted and Adam placed in it under the command, the animals named, the woman built from the man's side, and the marriage union. The plate's timeline band orders those events inside one ordinary terrestrial day with approximate spans (Morning about 0-12 hours, Mid-Day about 12 hours, Evening about 12-24 hours): that ordering is the atlas's model frame (class M), lettered on the plate as its timeline title without a separate status compartment. The Integration panel states the series' reading: Genesis 2 is not a separate creation event, but an inspired close-up of Day Six. Two wording notes, recorded as supplied: the Scripture panel's Genesis 2:4 quotation opens with 'Now', where the ESV reads 'These are the generations of the heavens and the earth'; and the Adam Created tile caption, a caption and not a marked quotation, paraphrases Genesis 2:7 ('becomes a living being', where the ESV reads 'became a living creature'). This record is a filing instrument, not a review-gate pass."
@@ -48,6 +48,8 @@ Running head: "The Biblical World Model / Creation - Day Six - Expanded" - no pl
 - **Key Insights:** Adam is created as a fully grown, mature man; Eve is created as a fully grown, mature woman; the day includes creation, preparation, commissioning, and marriage; Genesis 2 is not a separate creation event, but an inspired close-up of Day Six.
 
 ## Record notes
+
+- **Background-color revision (2026-11-29):** JD supplied a background-color revision of this plate in his Drive folder 'BWM Illustrated'. Pixel comparison against the previous canonical file confirms the same artwork with an improved background grade (mean absolute difference 3.6 of 255); no content or lettering change was found on audit. The revised file is adopted as the canonical asset (3414502 bytes, SHA-256 c1df06be6211c99fb8836c6c5edb949ccdd0a2314ac632e1369531b005a0fa7a); the previous canonical file stands in the Drive folder's archive subfolder and in this repository's history.
 
 - **Replacement (2026-11-28):** the canonical plate replaced the v0.1 supplied plate under JD's canonical-image ruling. The v0.1 plate labelled its own timeline band a proposed reconstruction on the plate itself; the canonical plate states the single-day frame in its timeline title, and the model classification is carried in this record's claim status.
 - **Defect disposition (2026-11-29):** the two lettering defects recorded in the QA findings were put to JD with three dispositions (native repair, re-supply, or file as supplied); JD directed filing as supplied, defects recorded, the same disposition he gave BWM-IL-019 and BWM-IL-020.
