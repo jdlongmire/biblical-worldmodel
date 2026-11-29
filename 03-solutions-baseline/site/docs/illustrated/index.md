@@ -72,6 +72,7 @@ The atlas traces this arc:
 | Plate (Fall and Covenant) | Creation, Fall, and Redemption - The Fall and the Lapsarian Covenant | Candidate published here; review gates pending |
 | Plate (Day 4) | Creation: The Six Days - Day Four, The Lights in the Heavens | Candidate published here; review gates pending |
 | Plate (Day 4, companion) | Creation: The Six Days - The Mechanism of the Deployed Cosmos | Candidate published here; review gates pending |
+| Plate (Day 6) | Creation: The Six Days - Day Six, Land Life and Humanity | Candidate published here; review gates pending |
 | Plate (Day 7) | Creation: The Six Days - Day Seven, The Day of Rest | Candidate published here; review gates pending |
 | Archive | First Concepts (cover mock, Spread 001, portrait day plates I, IV, VI) | Archived 13 November 2026 |
 
