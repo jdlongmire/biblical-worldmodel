@@ -26,15 +26,14 @@ The canonical Day One plate. Its Key Scripture panel quotes Genesis 1:3-4; its t
 The canonical Day Two plate. Its scene is lettered in three bands - waters above, the expanse, waters below - and its timeline runs from the one unified body of waters, through the creation of the expanse, to the waters above and below. The plate it replaced, a generation of the restarted production with a disclosed two-stage line repair, is preserved in the repository's history and in the plate's record.
 
 
-## Landscape candidate - Day 3: The Dry Land and the Seas
+## Day 3: Land, Seas, and Vegetation
 
-![Day Three - The Dry Land and the Seas: one Pangea-type landmass ringed by the gathered sea, with large inland freshwater seas and lakes, vegetation and fruit trees on the shore](assets/009-day-3-the-dry-land-and-seas-landscape.jpg)
+![Day Three - Land, Seas, and Vegetation: a coastline of cliffs and waterfalls, the gathered waters, and the earth clothed with vegetation](assets/009-day-3-the-dry-land-and-seas-landscape.png)
 
-*Landscape candidate (record [BWM-IL-009](https://github.com/jdlongmire/biblical-worldmodel/blob/main/bwm-illustrated/illustrated-plates/009-day-3-the-dry-land-and-seas-landscape.md)) - Genesis 1:9-13.*
+*Canonical plate (record [BWM-IL-009](https://github.com/jdlongmire/biblical-worldmodel/blob/main/bwm-illustrated/illustrated-plates/009-day-3-the-dry-land-and-seas-landscape.md)) - Genesis 1:9-13.*
 
-The third plate of the production line, on the Day One pattern: the waters gathered into one place, the dry land appearing and named Earth, the gathered waters named Seas, and the earth sprouting vegetation, each kind bearing its own seed. The central view follows the text's own geography, at the author's direction: one single Pangea-type landmass ringed by the gathered sea, carrying large freshwater seas and broad lakes. This plate is a disclosed hybrid, built at the author's direction after six generations produced no single flawless render: the plate body is the first generation, whose landmass and compartments were clean as rendered; its account column interior is a later generation's word-perfect rendering, transplanted in native pixels; and the running header's reference was completed with the header's own digit. The full construction history is disclosed in the plate's record.
+The canonical Day Three plate: the waters gathered, the dry land appearing, and the earth bringing forth vegetation according to their kinds, in a timeline of four vignettes. The plate it replaced was a disclosed hybrid built at the author's direction in the first production round, whose central view carried the single Pangea-type landmass the author had specified; the canonical plate's coastline view stands as the author supplied it in his corrected replacement of 28 November 2026, and the difference is recorded in the plate's record.
 
-> "The sea is his, for he made it, and his hands formed the dry land." - Psalm 95:5 (ESV)
 
 ## Landscape candidate - Day 4: The Heavens Appointed
 
