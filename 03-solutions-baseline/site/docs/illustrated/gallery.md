@@ -60,11 +60,6 @@ Every plate published in the atlas so far, gathered on one page. Each plate belo
 ![Day Six (companion): The Creation of Humanity, Genesis 2](assets/015-day-6-genesis-2-formation-landscape.png)
 
 *BWM-IL-015 - Gen. 1:24-27; Gen. 2:4-25. [On the Day Plates page](creation-day-plates.md#day-6-companion-the-creation-of-humanity-genesis-2) - [Plate record](https://github.com/jdlongmire/biblical-worldmodel/blob/main/bwm-illustrated/illustrated-plates/015-day-6-genesis-2-formation-landscape.md)*
-### Day Six (subject): What About the Dinosaurs?
-
-![Day Six (subject): What About the Dinosaurs?](assets/023-what-about-the-dinosaurs-landscape.png)
-
-*BWM-IL-023 - Gen. 1:24-25; 6:19-20; 7:2-3; 7:21-23. [On the Day Plates page](creation-day-plates.md#day-6-subject-what-about-the-dinosaurs) - [Plate record](https://github.com/jdlongmire/biblical-worldmodel/blob/main/bwm-illustrated/illustrated-plates/023-what-about-the-dinosaurs-landscape.md)*
 ### Day Seven: The Day of Rest
 
 ![Day Seven: The Day of Rest](assets/022-day-7-the-day-of-rest-landscape.png)
