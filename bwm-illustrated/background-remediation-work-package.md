@@ -7,3 +7,6 @@ Acceptance: approved ivory reference match; source text, artwork, dimensions and
 Status: theme amendment implemented on feature branch; batch remediation blocked pending access to original image bytes. Twelve source images inventoried, including cover, frontispiece and dinosaur plate. Dinosaur v2 approved for color; exact content fidelity unverified. No other corrected copies claimed.
 
 Bootstrap: EBCC-001 v1.0 retrieved from ai-bridge main; BWM README, AGENTS, MXM and mission/mind/morals/methods reviewed. Connector branch and text writes available; local checkout/session scripts and CI not run. Drive listing available; original binary retrieval not established.
+
+## Subsequent disposition (2026-11-29)
+Ten corrected derivatives (frontispiece and nine Creation plates) were uploaded and confirmed by Drive folder listing. Owner subsequently reported reorganizing the active collection and archiving originals. Earlier retrieval blocker resolved; Drive raw retrieval and upload were demonstrated. Exact character-level independent QA and archival hashes are not recorded here. Print normalization is separate work under [print-production-work-package.md](print-production-work-package.md).
