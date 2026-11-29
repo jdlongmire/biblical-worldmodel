@@ -104,3 +104,9 @@ Every plate published in the atlas so far, gathered on one page. Each plate belo
 ![The Fall and the Lapsarian Covenant](assets/020-the-fall-and-the-lapsarian-covenant-landscape.jpg)
 
 *BWM-IL-020 - Gen. 3:15; Rom. 5:12-21. [On the Fall and Covenant page](fall-and-covenant.md#the-fall-and-the-lapsarian-covenant) - [Plate record](https://github.com/jdlongmire/biblical-worldmodel/blob/main/bwm-illustrated/illustrated-plates/020-the-fall-and-the-lapsarian-covenant-landscape.md)*
+
+### The Fall and the Promise
+
+![The Fall and the Promise](assets/017-the-fall-landscape.jpg)
+
+*BWM-IL-017 - Genesis 3. [On the Fall and Covenant page](fall-and-covenant.md#the-fall-and-the-promise) - [Plate record](https://github.com/jdlongmire/biblical-worldmodel/blob/main/bwm-illustrated/illustrated-plates/017-the-fall-landscape.md)*
