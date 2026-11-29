@@ -3,8 +3,8 @@ id: BWM-IL-022
 title: "Day 7 - The Day of Rest (landscape)"
 kind: plate
 series: "Creation: The Six Days"
-status: concept-prototype - canonical plate adopted 2026-11-28 under JD's canonical-image ruling; first filing; unreviewed, not print-ready
-version: 0.1
+status: concept-prototype - canonical plate adopted 2026-11-28 under JD's canonical-image ruling; first filing; unreviewed, not print-ready; background-color revision adopted 2026-11-29 (JD supply)
+version: 0.2
 date: 2026-11-28
 owner: "James (JD) Longmire"
 authority: "Genesis 2:2-3 (ESV), quoted on the plate; Genesis 1:31 and Exodus 20:8-11 as cited in its panels. Canonical adoption: JD's ruling of 2026-11-28."
@@ -15,8 +15,8 @@ scripture: "Genesis 2:2-3 (ESV); Genesis 1:31; Exodus 20:8-11"
 asset_file: 022-day-7-the-day-of-rest-landscape.png
 asset_format: PNG
 asset_dimensions_px: "1448 x 1086"
-asset_bytes: 2865256
-asset_sha256: 16c12e239cda33fb8070ea301cc1944b8e81e6056843de0cdc840a719ec1a9a4
+asset_bytes: 3472518
+asset_sha256: e2e4f4414ae22d5e8b9db871af5821d74ddf36fcd3632a9e4d5dfe461345f725
 provenance: "Canonical plate supplied by JD in his Google Drive folder 'BWM Illustrated', declared canonical 2026-11-28 and filed the same day. First filing of this plate; Day Seven had no counterpart in the earlier production, whose day line ran to Day Six."
 print_status: "Not print-ready. The canonical plate is 1448 x 1086 px (4:3, the ruled 12 x 9 in landscape trim aspect) at about 120 dpi across the trim; a print master is a recomposition at 3600 x 2700 px with typeset lettering, not an upscale. Embedded lettering is part of the artwork."
 claim_status: "The plate's Key Scripture panel quotes Genesis 2:3 (ESV) and its ribbon Genesis 2:2; both match the ESV wording. Its timeline bracket letters the week 'Seven Ordinary Terrestrial Days', which is JD's settled reading of the creation week, stated on the plate as the model's frame. The plate carries no interpretive-status compartment."
@@ -49,6 +49,8 @@ Header: "The Biblical World Model / Creation - Day Seven" - no plate number, by 
 - **Footer ribbon:** "The Concluding Day of the Weekly Creation Model".
 
 ## Record notes
+
+- **Background-color revision (2026-11-29):** JD supplied a background-color revision of this plate in his Drive folder 'BWM Illustrated'. Pixel comparison against the previous canonical file confirms the same artwork with an improved background grade (mean absolute difference 3.0 of 255); no content or lettering change was found on audit. The revised file is adopted as the canonical asset (3472518 bytes, SHA-256 e2e4f4414ae22d5e8b9db871af5821d74ddf36fcd3632a9e4d5dfe461345f725); the previous canonical file stands in the Drive folder's archive subfolder and in this repository's history.
 
 - With this plate the canonical day line runs complete, Day One through Day Seven.
 - The plate number appears nowhere on the plate, per JD's ruling of 2026-11-13.
