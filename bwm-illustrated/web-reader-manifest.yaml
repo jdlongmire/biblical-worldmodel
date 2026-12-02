@@ -12,7 +12,14 @@
 # Each entry records the source file name, byte count, dimensions and
 # SHA-256 taken at filing, and the web derivative published in the
 # repository. Derivatives are resolution- and format-optimized only;
-# composition and text are unchanged.
+# composition and text are unchanged, except the two web-publication
+# repairs recorded per entry below (JD-directed, 2026-12-02).
+#
+# Amendment 2026-12-02: the owner added the Dear Reader front matter
+# (01) and the Considerations divider (16) in the canonical collection
+# and renumbered the whole sequence there (files 00-23); carried-over
+# files are byte-identical renames, verified by checksum. The Miracles
+# plate (21) and the new Synthesis design (22) arrived 2026-12-02.
 
 title: The Biblical World Model Illustrated
 wp: WP-BWM-0039
@@ -26,225 +33,262 @@ entries:
     source_dimensions: "1448x1086"
     source_sha256: 47915402dda3db6b7e8585d949531d86184678c08f037a2c95cab7d4c3a50220
     derivative: illustrated/book/assets/00-front-cover.jpg
-    derivative_bytes: 742576
+    derivative_bytes: 695305
     derivative_dimensions: "1448x1086"
   - position: 1
+    slug: dear-reader
+    title: "Dear Reader"
+    section: Front Matter
+    source_file: 01-dear-reader.png
+    source_bytes: 2392172
+    source_dimensions: "1448x1086"
+    source_sha256: d9403246eaec5ae63fdf8a7403d14c550ac1c4f1eefd1e77296ad0598d717fa8
+    derivative: illustrated/book/assets/01-dear-reader.jpg
+    derivative_bytes: 598345
+    derivative_dimensions: "1448x1086"
+  - position: 2
     slug: the-model-of-designed-functional-maturity
     title: "The Model of Designed Functional Maturity"
     section: Model
-    source_file: 01-model-of-designed-functional-maturity.png
+    source_file: 02-model-of-designed-functional-maturity.png
     source_bytes: 14597233
     source_dimensions: "4200x3300"
     source_sha256: 790d0eef568458320e7732bde518ed28174b85e11638dc79ed4b73384a5d6802
-    derivative: illustrated/book/assets/01-the-model-of-designed-functional-maturity.jpg
-    derivative_bytes: 1216639
+    derivative: illustrated/book/assets/02-the-model-of-designed-functional-maturity.jpg
+    derivative_bytes: 1176563
     derivative_dimensions: "2560x2011"
-  - position: 2
+  - position: 3
     slug: day-one-light-and-order
     title: "Day One: Light and Order"
     section: Creation
-    source_file: 02-day-one-light-and-order.png
+    source_file: 03-day-one-light-and-order.png
     source_bytes: 16154487
     source_dimensions: "4200x3300"
     source_sha256: 1dc09e11476c3abe037be442613dd3c4d098e4bac2b937aad9d482c508472238
-    derivative: illustrated/book/assets/02-day-one-light-and-order.jpg
-    derivative_bytes: 1174090
+    derivative: illustrated/book/assets/03-day-one-light-and-order.jpg
+    derivative_bytes: 1102456
     derivative_dimensions: "2560x2011"
-  - position: 3
+  - position: 4
     slug: day-two-division-of-waters
     title: "Day Two: Division of Waters"
     section: Creation
-    source_file: 03-day-two-division-of-waters.png
+    source_file: 04-day-two-division-of-waters.png
     source_bytes: 15661963
     source_dimensions: "4200x3300"
     source_sha256: 2ad1131d6b75a16d3355cb68ae8337bd7116a5a4568a65cae142642a88423ec0
-    derivative: illustrated/book/assets/03-day-two-division-of-waters.jpg
-    derivative_bytes: 1137722
+    derivative: illustrated/book/assets/04-day-two-division-of-waters.jpg
+    derivative_bytes: 1074512
     derivative_dimensions: "2560x2011"
-  - position: 4
+  - position: 5
     slug: day-three-land-and-vegetation
     title: "Day Three: Land and Vegetation"
     section: Creation
-    source_file: 04-day-three-land-and-vegetation.png
+    source_file: 05-day-three-land-and-vegetation.png
     source_bytes: 17670097
     source_dimensions: "4200x3300"
     source_sha256: 1d7059ac048b1c1f82d3f3dc05354ce2db8f3c761e7e59b40a99c75027f4b268
-    derivative: illustrated/book/assets/04-day-three-land-and-vegetation.jpg
-    derivative_bytes: 1408407
+    derivative: illustrated/book/assets/05-day-three-land-and-vegetation.jpg
+    derivative_bytes: 1321528
     derivative_dimensions: "2560x2011"
-  - position: 5
+  - position: 6
     slug: day-four-heavens-appointed
     title: "Day Four: Heavens Appointed"
     section: Creation
-    source_file: 05-day-four-heavens-appointed.png
+    source_file: 06-day-four-heavens-appointed.png
     source_bytes: 16796114
     source_dimensions: "4200x3300"
     source_sha256: 260768abfe82aa1865fd3496ba02164bde3a748840a8362facc068ca288096f5
-    derivative: illustrated/book/assets/05-day-four-heavens-appointed.jpg
-    derivative_bytes: 1280440
+    derivative: illustrated/book/assets/06-day-four-heavens-appointed.jpg
+    derivative_bytes: 1197296
     derivative_dimensions: "2560x2011"
-  - position: 6
+  - position: 7
     slug: day-four-asynchronous-cosmic-deployment
     title: "Day Four: Asynchronous Cosmic Deployment"
     section: Creation
-    source_file: 06-day-four-asynchronous-cosmic-deployment.png
+    source_file: 07-day-four-asynchronous-cosmic-deployment.png
     source_bytes: 17303889
     source_dimensions: "4200x3300"
     source_sha256: ec437fbb509ac4d35ebff8fb76f86f2dc927affd1ec7d98f7f847cd422611f89
-    derivative: illustrated/book/assets/06-day-four-asynchronous-cosmic-deployment.jpg
-    derivative_bytes: 1300605
+    derivative: illustrated/book/assets/07-day-four-asynchronous-cosmic-deployment.jpg
+    derivative_bytes: 1223924
     derivative_dimensions: "2560x2011"
-  - position: 7
+  - position: 8
     slug: day-five-water-and-sky-life
     title: "Day Five: Water and Sky Life"
     section: Creation
-    source_file: 07-day-five-water-and-sky-life.png
+    source_file: 08-day-five-water-and-sky-life.png
     source_bytes: 16923584
     source_dimensions: "4200x3300"
     source_sha256: 24f748e832c89d84a44eab4d4a26b1b43cf6876e13fe6a7cc5d89568e34a7a58
-    derivative: illustrated/book/assets/07-day-five-water-and-sky-life.jpg
-    derivative_bytes: 1302152
+    derivative: illustrated/book/assets/08-day-five-water-and-sky-life.jpg
+    derivative_bytes: 1221101
     derivative_dimensions: "2560x2011"
-  - position: 8
+  - position: 9
     slug: day-six-land-life-and-humanity
     title: "Day Six: Land Life and Humanity"
     section: Creation
-    source_file: 08-day-six-land-life-and-humanity.png
+    source_file: 09-day-six-land-life-and-humanity.png
     source_bytes: 18800461
     source_dimensions: "4200x3300"
     source_sha256: 037cadf5207f4be5406887a81ce811f918a8b267f358c1c294e5936f5dd1255d
-    derivative: illustrated/book/assets/08-day-six-land-life-and-humanity.jpg
-    derivative_bytes: 1506619
+    derivative: illustrated/book/assets/09-day-six-land-life-and-humanity.jpg
+    derivative_bytes: 1389045
     derivative_dimensions: "2560x2011"
-  - position: 9
+  - position: 10
     slug: day-six-genesis-2-timeline
     title: "Day Six: Genesis 2 Timeline"
     section: Creation
-    source_file: 09-day-six-genesis-2-timeline.png
+    source_file: 10-day-six-genesis-2-timeline.png
     source_bytes: 18355374
     source_dimensions: "4200x3300"
     source_sha256: 53f607f3a072b02fbf3b5004b4be1698b0d97feaf2452e32f0198edc63eddd49
-    derivative: illustrated/book/assets/09-day-six-genesis-2-timeline.jpg
-    derivative_bytes: 1514181
+    derivative: illustrated/book/assets/10-day-six-genesis-2-timeline.jpg
+    derivative_bytes: 1412494
     derivative_dimensions: "2560x2011"
-  - position: 10
+  - position: 11
     slug: day-seven-rest
     title: "Day Seven: Rest"
     section: Creation
-    source_file: 10-day-seven-rest.png
+    source_file: 11-day-seven-rest.png
     source_bytes: 18569141
     source_dimensions: "4200x3300"
     source_sha256: 4bc6a2cc365d7a5a208f1ff94cd90d740e6cd71968bdc9a71c5b98f58bd3cec8
-    derivative: illustrated/book/assets/10-day-seven-rest.jpg
-    derivative_bytes: 1487386
+    derivative: illustrated/book/assets/11-day-seven-rest.jpg
+    derivative_bytes: 1372390
     derivative_dimensions: "2560x2011"
-  - position: 11
+  - position: 12
     slug: before-the-fall
     title: "Before the Fall: The World We Have Forgotten"
     section: Pre-Fall
-    source_file: 11-before-the-fall-the-world-we-have-forgotten.jpeg
+    source_file: 12-before-the-fall-the-world-we-have-forgotten.jpeg
     source_bytes: 575826
     source_dimensions: "1125x760"
     source_sha256: 6ff4e47888c9a07f3a8c163e6c62ef679d2a1ce5fa64d7ce644a0a8b98e70ade
-    derivative: illustrated/book/assets/11-before-the-fall.jpg
-    derivative_bytes: 357150
+    derivative: illustrated/book/assets/12-before-the-fall.jpg
+    derivative_bytes: 345481
     derivative_dimensions: "1125x760"
-  - position: 12
+  - position: 13
     slug: the-fall-and-the-promise
     title: "The Fall and the Promise"
     section: Fall
-    source_file: 12-the-fall-and-the-promise.png
+    source_file: 13-the-fall-and-the-promise.png
     source_bytes: 13239701
     source_dimensions: "4200x3300"
     source_sha256: d2d8d7e4a63f40661495004d84d0c7fc0946ff8c51de3a9d7a608ef50ff49f7b
-    derivative: illustrated/book/assets/12-the-fall-and-the-promise.jpg
-    derivative_bytes: 1145435
+    derivative: illustrated/book/assets/13-the-fall-and-the-promise.jpg
+    derivative_bytes: 1126469
     derivative_dimensions: "2560x2011"
-  - position: 13
+  - position: 14
     slug: the-fall-and-the-lapsarian-covenant
     title: "The Fall and the Lapsarian Covenant"
     section: Covenant
-    source_file: 13-the-fall-and-the-lapsarian-covenant.png
+    source_file: 14-the-fall-and-the-lapsarian-covenant.png
     source_bytes: 15203094
     source_dimensions: "4200x3300"
     source_sha256: 0d72d79030c53ce0ea7824d129aec43251312d2ec880187acf01796748626a48
-    derivative: illustrated/book/assets/13-the-fall-and-the-lapsarian-covenant.jpg
-    derivative_bytes: 1165901
+    derivative: illustrated/book/assets/14-the-fall-and-the-lapsarian-covenant.jpg
+    derivative_bytes: 1110210
     derivative_dimensions: "2560x2011"
-  - position: 14
+  - position: 15
     slug: the-covenants-of-god
     title: "The Covenants of God"
     section: Covenant
-    source_file: 14-the-covenants-of-god.png
+    source_file: 15-the-covenants-of-god.png
     source_bytes: 12850881
     source_dimensions: "4200x3300"
     source_sha256: 37113ab773639af09ebaf588788a90a15324fb06cc99345c3231fba2dab041dc
-    derivative: illustrated/book/assets/14-the-covenants-of-god.jpg
-    derivative_bytes: 1087045
+    derivative: illustrated/book/assets/15-the-covenants-of-god.jpg
+    derivative_bytes: 1067548
     derivative_dimensions: "2560x2011"
-  - position: 15
+  - position: 16
+    slug: considerations-divider
+    title: "Considerations"
+    section: Considerations
+    source_file: 16-considerations-divider.png
+    source_bytes: 2441288
+    source_dimensions: "1448x1086"
+    source_sha256: d3b0a48b18abf3fb386049be4d95ad00af194308ac0caac36c5196b1a628709d
+    derivative: illustrated/book/assets/16-considerations-divider.jpg
+    derivative_bytes: 604759
+    derivative_dimensions: "1448x1086"
+  - position: 17
     slug: time-is-not-a-mechanism
     title: "Time Is Not a Mechanism"
     section: Considerations
-    source_file: 15-time-is-not-a-mechanism.png
+    source_file: 17-time-is-not-a-mechanism.png
     source_bytes: 15512523
     source_dimensions: "4200x3300"
     source_sha256: 1608e1bea640c55be078e45e8c1c8ae2b396f72927614dcc18b11b9aad2e99b0
-    derivative: illustrated/book/assets/15-time-is-not-a-mechanism.jpg
-    derivative_bytes: 1166690
+    derivative: illustrated/book/assets/17-time-is-not-a-mechanism.jpg
+    derivative_bytes: 1122606
     derivative_dimensions: "2560x2011"
-  - position: 16
+  - position: 18
     slug: radiogenic-heat-budget
     title: "Radiogenic Heat Budget"
     section: Considerations
-    source_file: 16-radiogenic-heat-budget.png
+    source_file: 18-radiogenic-heat-budget.png
     source_bytes: 14617552
     source_dimensions: "4200x3300"
     source_sha256: 61d7bf1d7373b0cb1bb95abb07d3d9922e8948e4cbf4ebf55c744fa049c2ecba
-    derivative: illustrated/book/assets/16-radiogenic-heat-budget.jpg
-    derivative_bytes: 1181470
+    derivative: illustrated/book/assets/18-radiogenic-heat-budget.jpg
+    derivative_bytes: 1143458
     derivative_dimensions: "2560x2011"
-  - position: 17
+  - position: 19
     slug: creation-kinds
     title: "Creation Kinds"
     section: Considerations
-    source_file: 17-creation-kinds.png
+    source_file: 19-creation-kinds.png
     source_bytes: 14677475
     source_dimensions: "4200x3300"
     source_sha256: a38de075cf8435153abce44f1cee3d98397965378a23871fb6777c0864749f54
-    derivative: illustrated/book/assets/17-creation-kinds.jpg
-    derivative_bytes: 1195782
+    derivative: illustrated/book/assets/19-creation-kinds.jpg
+    derivative_bytes: 1152660
     derivative_dimensions: "2560x2011"
-  - position: 18
+  - position: 20
     slug: what-about-the-dinosaurs
     title: "What About the Dinosaurs?"
     section: Considerations
-    source_file: 18-what-about-the-dinosaurs.png
+    source_file: 20-what-about-the-dinosaurs.png
     source_bytes: 18459757
     source_dimensions: "4200x3300"
     source_sha256: af680cc66291346f27d4d417924a4b881b773d63e4d9c806c4a87aa04092e8ae
-    derivative: illustrated/book/assets/18-what-about-the-dinosaurs.jpg
-    derivative_bytes: 1472189
+    derivative: illustrated/book/assets/20-what-about-the-dinosaurs.jpg
+    derivative_bytes: 1401938
     derivative_dimensions: "2560x2011"
-  - position: 19
+  - position: 21
+    slug: miracles-and-the-sovereignty-of-god
+    title: "Miracles and the Sovereignty of God"
+    section: Considerations
+    source_file: 21-miracles-and-the-sovereignty-of-god.png
+    source_bytes: 2807440
+    source_dimensions: "1448x1086"
+    source_sha256: aae7983c6ed0e84a9499b83b6356312073b434b170990b5bdf59e342ed443417
+    derivative: illustrated/book/assets/21-miracles-and-the-sovereignty-of-god.jpg
+    derivative_bytes: 690793
+    derivative_dimensions: "1448x1086"
+    repaired_sha256: 0339d2b453eaf87cc078c643c280aba5a58bf4a50f28a4591c2f377476844ee8
+    repair_note: "Web-publication repair directed by JD 2026-12-02: the supplied plate's Takeaway read 'regalarity'; the letter was erased with matched paper and replaced with a native italic 'u' transplanted from the Synthesis plate's Takeaway ('purposeful'), same book family, native size. The derivative is generated from the repaired file; the supplied source in the owner's collection is unchanged."
+  - position: 22
     slug: synthesis
     title: "God's Word, God's World: The Coherence of the Biblical World Model"
     section: Synthesis
-    source_file: 19-gods-word-gods-world-synthesis.png
-    source_bytes: 2785332
+    source_file: 22-gods-word-gods-world-synthesis.png
+    source_bytes: 2614424
     source_dimensions: "1448x1086"
-    source_sha256: b214951730ca039a4f19313a1d2bb8035e98f6f064b222fb07faabef3674b9d7
-    derivative: illustrated/book/assets/19-synthesis.jpg
-    derivative_bytes: 712660
+    source_sha256: da717ff5d22c0558fdfc46b32202190945282bda1aceb1f85a8628c65db1f12f
+    derivative: illustrated/book/assets/22-synthesis.jpg
+    derivative_bytes: 659243
     derivative_dimensions: "1448x1086"
-  - position: 20
+    repaired_sha256: d698549cd67c78280543f80405f42eafda4c716186042259e8c43ec994731ed3
+    repair_note: "New design replacing the synthesis design filed 2026-12-01. Web-publication repair directed by JD 2026-12-02: a stray apostrophe after 'God' in Key Insights was removed by matched-paper erasure. The derivative is generated from the repaired file; the supplied source in the owner's collection is unchanged."
+  - position: 23
     slug: back-cover
     title: "Back Cover"
     section: Covers
-    source_file: 20-bwm-back-cover.png
+    source_file: 23-bwm-back-cover.png
     source_bytes: 3058899
     source_dimensions: "1415x1112"
     source_sha256: 80ad6e176b5bdc64d3227f57e5bf666891f506feb9fa63bf8007644fbba3a82f
-    derivative: illustrated/book/assets/20-back-cover.jpg
-    derivative_bytes: 496306
+    derivative: illustrated/book/assets/23-back-cover.jpg
+    derivative_bytes: 460137
     derivative_dimensions: "1415x1112"

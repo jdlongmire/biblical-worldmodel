@@ -6,7 +6,7 @@ description: "BWM Illustrated web reader - Day One: Light and Order. Read in the
 
 <figure class="book-plate" markdown="block">
 
-![Plate: Day One, Light and Order - light, darkness, day and night established on the first day of creation.](assets/02-day-one-light-and-order.jpg)
+![Plate: Day One, Light and Order - light, darkness, day and night established on the first day of creation.](assets/03-day-one-light-and-order.jpg)
 
 </figure>
 

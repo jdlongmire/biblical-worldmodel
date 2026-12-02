@@ -53,6 +53,7 @@ nav:
   - Overview: illustrated/index.md
   - Read the Book:
     - "Front Cover": illustrated/book/front-cover.md
+    - "Dear Reader": illustrated/book/dear-reader.md
     - "The Model of Designed Functional Maturity": illustrated/book/the-model-of-designed-functional-maturity.md
     - "Day One: Light and Order": illustrated/book/day-one-light-and-order.md
     - "Day Two: Division of Waters": illustrated/book/day-two-division-of-waters.md
@@ -67,10 +68,12 @@ nav:
     - "The Fall and the Promise": illustrated/book/the-fall-and-the-promise.md
     - "The Fall and the Lapsarian Covenant": illustrated/book/the-fall-and-the-lapsarian-covenant.md
     - "The Covenants of God": illustrated/book/the-covenants-of-god.md
+    - "Considerations": illustrated/book/considerations-divider.md
     - "Time Is Not a Mechanism": illustrated/book/time-is-not-a-mechanism.md
     - "Radiogenic Heat Budget": illustrated/book/radiogenic-heat-budget.md
     - "Creation Kinds": illustrated/book/creation-kinds.md
     - "What About the Dinosaurs?": illustrated/book/what-about-the-dinosaurs.md
+    - "Miracles and the Sovereignty of God": illustrated/book/miracles-and-the-sovereignty-of-god.md
     - "Synthesis: God's Word, God's World": illustrated/book/synthesis.md
     - "Back Cover": illustrated/book/back-cover.md
   - Plate Gallery: illustrated/gallery.md

@@ -6,7 +6,7 @@ description: "BWM Illustrated web reader - Radiogenic Heat Budget. Read in the b
 
 <figure class="book-plate" markdown="block">
 
-![Plate: Radiogenic Heat Budget - radiogenic heat and radiometric decay considered within the model.](assets/16-radiogenic-heat-budget.jpg)
+![Plate: Radiogenic Heat Budget - radiogenic heat and radiometric decay considered within the model.](assets/18-radiogenic-heat-budget.jpg)
 
 </figure>
 

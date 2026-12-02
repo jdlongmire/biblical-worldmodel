@@ -8,7 +8,7 @@ description: The Biblical World Model - An Illustrated Atlas of Creation, Histor
 
 ![The front cover of The Biblical World Model Illustrated: an open Bible before a sunrise over mountains and a river valley, framed by a galaxy, the earth, a dinosaur skull, a DNA helix and the figure of man](book/assets/00-front-cover.jpg)
 
-*The front cover of the book, by James D. (JD) Longmire. The web reader below presents the whole book in its approved order: this cover, nineteen plates, and the back cover. The atlas's earlier cover plate stands in the [Plate Gallery](gallery.md).*
+*The front cover of the book, by James D. (JD) Longmire. The web reader below presents the whole book in its approved order: this cover, twenty-two plates, and the back cover. The atlas's earlier cover plate stands in the [Plate Gallery](gallery.md).*
 
 This sub-site is the home of *BWM Illustrated*, a coffee-table book in the making. The book is built from individual landscape plates - a large hand-coloured plate, concise prose panels, Scripture references, and a statement of what the text states, what is inferred, and what remains a proposal - and this site is where each plate is first published.
 
@@ -44,9 +44,13 @@ Where the plates stand so far:
 
 ## Read the book
 
-The whole book stands here as a click-through volume: front cover, nineteen plates in their approved order, and the back cover. Turn the pages with the Previous and Next buttons or the arrow keys, and open any plate full screen.
+The whole book stands here as a click-through volume: front cover, twenty-two plates in their approved order, and the back cover. Turn the pages with the Previous and Next buttons or the arrow keys, and open any plate full screen.
 
 [Begin Reading](book/front-cover.md){ .book-btn .book-begin }
+
+**Front Matter**
+
+- [Dear Reader](book/dear-reader.md)
 
 **Model**
 
@@ -79,10 +83,12 @@ The whole book stands here as a click-through volume: front cover, nineteen plat
 
 **Considerations**
 
+- [Considerations](book/considerations-divider.md)
 - [Time Is Not a Mechanism](book/time-is-not-a-mechanism.md)
 - [Radiogenic Heat Budget](book/radiogenic-heat-budget.md)
 - [Creation Kinds](book/creation-kinds.md)
 - [What About the Dinosaurs?](book/what-about-the-dinosaurs.md)
+- [Miracles and the Sovereignty of God](book/miracles-and-the-sovereignty-of-god.md)
 
 **Synthesis**
 
@@ -100,7 +106,7 @@ The book's backbone on one plate: one eternal covenant of grace, purposed before
 
 ## Start reading
 
-- [Read the Book](book/front-cover.md) - the whole book as a click-through reader: both covers and all nineteen plates in order.
+- [Read the Book](book/front-cover.md) - the whole book as a click-through reader: both covers and all twenty-two plates in order.
 - [Plate Gallery](gallery.md) - every published plate on one page, each linked to its place in the book and to its record.
 - [The Creation Day Plates](creation-day-plates.md) - the production line, beginning with Day One: Light and Order.
 - [First Concepts (Archived)](first-concepts.md) - the first round of concept artwork, kept as the record of how the book's visual language was worked out.

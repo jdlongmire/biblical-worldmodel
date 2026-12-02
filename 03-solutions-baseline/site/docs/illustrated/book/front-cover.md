@@ -11,5 +11,5 @@ description: "BWM Illustrated web reader - The Biblical World Model Illustrated.
 </figure>
 
 <nav class="flip-nav" aria-label="Flip book">
-<a class="flip-arrow" data-book-next href="../the-model-of-designed-functional-maturity/" aria-label="Next plate">&#8594;</a>
+<a class="flip-arrow" data-book-next href="../dear-reader/" aria-label="Next plate">&#8594;</a>
 </nav>
