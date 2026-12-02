@@ -1,6 +1,6 @@
 # WP-BWM-0039 - BWM Illustrated Web Reader
 
-Status: registered 2026-12-01; built on branch wp/wp-bwm-0039-web-reader, awaiting JD acceptance
+Status: registered 2026-12-01; merged 2026-12-01 (PR #105, 816271d2) and deployed; design correction of 2026-12-01 filed separately
 Owner: Principal Operator / BWM
 Date opened: 2026-12-01
 
@@ -24,6 +24,10 @@ Present BWM Illustrated on the public site as the book it is: a click-through co
 - Landing page: the approved front cover with Begin Reading and a grouped book contents (Model, Creation, Pre-Fall, Fall, Covenant, Considerations, Synthesis), ahead of the existing atlas sections, which are unchanged.
 - Navigation: a Read the Book section in the site navigation under The Illustrated Atlas, listing all 21 pages in sequence.
 - Reader stylesheet (`styles/book-reader.css`) and script (`javascripts/book-reader.js`), registered in mkdocs.yml after the existing entries.
+
+## Design correction (JD, 2026-12-01)
+
+The reader as first built carried titled reading pages with word buttons, a full-screen button, and a caption line on every page. JD corrected the design the same day: a simple flip book - one page per plate, no other text on the page, the cover carrying a next arrow only and every plate after it a back and a next arrow. The 21 pages, the reader stylesheet, and the script were rebuilt to that design (plate image with alt text, arrow links, arrow-key turning, tap or F for full screen). The landing page, sequence manifest, assets, and navigation are unchanged.
 
 ## Verification
 

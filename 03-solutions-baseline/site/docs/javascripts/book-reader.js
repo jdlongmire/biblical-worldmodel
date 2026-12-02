@@ -1,17 +1,17 @@
-/* BWM Illustrated web reader (WP-BWM-0039): arrow-key page turning and full-screen plates.
-   Active only on pages that carry book navigation buttons. */
+/* BWM Illustrated web reader (WP-BWM-0039): arrow-key page turning; tapping or
+   clicking the plate, or pressing F, opens it full screen. Active only on
+   flip-book pages. */
 document.addEventListener("DOMContentLoaded", function () {
   var prev = document.querySelector("[data-book-prev]");
   var next = document.querySelector("[data-book-next]");
-  var fsBtn = document.querySelector("[data-book-fullscreen]");
-  if (!prev && !next && !fsBtn) { return; }
+  var fig = document.querySelector(".book-plate");
+  if (!prev && !next && !fig) { return; }
   function toggleFullScreen() {
-    var fig = document.querySelector(".book-plate");
     if (!fig) { return; }
     if (document.fullscreenElement) { document.exitFullscreen(); }
     else if (fig.requestFullscreen) { fig.requestFullscreen(); }
   }
-  if (fsBtn) { fsBtn.addEventListener("click", toggleFullScreen); }
+  if (fig) { fig.addEventListener("click", toggleFullScreen); }
   document.addEventListener("keydown", function (e) {
     if (e.altKey || e.ctrlKey || e.metaKey) { return; }
     var tag = (e.target && e.target.tagName) || "";
