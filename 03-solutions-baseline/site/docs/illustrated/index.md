@@ -6,9 +6,9 @@ description: The Biblical World Model - An Illustrated Atlas of Creation, Histor
 
 **The Biblical World Model: An Illustrated Atlas of Creation, History, and Reality**
 
-![The cover of the atlas - The Biblical World Model: A Christian Designist Perspective; the Earth ringed by the orbits of the planets, with galaxies at the corners](assets/007-cover-landscape.jpg)
+![The front cover of The Biblical World Model Illustrated: an open Bible before a sunrise over mountains and a river valley, framed by a galaxy, the earth, a dinosaur skull, a DNA helix and the figure of man](book/assets/00-front-cover.jpg)
 
-*The cover of the atlas, adopted 28 November 2026 as the canonical cover. Record [BWM-IL-007](https://github.com/jdlongmire/biblical-worldmodel/blob/main/bwm-illustrated/illustrated-plates/007-cover-landscape.md). The first plate of the line, Day One - Light and Order ([BWM-IL-006](https://github.com/jdlongmire/biblical-worldmodel/blob/main/bwm-illustrated/illustrated-plates/006-day-1-light-and-order-landscape.md)), is on the day plates page.*
+*The front cover of the book, by James D. (JD) Longmire. The web reader below presents the whole book in its approved order: this cover, nineteen plates, and the back cover. The atlas's earlier cover plate stands in the [Plate Gallery](gallery.md).*
 
 This sub-site is the home of *BWM Illustrated*, a coffee-table book in the making. The book is built from individual landscape plates - a large hand-coloured plate, concise prose panels, Scripture references, and a statement of what the text states, what is inferred, and what remains a proposal - and this site is where each plate is first published.
 
@@ -41,6 +41,55 @@ Where the plates stand so far:
   covenant plates gather here as the line grows.
 - The Flood, Nations, and The World to Come await their plates.
 
+
+## Read the book
+
+The whole book stands here as a click-through volume: front cover, nineteen plates in their approved order, and the back cover. Turn the pages with the Previous and Next buttons or the arrow keys, and open any plate full screen.
+
+[Begin Reading](book/front-cover.md){ .book-btn .book-begin }
+
+**Model**
+
+- [The Model of Designed Functional Maturity](book/the-model-of-designed-functional-maturity.md)
+
+**Creation**
+
+- [Day One: Light and Order](book/day-one-light-and-order.md)
+- [Day Two: Division of Waters](book/day-two-division-of-waters.md)
+- [Day Three: Land and Vegetation](book/day-three-land-and-vegetation.md)
+- [Day Four: Heavens Appointed](book/day-four-heavens-appointed.md)
+- [Day Four: Asynchronous Deployment](book/day-four-asynchronous-cosmic-deployment.md)
+- [Day Five: Water and Sky Life](book/day-five-water-and-sky-life.md)
+- [Day Six: Land Life and Humanity](book/day-six-land-life-and-humanity.md)
+- [Day Six: Genesis 2 Timeline](book/day-six-genesis-2-timeline.md)
+- [Day Seven: Rest](book/day-seven-rest.md)
+
+**Pre-Fall**
+
+- [Before the Fall](book/before-the-fall.md)
+
+**Fall**
+
+- [The Fall and the Promise](book/the-fall-and-the-promise.md)
+
+**Covenant**
+
+- [The Fall and the Lapsarian Covenant](book/the-fall-and-the-lapsarian-covenant.md)
+- [The Covenants of God](book/the-covenants-of-god.md)
+
+**Considerations**
+
+- [Time Is Not a Mechanism](book/time-is-not-a-mechanism.md)
+- [Radiogenic Heat Budget](book/radiogenic-heat-budget.md)
+- [Creation Kinds](book/creation-kinds.md)
+- [What About the Dinosaurs?](book/what-about-the-dinosaurs.md)
+
+**Synthesis**
+
+- [Synthesis: God's Word, God's World](book/synthesis.md)
+
+The plates also stand by line on the reading pages below, each with its record.
+
 ## Front plate: The Covenants of God
 
 ![The Covenants of God: one eternal covenant of grace, unfolded in time, from Eden to the New Covenant](assets/018-the-covenants-of-god-landscape.jpg)
@@ -51,6 +100,7 @@ The book's backbone on one plate: one eternal covenant of grace, purposed before
 
 ## Start reading
 
+- [Read the Book](book/front-cover.md) - the whole book as a click-through reader: both covers and all nineteen plates in order.
 - [Plate Gallery](gallery.md) - every published plate on one page, each linked to its place in the book and to its record.
 - [The Creation Day Plates](creation-day-plates.md) - the production line, beginning with Day One: Light and Order.
 - [First Concepts (Archived)](first-concepts.md) - the first round of concept artwork, kept as the record of how the book's visual language was worked out.

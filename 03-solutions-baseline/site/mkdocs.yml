@@ -51,6 +51,28 @@ nav:
     - Do Fossil Footprints Falsify Flood Geology?: publications/responses/fossil-footprints-flood-geology.md
 - The Illustrated Atlas:
   - Overview: illustrated/index.md
+  - Read the Book:
+    - "Front Cover": illustrated/book/front-cover.md
+    - "The Model of Designed Functional Maturity": illustrated/book/the-model-of-designed-functional-maturity.md
+    - "Day One: Light and Order": illustrated/book/day-one-light-and-order.md
+    - "Day Two: Division of Waters": illustrated/book/day-two-division-of-waters.md
+    - "Day Three: Land and Vegetation": illustrated/book/day-three-land-and-vegetation.md
+    - "Day Four: Heavens Appointed": illustrated/book/day-four-heavens-appointed.md
+    - "Day Four: Asynchronous Deployment": illustrated/book/day-four-asynchronous-cosmic-deployment.md
+    - "Day Five: Water and Sky Life": illustrated/book/day-five-water-and-sky-life.md
+    - "Day Six: Land Life and Humanity": illustrated/book/day-six-land-life-and-humanity.md
+    - "Day Six: Genesis 2 Timeline": illustrated/book/day-six-genesis-2-timeline.md
+    - "Day Seven: Rest": illustrated/book/day-seven-rest.md
+    - "Before the Fall": illustrated/book/before-the-fall.md
+    - "The Fall and the Promise": illustrated/book/the-fall-and-the-promise.md
+    - "The Fall and the Lapsarian Covenant": illustrated/book/the-fall-and-the-lapsarian-covenant.md
+    - "The Covenants of God": illustrated/book/the-covenants-of-god.md
+    - "Time Is Not a Mechanism": illustrated/book/time-is-not-a-mechanism.md
+    - "Radiogenic Heat Budget": illustrated/book/radiogenic-heat-budget.md
+    - "Creation Kinds": illustrated/book/creation-kinds.md
+    - "What About the Dinosaurs?": illustrated/book/what-about-the-dinosaurs.md
+    - "Synthesis: God's Word, God's World": illustrated/book/synthesis.md
+    - "Back Cover": illustrated/book/back-cover.md
   - Plate Gallery: illustrated/gallery.md
   - The Creation Day Plates: illustrated/creation-day-plates.md
   - Earth Systems: illustrated/earth-systems.md
@@ -74,9 +96,11 @@ extra_css:
 - styles/site.css
 - styles/link-contrast.css
 - styles/mobile-hero-v2.css
+- styles/book-reader.css
 extra_javascript:
 - javascripts/mathjax.js
 - https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js
+- javascripts/book-reader.js
 copyright: '© 2026 J. D. Longmire · Human-Curated, AI-Enabled (HCAE) · <a href="https://worldmodel.thinxai.net/license/">License &amp; reuse: CC BY 4.0 / MIT</a>'
 hooks:
 - scripts/assets.py
