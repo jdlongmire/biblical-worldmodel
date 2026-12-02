@@ -1,0 +1,33 @@
+id: WP-BWM-0039
+title: BWM Illustrated web reader
+status: in-progress
+scope: >
+  Build a click-through coffee-table book on the BWM GitHub Pages site: the
+  /illustrated/ landing displays the approved front cover with Begin
+  Reading, and all 21 approved images (front cover, 19 plates, back cover)
+  stand as directly linkable pages in the owner-approved sequence, with
+  Previous/Next, Contents and Return to Cover navigation, keyboard page
+  turning, full-screen viewing, accessible alt text, and a main navigation
+  entry. Web derivatives are resolution- and format-optimized only;
+  composition and text are unchanged. A single sequence manifest records
+  the order and the source provenance of every image.
+authority_boundary: >
+  JD approved the reader requirements by bridge handoff on 2026-12-01 and
+  directed the build on a branch for his acceptance the same day. Merge and
+  deployment require JD's acceptance of the filed PR. No public PDF
+  publication is implied or authorized by this package. Source artwork in
+  the owner's Drive collection is read-only input and is never modified.
+actions:
+  - Verify the 21 approved source assets in the canonical collection (byte counts, checksums, dimensions) before publishing
+  - Generate web derivatives (maximum width 2560 px, JPEG) without changing composition or text
+  - Generate the 21 reader pages from the single sequence manifest (bwm-illustrated/web-reader-manifest.yaml)
+  - Landing page: approved front cover, Begin Reading, and the grouped book contents
+  - Main navigation entry for the book; reader stylesheet and keyboard/full-screen script
+  - Validate: strict MkDocs build, the repository verify-build and verify-assets scripts, CI on the exact PR head, link and asset integrity
+verification: >
+  Source MD5 checksums matched against the collection's own checksums for
+  all 21 files at download, and SHA-256 recorded in the sequence manifest;
+  strict local build with the repository's own verification scripts before
+  filing; CI read on the exact PR head; post-merge deployment verification
+  is a separate step after JD acceptance and is reported separately.
+disposition: open

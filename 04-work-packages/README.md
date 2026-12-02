@@ -38,6 +38,7 @@ This register is the repository front-door index for governed BWM work. Individu
 | [WP-BWM-0035](WP-BWM-0035-antediluvian-human-diversity/README.md) | Antediluvian human diversity: creationist models, archaic genomics, Flood bottleneck and fossil chronology | Proposed / research initiated | WP-BWM-0009 + WP-BWM-0014 + Flood interface |
 | [WP-BWM-0037](WP-BWM-0037-unmeasured-epoch/README.md) | The Unmeasured Epoch: federal headship, pre-Fall expansion, and the post-Fall chronology of Genesis 1-5 | Proposed / registration only; research not yet executed | WP-BWM-0009 + WP-BWM-0012 + WP-BWM-0014 + WP-BWM-0018 + WP-BWM-0033 + DFM interface |
 | [WP-BWM-0038](WP-BWM-0038-print-production/README.md) | BWM Illustrated print production: 14 x 11 layflat hardcover print masters, PDF compilation, and proof | Registered 2026-11-29; specification approved, execution planned | Illustrated plate register + print-production specification |
+| [WP-BWM-0039](WP-BWM-0039-web-reader/README.md) | BWM Illustrated web reader: click-through book on the public site, 21 approved images in the approved sequence | Registered 2026-12-01; built on branch, awaiting JD acceptance | WP-BWM-0038 + owner-approved publication sequence (2026-11-30) |
 
 ## Register rules
 
