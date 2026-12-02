@@ -12,3 +12,9 @@
 .book-btn { display: inline-block; padding: 0.45rem 0.95rem; border: 1px solid var(--md-primary-fg-color); border-radius: 0.25rem; color: var(--md-primary-fg-color); background: transparent; font-weight: 600; font-size: 0.85rem; text-decoration: none; cursor: pointer; }
 .book-btn:hover, .book-btn:focus { background: var(--md-primary-fg-color); color: var(--md-primary-bg-color); }
 .book-begin { font-size: 1rem; }
+.flip-stage { position: relative; }
+.flip-stage:fullscreen { background: #101010; display: flex; align-items: center; justify-content: center; }
+#flip-book { margin: 0 auto; box-shadow: 0 2px 14px rgba(0, 0, 0, 0.28); }
+.flip-side { position: absolute; top: 50%; transform: translateY(-50%); z-index: 20; background: var(--md-default-bg-color); opacity: 0.92; cursor: pointer; }
+.flip-prev { left: 0.25rem; }
+.flip-next { right: 0.25rem; }
