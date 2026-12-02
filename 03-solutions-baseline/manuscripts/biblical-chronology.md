@@ -4,7 +4,7 @@
 
 James D. Longmire | ORCID 0009-0009-1383-7698
 
-**Working manuscript v0.1, 2026-12-02. Unreviewed; not approved for publication.** Governed by [WP-BWM-0040](../../04-work-packages/WP-BWM-0040-chronology-synthesis/README.md). Source verification pending.
+**Working manuscript v0.2, 2026-12-02. Unreviewed; not approved for publication.** Governed by [WP-BWM-0040](../../04-work-packages/WP-BWM-0040-chronology-synthesis/README.md). Initial scientific anchor verification completed; comprehensive review pending.
 
 ## Abstract
 
@@ -22,13 +22,15 @@ God establishes creation through direct initialization and genuine creative proc
 
 Adult Adam and reproductively capable vegetation exemplify functional initialization. DFM extends this distinction to planetary architecture, including radiogenic heat and coherent initial isotopic conditions. Ordinary radioactive decay follows initialization. No accelerated decay is proposed. Necessary heat-producing elements do not independently explain all observed isotope concordance; quantitative derivation and independent constraints are required. Historical deposits and fossils must receive warranted historical explanations rather than automatic assignment to initialization.
 
+Patterson (1956, p. 230) reported 4.55 ± 0.07 Ga from lead isotope relationships, supported by agreement among three radiometric methods. His reasoning explicitly includes coeval meteorites, closed systems and common initial lead composition. DFM must provide an independently constrained alternative accounting for these relationships. In a closed parent-daughter system P(t)=P₀ exp(−λt) and D(t)=D₀+P₀[1−exp(−λt)]. Different histories can yield a measured state if initial conditions are unconstrained; cross-system agreement and mineral-specific chemistry restrict that freedom. Mathematical alternatives alone cannot establish physical plausibility.
+
 ## 4. Day Four asynchrony
 
 The model proposes genuine extended cosmic development during one ordinary terrestrial day, followed by synchronization into ordinary operation. Stellar formation, nucleosynthesis, supernovae and light propagation can represent authentic events. Differential elapsed proper time is physically meaningful; this specific creation mechanism remains unvalidated. A spacetime model must account for causal continuity, energy, isotropy and observations.
 
 ## 5. Radiocarbon-informed terrestrial chronology
 
-The practical radiocarbon measurement and calibration horizon motivates an estimated total terrestrial history of 50–60 ka. The IntCal20 calibration curve extends to 55 cal kBP (Reimer et al., 2020; primary verification pending). A measurement horizon is not a maximum age of earth or proof of the estimate. Independent historical constraints must be tested. The majority of the proposed duration belongs before the Fall.
+The practical radiocarbon measurement and calibration horizon motivates an estimated total terrestrial history of 50–60 ka. The IntCal20 calibration curve extends to 55 cal kBP (Reimer et al., 2020, pp. 725–757). A measurement horizon is not a maximum age of earth or proof of the estimate. Reimer et al. (2020) report a fully atmospheric tree-ring calibration to approximately 13,910 cal BP, with older sections integrating multiple archives and corrections. The model must engage those archives and their independent dating assumptions. The calibration endpoint is distinct from laboratory detection limits, which vary with measurement conditions. Independent historical constraints must be tested. The majority of the proposed duration belongs before the Fall.
 
 ## 6. Extended pre-Fall existence
 
@@ -51,8 +53,8 @@ Compare conventional YEC, OEC, evolutionary creation and naturalistic reconstruc
 ## Preliminary references
 
 - Scripture: English Standard Version (ESV).
-- Reimer, P.J. et al. (2020) 'The IntCal20 Northern Hemisphere Radiocarbon Age Calibration Curve (0–55 cal kBP)', Radiocarbon, 62(4), pp. 725–757. https://doi.org/10.1017/RDC.2020.41 (verification pending).
-- Patterson, C. (1956) 'Age of meteorites and the earth', Geochimica et Cosmochimica Acta, 10(4), pp. 230–237. https://doi.org/10.1016/0016-7037(56)90036-9 (candidate, verification pending).
+- Reimer, P.J. et al. (2020) 'The IntCal20 Northern Hemisphere Radiocarbon Age Calibration Curve (0–55 cal kBP)', Radiocarbon, 62(4), pp. 725–757. https://doi.org/10.1017/RDC.2020.41 (primary publisher text inspected).
+- Patterson, C. (1956) 'Age of meteorites and the earth', Geochimica et Cosmochimica Acta, 10(4), pp. 230–237. https://doi.org/10.1016/0016-7037(56)90036-9 (publisher abstract and original p. 230 inspected).
 
 See [corpus traceability](../../04-work-packages/WP-BWM-0040-chronology-synthesis/corpus-traceability.md) and [source ledger](../../04-work-packages/WP-BWM-0040-chronology-synthesis/source-verification-ledger.md).
 
