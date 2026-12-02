@@ -52,6 +52,7 @@ nav:
 - The Illustrated Atlas:
   - Overview: illustrated/index.md
   - Read the Book:
+    - "Flip Book": illustrated/book/index.md
     - "Front Cover": illustrated/book/front-cover.md
     - "Dear Reader": illustrated/book/dear-reader.md
     - "The Model of Designed Functional Maturity": illustrated/book/the-model-of-designed-functional-maturity.md

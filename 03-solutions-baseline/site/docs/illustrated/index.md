@@ -44,9 +44,9 @@ Where the plates stand so far:
 
 ## Read the book
 
-The whole book stands here as a click-through volume: front cover, twenty-two plates in their approved order, and the back cover. Turn the pages with the Previous and Next buttons or the arrow keys, and open any plate full screen.
+The whole book stands here as a click-through volume: front cover, twenty-two plates in their approved order, and the back cover. Turn the pages with the arrows, the arrow keys, or a swipe, and open the book full screen with the F key.
 
-[Begin Reading](book/front-cover.md){ .book-btn .book-begin }
+[Begin Reading](book/index.md){ .book-btn .book-begin }
 
 **Front Matter**
 
@@ -106,7 +106,7 @@ The book's backbone on one plate: one eternal covenant of grace, purposed before
 
 ## Start reading
 
-- [Read the Book](book/front-cover.md) - the whole book as a click-through reader: both covers and all twenty-two plates in order.
+- [Read the Book](book/index.md) - the whole book as a flip book with realistic page turning: both covers and all twenty-two plates in order.
 - [Plate Gallery](gallery.md) - every published plate on one page, each linked to its place in the book and to its record.
 - [The Creation Day Plates](creation-day-plates.md) - the production line, beginning with Day One: Light and Order.
 - [First Concepts (Archived)](first-concepts.md) - the first round of concept artwork, kept as the record of how the book's visual language was worked out.

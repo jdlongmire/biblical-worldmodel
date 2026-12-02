@@ -44,6 +44,7 @@ Allocated WP-BWM-0039 on 2026-12-01 after collision checks against main (registe
 
 Human-Curated, AI-Enabled (HCAE)
 
+
 ## Amendment 2026-12-02 - additions, renumbering, and two directed repairs
 
 The owner added three plates to the canonical collection and renumbered the whole sequence there (files 00-23). Carried-over files are byte-identical renames, verified against the collection's checksums; this amendment republishes the reader at 24 pages in the collection's order:
@@ -58,5 +59,13 @@ Two web-publication repairs were made at JD's direction ("Can you subtly fix tho
 
 - Miracles, Takeaway: "regalarity" corrected to "regularity" - the letter erased with matched paper and replaced with a native italic "u" transplanted from the Synthesis plate's Takeaway ("purposeful"), same book family, native size. Pixel diff confined to the one-letter zone.
 - Synthesis (new design), Key Insights: a stray apostrophe after "God" removed by matched-paper erasure. Pixel diff confined to the apostrophe.
+
+Filed as PR #108 and merged 2026-12-02 (squash commit 04f5d8da); Pages deployment live-verified.
+
+## Amendment 2026-12-02 - realistic page-flip viewer
+
+At JD's direction the book gains a realistic page turn. A flip viewer now stands at /illustrated/book/ (illustrated/book/index.md): all 24 pages in sequence, one landscape page at a time, with a curling page turn, side arrows, arrow keys, swipe on touch devices, and full screen on the F key. Begin Reading on the landing page and the Flip Book entry in the Read the Book navigation open the viewer. The per-plate pages are unchanged and remain the directly linkable form of the book.
+
+The viewer uses the StPageFlip library (page-flip 2.0.7, MIT License, Copyright (c) 2020 Nodlik), vendored into the repository at docs/javascripts/page-flip.browser.min.js (SHA-256 69c3e285e220e0a80083b43643df03fd9fdfd8e7cac80916870569f3b3773f57) with its license at docs/javascripts/page-flip.LICENSE.txt, so the site carries no third-party runtime dependency. The viewer's script (docs/javascripts/book-flip.js) is generated from the sequence manifest, so its page list cannot drift from the book's order.
 
 Human-Curated, AI-Enabled (HCAE)
