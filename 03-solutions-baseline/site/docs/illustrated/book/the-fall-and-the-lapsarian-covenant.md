@@ -6,7 +6,7 @@ description: "BWM Illustrated web reader - The Fall and the Lapsarian Covenant. 
 
 <figure class="book-plate" markdown="block">
 
-![Plate: The Fall and the Lapsarian Covenant - the covenant of grace set at Genesis 3:15, sealed in type and in fact.](assets/13-the-fall-and-the-lapsarian-covenant.jpg)
+![Plate: The Fall and the Lapsarian Covenant - the covenant of grace set at Genesis 3:15, sealed in type and in fact.](assets/14-the-fall-and-the-lapsarian-covenant.jpg)
 
 </figure>
 

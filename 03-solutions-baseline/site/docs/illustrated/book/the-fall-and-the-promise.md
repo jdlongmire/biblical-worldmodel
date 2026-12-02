@@ -6,7 +6,7 @@ description: "BWM Illustrated web reader - The Fall and the Promise. Read in the
 
 <figure class="book-plate" markdown="block">
 
-![Plate: The Fall and the Promise - the fall of man and the first promise of the Seed, Genesis 3:15.](assets/12-the-fall-and-the-promise.jpg)
+![Plate: The Fall and the Promise - the fall of man and the first promise of the Seed, Genesis 3:15.](assets/13-the-fall-and-the-promise.jpg)
 
 </figure>
 

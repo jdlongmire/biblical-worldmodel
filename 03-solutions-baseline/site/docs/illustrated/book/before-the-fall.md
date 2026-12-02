@@ -6,7 +6,7 @@ description: "BWM Illustrated web reader - Before the Fall: The World We Have Fo
 
 <figure class="book-plate" markdown="block">
 
-![Plate: Before the Fall, The World We Have Forgotten - the pre-Fall world in its original goodness.](assets/11-before-the-fall.jpg)
+![Plate: Before the Fall, The World We Have Forgotten - the pre-Fall world in its original goodness.](assets/12-before-the-fall.jpg)
 
 </figure>
 

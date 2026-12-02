@@ -1,6 +1,6 @@
 # WP-BWM-0039 - BWM Illustrated Web Reader
 
-Status: registered 2026-12-01; merged 2026-12-01 (PR #105, 816271d2) and deployed; design correction of 2026-12-01 filed separately
+Status: registered 2026-12-01; built on branch wp/wp-bwm-0039-web-reader, awaiting JD acceptance
 Owner: Principal Operator / BWM
 Date opened: 2026-12-01
 
@@ -25,10 +25,6 @@ Present BWM Illustrated on the public site as the book it is: a click-through co
 - Navigation: a Read the Book section in the site navigation under The Illustrated Atlas, listing all 21 pages in sequence.
 - Reader stylesheet (`styles/book-reader.css`) and script (`javascripts/book-reader.js`), registered in mkdocs.yml after the existing entries.
 
-## Design correction (JD, 2026-12-01)
-
-The reader as first built carried titled reading pages with word buttons, a full-screen button, and a caption line on every page. JD corrected the design the same day: a simple flip book - one page per plate, no other text on the page, the cover carrying a next arrow only and every plate after it a back and a next arrow. The 21 pages, the reader stylesheet, and the script were rebuilt to that design (plate image with alt text, arrow links, arrow-key turning, tap or F for full screen). The landing page, sequence manifest, assets, and navigation are unchanged.
-
 ## Verification
 
 - Sources: all 21 files downloaded from the canonical collection and verified byte-for-byte against the collection's own MD5 checksums; SHA-256 of each source recorded in the manifest. A first download pass lost the last three files after verification (one truncated, two absent on readback); the loss was caught by readback, the three files were re-fetched, and the full set re-verified before derivatives were generated.
@@ -45,5 +41,22 @@ The reader as first built carried titled reading pages with word buttons, a full
 ## Registration note
 
 Allocated WP-BWM-0039 on 2026-12-01 after collision checks against main (register maximum WP-BWM-0038) and the open pull requests (#104, #74, #45, #40, #36), none of which claims the number.
+
+Human-Curated, AI-Enabled (HCAE)
+
+## Amendment 2026-12-02 - additions, renumbering, and two directed repairs
+
+The owner added three plates to the canonical collection and renumbered the whole sequence there (files 00-23). Carried-over files are byte-identical renames, verified against the collection's checksums; this amendment republishes the reader at 24 pages in the collection's order:
+
+- Dear Reader front matter added at position 1 (after the front cover). Read in full at filing; no lettering defects found.
+- Considerations divider added at position 16, opening the Considerations section. Read in full at filing; no lettering defects found.
+- Miracles and the Sovereignty of God added at position 21, the last Considerations plate.
+- The Synthesis plate at position 22 is a new design, replacing the design filed 2026-12-01.
+- The back cover moved to position 23, byte-identical.
+
+Two web-publication repairs were made at JD's direction ("Can you subtly fix those?", 2026-12-02), both recorded per entry in the sequence manifest with the supplied and repaired SHA-256 hashes; the supplied sources in the owner's collection are unchanged, and the derivatives are generated from the repaired files:
+
+- Miracles, Takeaway: "regalarity" corrected to "regularity" - the letter erased with matched paper and replaced with a native italic "u" transplanted from the Synthesis plate's Takeaway ("purposeful"), same book family, native size. Pixel diff confined to the one-letter zone.
+- Synthesis (new design), Key Insights: a stray apostrophe after "God" removed by matched-paper erasure. Pixel diff confined to the apostrophe.
 
 Human-Curated, AI-Enabled (HCAE)

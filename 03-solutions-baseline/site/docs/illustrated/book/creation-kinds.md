@@ -6,7 +6,7 @@ description: "BWM Illustrated web reader - Creation Kinds. Read in the book's ap
 
 <figure class="book-plate" markdown="block">
 
-![Plate: Creation Kinds - created kinds and their variation, after their kind.](assets/17-creation-kinds.jpg)
+![Plate: Creation Kinds - created kinds and their variation, after their kind.](assets/19-creation-kinds.jpg)
 
 </figure>
 

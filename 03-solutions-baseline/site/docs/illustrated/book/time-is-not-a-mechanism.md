@@ -6,11 +6,11 @@ description: "BWM Illustrated web reader - Time Is Not a Mechanism. Read in the 
 
 <figure class="book-plate" markdown="block">
 
-![Plate: Time Is Not a Mechanism - on Timergence: the mere passage of time is not a mechanism of change.](assets/15-time-is-not-a-mechanism.jpg)
+![Plate: Time Is Not a Mechanism - on Timergence: the mere passage of time is not a mechanism of change.](assets/17-time-is-not-a-mechanism.jpg)
 
 </figure>
 
 <nav class="flip-nav" aria-label="Flip book">
-<a class="flip-arrow" data-book-prev href="../the-covenants-of-god/" aria-label="Previous plate">&#8592;</a>
+<a class="flip-arrow" data-book-prev href="../considerations-divider/" aria-label="Previous plate">&#8592;</a>
 <a class="flip-arrow" data-book-next href="../radiogenic-heat-budget/" aria-label="Next plate">&#8594;</a>
 </nav>

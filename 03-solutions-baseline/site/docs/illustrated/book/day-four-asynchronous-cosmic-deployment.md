@@ -6,7 +6,7 @@ description: "BWM Illustrated web reader - Day Four: Asynchronous Cosmic Deploym
 
 <figure class="book-plate" markdown="block">
 
-![Plate: Day Four, Asynchronous Cosmic Deployment - the deployed cosmos under the asynchronous deployment model.](assets/06-day-four-asynchronous-cosmic-deployment.jpg)
+![Plate: Day Four, Asynchronous Cosmic Deployment - the deployed cosmos under the asynchronous deployment model.](assets/07-day-four-asynchronous-cosmic-deployment.jpg)
 
 </figure>
 

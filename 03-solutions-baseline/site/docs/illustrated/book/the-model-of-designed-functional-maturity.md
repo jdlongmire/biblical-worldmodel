@@ -6,11 +6,11 @@ description: "BWM Illustrated web reader - The Model of Designed Functional Matu
 
 <figure class="book-plate" markdown="block">
 
-![Plate: The Model of Designed Functional Maturity - creation deployed complete and functional across the six days, with the designed-maturity framework stated and graded.](assets/01-the-model-of-designed-functional-maturity.jpg)
+![Plate: The Model of Designed Functional Maturity - creation deployed complete and functional across the six days, with the designed-maturity framework stated and graded.](assets/02-the-model-of-designed-functional-maturity.jpg)
 
 </figure>
 
 <nav class="flip-nav" aria-label="Flip book">
-<a class="flip-arrow" data-book-prev href="../front-cover/" aria-label="Previous plate">&#8592;</a>
+<a class="flip-arrow" data-book-prev href="../dear-reader/" aria-label="Previous plate">&#8592;</a>
 <a class="flip-arrow" data-book-next href="../day-one-light-and-order/" aria-label="Next plate">&#8594;</a>
 </nav>

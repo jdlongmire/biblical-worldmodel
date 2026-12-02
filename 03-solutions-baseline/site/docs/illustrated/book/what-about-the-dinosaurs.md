@@ -6,11 +6,11 @@ description: "BWM Illustrated web reader - What About the Dinosaurs?. Read in th
 
 <figure class="book-plate" markdown="block">
 
-![Plate: What About the Dinosaurs? - dinosaurs and the reptile kinds within the biblical account.](assets/18-what-about-the-dinosaurs.jpg)
+![Plate: What About the Dinosaurs? - dinosaurs and the reptile kinds within the biblical account.](assets/20-what-about-the-dinosaurs.jpg)
 
 </figure>
 
 <nav class="flip-nav" aria-label="Flip book">
 <a class="flip-arrow" data-book-prev href="../creation-kinds/" aria-label="Previous plate">&#8592;</a>
-<a class="flip-arrow" data-book-next href="../synthesis/" aria-label="Next plate">&#8594;</a>
+<a class="flip-arrow" data-book-next href="../miracles-and-the-sovereignty-of-god/" aria-label="Next plate">&#8594;</a>
 </nav>

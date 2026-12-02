@@ -6,7 +6,7 @@ description: "BWM Illustrated web reader - Day Six: Land Life and Humanity. Read
 
 <figure class="book-plate" markdown="block">
 
-![Plate: Day Six, Land Life and Humanity - land animals and mankind, made in the image of God.](assets/08-day-six-land-life-and-humanity.jpg)
+![Plate: Day Six, Land Life and Humanity - land animals and mankind, made in the image of God.](assets/09-day-six-land-life-and-humanity.jpg)
 
 </figure>
 

@@ -6,7 +6,7 @@ description: "BWM Illustrated web reader - Day Five: Water and Sky Life. Read in
 
 <figure class="book-plate" markdown="block">
 
-![Plate: Day Five, Water and Sky Life - living creatures fill the waters and birds fly across the expanse.](assets/07-day-five-water-and-sky-life.jpg)
+![Plate: Day Five, Water and Sky Life - living creatures fill the waters and birds fly across the expanse.](assets/08-day-five-water-and-sky-life.jpg)
 
 </figure>
 

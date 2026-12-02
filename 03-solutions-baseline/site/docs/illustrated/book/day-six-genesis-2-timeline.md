@@ -6,7 +6,7 @@ description: "BWM Illustrated web reader - Day Six: Genesis 2 Timeline. Read in 
 
 <figure class="book-plate" markdown="block">
 
-![Plate: Day Six, Genesis 2 Timeline - the formation of man and woman as recounted in Genesis 2.](assets/09-day-six-genesis-2-timeline.jpg)
+![Plate: Day Six, Genesis 2 Timeline - the formation of man and woman as recounted in Genesis 2.](assets/10-day-six-genesis-2-timeline.jpg)
 
 </figure>
 

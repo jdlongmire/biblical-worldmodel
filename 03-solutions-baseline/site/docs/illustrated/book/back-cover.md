@@ -6,7 +6,7 @@ description: "BWM Illustrated web reader - Back Cover. Read in the book's approv
 
 <figure class="book-plate" markdown="block">
 
-![Back cover of The Biblical World Model Illustrated: God's Word. God's World. One Coherent Reality.](assets/20-back-cover.jpg)
+![Back cover of The Biblical World Model Illustrated: God's Word. God's World. One Coherent Reality.](assets/23-back-cover.jpg)
 
 </figure>
 
