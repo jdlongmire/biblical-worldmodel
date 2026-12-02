@@ -1,13 +1,14 @@
-/* BWM Illustrated web reader (WP-BWM-0039): plate presentation and page-turn navigation. */
-.book-plate { margin: 0 0 1rem 0; }
+/* BWM Illustrated web reader (WP-BWM-0039): a simple flip book - one plate per
+   page, arrow navigation, no other text on the page. */
+.book-sr-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.book-plate { margin: 0; }
 .book-plate img { width: 100%; height: auto; display: block; border: 1px solid var(--md-default-fg-color--lightest, #ccc); box-shadow: 0 2px 14px rgba(0, 0, 0, 0.28); }
 .book-plate:fullscreen { background: #101010; display: flex; align-items: center; justify-content: center; }
 .book-plate:fullscreen img { max-height: 100vh; width: auto; max-width: 100vw; }
-.book-actions { margin: 0.5rem 0 1rem 0; }
-.book-nav { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0; }
+.flip-nav { display: flex; justify-content: space-between; margin-top: 0.75rem; }
+.flip-arrow { font-size: 2rem; line-height: 1; text-decoration: none; color: var(--md-primary-fg-color); padding: 0.2rem 1rem 0.45rem 1rem; border: 1px solid var(--md-default-fg-color--lightest, #ccc); border-radius: 0.25rem; }
+.flip-arrow:hover, .flip-arrow:focus { background: var(--md-primary-fg-color); color: var(--md-primary-bg-color); }
+.flip-arrow[data-book-next]:only-child { margin-left: auto; }
 .book-btn { display: inline-block; padding: 0.45rem 0.95rem; border: 1px solid var(--md-primary-fg-color); border-radius: 0.25rem; color: var(--md-primary-fg-color); background: transparent; font-weight: 600; font-size: 0.85rem; text-decoration: none; cursor: pointer; }
 .book-btn:hover, .book-btn:focus { background: var(--md-primary-fg-color); color: var(--md-primary-bg-color); }
 .book-begin { font-size: 1rem; }
-.book-context { color: var(--md-default-fg-color--light); font-size: 0.85rem; }
-.book-contents h3 { margin-bottom: 0.3rem; }
-.book-contents ul { margin-top: 0.2rem; }

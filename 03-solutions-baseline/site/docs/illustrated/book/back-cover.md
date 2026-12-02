@@ -1,23 +1,15 @@
 ---
-description: BWM Illustrated web reader - Back Cover. Read in the book's approved sequence.
+description: "BWM Illustrated web reader - Back Cover. Read in the book's approved sequence."
 ---
 
-# Back Cover
+# Back Cover { .book-sr-title }
 
 <figure class="book-plate" markdown="block">
 
-[![Back cover of The Biblical World Model Illustrated: God's Word. God's World. One Coherent Reality.](assets/20-back-cover.jpg)](assets/20-back-cover.jpg)
+![Back cover of The Biblical World Model Illustrated: God's Word. God's World. One Coherent Reality.](assets/20-back-cover.jpg)
 
 </figure>
 
-<div class="book-actions">
-<button type="button" class="book-btn" data-book-fullscreen>View full screen</button>
-</div>
-
-<nav class="book-nav" aria-label="Book navigation">
-<a class="book-btn" data-book-prev href="../synthesis/">&#8592; Previous: Synthesis: God's Word, God's World</a>
-<a class="book-btn" href="../front-cover/">Return to Cover</a>
-<a class="book-btn" href="../../../">Return to BWM</a>
+<nav class="flip-nav" aria-label="Flip book">
+<a class="flip-arrow" data-book-prev href="../synthesis/" aria-label="Previous plate">&#8592;</a>
 </nav>
-
-<p class="book-context">Back cover of the book.</p>
