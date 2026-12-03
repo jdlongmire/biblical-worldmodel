@@ -4,6 +4,8 @@ description: "BWM Illustrated flip book - turn the pages of The Biblical World M
 
 # The Biblical World Model Illustrated { .book-sr-title }
 
+<p class="flip-hint">Click or tap the page to expand it</p>
+
 <div class="flip-stage" id="flip-stage">
 <div id="flip-book"></div>
 <button class="flip-arrow flip-side flip-prev" id="flip-prev" type="button" aria-label="Previous page">&#8592;</button>
