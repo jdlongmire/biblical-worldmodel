@@ -18,3 +18,9 @@
 .flip-side { position: absolute; top: 50%; transform: translateY(-50%); z-index: 20; background: var(--md-default-bg-color); opacity: 0.92; cursor: pointer; }
 .flip-prev { left: 0.25rem; }
 .flip-next { right: 0.25rem; }
+.flip-zoom { position: absolute; top: 0.25rem; right: 0.25rem; z-index: 20; background: var(--md-default-bg-color); opacity: 0.92; cursor: pointer; }
+.flip-lightbox { position: fixed; inset: 0; z-index: 999; background: rgba(8, 8, 8, 0.95); display: none; align-items: center; justify-content: center; overflow: hidden; touch-action: none; }
+.flip-lightbox.open { display: flex; }
+.flip-lightbox img { max-width: 97vw; max-height: 94vh; cursor: grab; user-select: none; -webkit-user-select: none; }
+.flip-lightbox img:active { cursor: grabbing; }
+.flip-close { position: absolute; top: 0.75rem; right: 0.75rem; z-index: 1000; background: var(--md-default-bg-color); opacity: 0.92; cursor: pointer; }
