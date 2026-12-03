@@ -41,7 +41,11 @@ function initFlipBook() {
   ];
   var pf = new PF(el, {
     width: 1448, height: 1086, size: "stretch",
-    minWidth: 300, maxWidth: 2400, minHeight: 225, maxHeight: 1800,
+    /* One page at a time on every screen (JD's spec): in stretch mode the
+       library chooses portrait exactly when the stage is narrower than
+       twice minWidth, so minWidth is set beyond any real viewport and the
+       book can never open as two-page spreads. */
+    minWidth: 2500, maxWidth: 2600, minHeight: 225, maxHeight: 2000,
     usePortrait: true, showCover: false,
     drawShadow: true, maxShadowOpacity: 0.6,
     flippingTime: 900, autoSize: true,
@@ -61,10 +65,115 @@ function initFlipBook() {
   pf.on("flip", sync);
   if (prev) { prev.addEventListener("click", function () { pf.flipPrev(); }); }
   if (next) { next.addEventListener("click", function () { pf.flipNext(); }); }
+
+  /* Plate lightbox: open the current plate large, with pan and zoom.
+     The expand button opens it; so does a tap on the middle of the page
+     (the corners and edges stay page-turn zones). */
+  var lb = document.getElementById("flip-lightbox");
+  var lbImg = document.getElementById("flip-lightbox-img");
+  var zoomBtn = document.getElementById("flip-zoom");
+  var closeBtn = document.getElementById("flip-close");
+  var lbOpen = false, lbScale = 1, lbX = 0, lbY = 0, lbIndex = 0;
+  function lbApply() {
+    if (lbImg) { lbImg.style.transform = "translate(" + lbX + "px, " + lbY + "px) scale(" + lbScale + ")"; }
+  }
+  function lbShow(idx) {
+    if (!lb || !lbImg) { return; }
+    lbIndex = idx;
+    lbImg.src = images[idx];
+    lbScale = 1; lbX = 0; lbY = 0; lbApply();
+    lb.classList.add("open"); lbOpen = true;
+    document.body.style.overflow = "hidden";
+  }
+  function lbHide() {
+    if (!lb) { return; }
+    lb.classList.remove("open"); lbOpen = false;
+    document.body.style.overflow = "";
+    if (lbIndex !== pf.getCurrentPageIndex()) { pf.turnToPage(lbIndex); }
+  }
+  if (zoomBtn) { zoomBtn.addEventListener("click", function () { lbShow(pf.getCurrentPageIndex()); }); }
+  if (closeBtn) { closeBtn.addEventListener("click", lbHide); }
+  if (lb) { lb.addEventListener("click", function (e) { if (e.target === lb) { lbHide(); } }); }
+  if (lbImg) {
+    lbImg.addEventListener("wheel", function (e) {
+      e.preventDefault();
+      var f = e.deltaY < 0 ? 1.18 : 1 / 1.18;
+      lbScale = Math.min(6, Math.max(1, lbScale * f));
+      if (lbScale === 1) { lbX = 0; lbY = 0; }
+      lbApply();
+    }, { passive: false });
+    lbImg.addEventListener("dblclick", function () {
+      lbScale = lbScale > 1 ? 1 : 2.5;
+      if (lbScale === 1) { lbX = 0; lbY = 0; }
+      lbApply();
+    });
+    var drag = null, pinch = null;
+    lbImg.addEventListener("pointerdown", function (e) {
+      lbImg.setPointerCapture(e.pointerId);
+      if (pinch && e.pointerId !== pinch.id1 && e.pointerId !== pinch.id2) { return; }
+      if (drag && pinch === null) {
+        pinch = { id1: drag.id, id2: e.pointerId, x1: drag.x, y1: drag.y, x2: e.clientX, y2: e.clientY,
+                  d: Math.hypot(e.clientX - drag.x, e.clientY - drag.y), s: lbScale };
+        drag = null;
+      } else if (!pinch) {
+        drag = { id: e.pointerId, x: e.clientX, y: e.clientY, ox: lbX, oy: lbY };
+      }
+    });
+    lbImg.addEventListener("pointermove", function (e) {
+      if (pinch && (e.pointerId === pinch.id1 || e.pointerId === pinch.id2)) {
+        if (e.pointerId === pinch.id1) { pinch.x1 = e.clientX; pinch.y1 = e.clientY; }
+        else { pinch.x2 = e.clientX; pinch.y2 = e.clientY; }
+        var nd = Math.hypot(pinch.x2 - pinch.x1, pinch.y2 - pinch.y1);
+        if (pinch.d > 0) {
+          lbScale = Math.min(6, Math.max(1, pinch.s * nd / pinch.d));
+          if (lbScale === 1) { lbX = 0; lbY = 0; }
+          lbApply();
+        }
+      } else if (drag && e.pointerId === drag.id && lbScale > 1) {
+        lbX = drag.ox + (e.clientX - drag.x);
+        lbY = drag.oy + (e.clientY - drag.y);
+        lbApply();
+      }
+    });
+    function lbEnd(e) {
+      if (pinch && (e.pointerId === pinch.id1 || e.pointerId === pinch.id2)) { pinch = null; drag = null; }
+      else if (drag && e.pointerId === drag.id) { drag = null; }
+    }
+    lbImg.addEventListener("pointerup", lbEnd);
+    lbImg.addEventListener("pointercancel", lbEnd);
+  }
+  var tapFrom = null, tapFlipped = false;
+  pf.on("flip", function () { tapFlipped = true; });
+  if (stage) {
+    stage.addEventListener("pointerdown", function (e) {
+      tapFrom = { x: e.clientX, y: e.clientY, t: Date.now() };
+      tapFlipped = false;
+    });
+    stage.addEventListener("pointerup", function (e) {
+      if (!tapFrom || tapFlipped) { tapFrom = null; return; }
+      var dx = e.clientX - tapFrom.x, dy = e.clientY - tapFrom.y;
+      var r = stage.getBoundingClientRect();
+      var fx = (e.clientX - r.left) / r.width;
+      if (dx * dx + dy * dy < 64 && Date.now() - tapFrom.t < 500 && fx > 0.3 && fx < 0.7
+          && e.target !== prev && e.target !== next && e.target !== zoomBtn) {
+        lbShow(pf.getCurrentPageIndex());
+      }
+      tapFrom = null;
+    });
+  }
+
   document.addEventListener("keydown", function (e) {
     if (e.altKey || e.ctrlKey || e.metaKey) { return; }
     var tag = (e.target && e.target.tagName) || "";
     if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") { return; }
+    if (lbOpen) {
+      if (e.key === "Escape") { lbHide(); }
+      else if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
+        var i = lbIndex + (e.key === "ArrowRight" ? 1 : -1);
+        if (i >= 0 && i < images.length) { lbShow(i); }
+      }
+      return;
+    }
     if (e.key === "ArrowLeft") { pf.flipPrev(); }
     else if (e.key === "ArrowRight") { pf.flipNext(); }
     else if ((e.key === "f" || e.key === "F") && stage) {
