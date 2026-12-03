@@ -21,6 +21,7 @@ Current Integration artifacts:
 - `dfm-ute-biology-ledger.md` — biological evidence and generative-sufficiency questions.
 - `dfm-ute-earth-history-ledger.md` — terrestrial chronology and historical-retrodiction evidence.
 - `dfm-ute-dependency-graph.md` — anti-double-counting map for shared premises, correlated evidence, and derived claims.
+- `designist-interpretive-synthesis/` - Christian Designist interpretive synthesis namespace (WP-BWM-0042): framing and developmental plurality, integrated sequence, PGIR, T1/T2 disturbance regimes, chronological identifiability, and the discrimination programme, integrated through the CMD, DFM, and CHFM interfaces.
 
 Integration does not replace source frameworks or domains. It records how they cohere, conflict, constrain one another, and contribute to whole-WorldModel evaluation.
 

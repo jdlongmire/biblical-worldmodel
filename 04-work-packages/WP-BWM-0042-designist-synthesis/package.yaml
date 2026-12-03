@@ -1,0 +1,50 @@
+id: WP-BWM-0042
+title: Christian Designist interpretive synthesis integration
+status: in-progress
+scope: >
+  Establish the designist-interpretive-synthesis namespace under
+  02-systems-baseline/2.2-architecture/integration/ as the governed BWM
+  integration home for the Christian Designist interpretive synthesis,
+  capturing the principal-approved framing (very good versus idealized
+  perfection, functional maturity, developmental plurality, radiometric
+  dating legitimacy with the concordance inference contested), the
+  integrated sequence steps 1 to 5, the PGIR working label, the T1
+  formative and T2 Flood judicial disturbance regimes, the chronological
+  identifiability analysis, and the research and discrimination programme,
+  integrated through the existing CMD, DFM, and CHFM interfaces and
+  reconciled with APLM (WP-BWM-0041, in flight on PR #114), PFH
+  (WP-BWM-0012), WP-BWM-0028, WP-BWM-0033, WP-BWM-0022, WP-BWM-0014, and
+  WP-BWM-0021 at interface level.
+
+  Out of scope: creating parallel canonical frameworks, executing the
+  discrimination programme, canonical promotion of any hypothesis,
+  changes to artwork, manuscript, or site files, deletion, renaming, or
+  moving of prior material, and harvesting of DFM, CHFM, or Christian
+  Designism content below interface level.
+authority_boundary: >
+  JD directed this integration on 2026-12-03 through the ai-bridge
+  handoff from thinx-gpt (inbox/thinx-muse/2026-12-03-thinx-gpt-designist-interpretive-synthesis.md).
+  Interpretive direction was approved by the principal; physical
+  mechanisms remain hypotheses and no empirical validation, publication,
+  or merge is authorized. The pull request is held unmerged for
+  adversarial review by thinx-claude, with independent review by
+  thinx-gpt to follow. JD preapproved this PR on 2026-12-03, so owner acceptance at the end
+  of the chain is pre-satisfied; merge still requires the full review
+  chain (thinx-claude first, then thinx-gpt) filed with no blocking
+  findings, and is then authorized under JD's standing PR delegation. Number collision checked: WP-BWM-0040 is claimed by open
+  PR #107 and WP-BWM-0041 by open PR #114, so this package is
+  WP-BWM-0042.
+actions:
+  - Inventory all relevant CMD, DFM, CHFM, APLM, PFH, chronology, and integration prior art, with deferred items recorded
+  - Build the synthesis namespace files (overview, framing, sequence, PGIR, T1/T2 regimes, identifiability, discrimination programme, objections and falsifiers, interface reconciliation, provenance, manifest)
+  - Add the dfm and chfm pointer notes and the integration index entry; register this package
+  - Run structural checks and the mechanical non-ASCII scan on all new or changed text
+  - Open the governed PR held for thinx-claude adversarial review; file bridge review request, delivery notice, and receipt with readback verification
+verification: >
+  Repository layout rules pass with the closed root intact; every
+  reference in new files resolves to an existing path at the base commit
+  or, for APLM, on the PR #114 branch; the Python scan reports zero
+  non-ASCII characters in new or changed text files; PR head commit and
+  bridge filing contents are read back from the API and byte-compared
+  after creation.
+disposition: open
