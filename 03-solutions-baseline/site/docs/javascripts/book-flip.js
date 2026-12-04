@@ -9,36 +9,36 @@ function initFlipBook() {
   var PF = (typeof PageFlip !== "undefined") ? PageFlip
     : (window.St && window.St.PageFlip) ? window.St.PageFlip : null;
   if (!PF) {
-    el.innerHTML = '<a href="front-cover/"><img src="assets/00-front-cover.jpg" alt="Front cover of The Biblical World Model Illustrated. Open the book."></a>';
+    el.innerHTML = '<a href="/illustrated/book/front-cover/"><img src="/illustrated/book/assets/00-front-cover.jpg" alt="Front cover of The Biblical World Model Illustrated. Open the book."></a>';
     return;
   }
   el.__flipInit = true;
   var images = [
-    "assets/00-front-cover.jpg",
-    "assets/01-dear-reader.jpg",
-    "assets/02-the-principle-of-revealed-causal-priority.jpg",
-    "assets/03-the-model-of-designed-functional-maturity.jpg",
-    "assets/04-day-one-light-and-order.jpg",
-    "assets/05-day-two-division-of-waters.jpg",
-    "assets/06-day-three-land-and-vegetation.jpg",
-    "assets/07-day-four-heavens-appointed.jpg",
-    "assets/08-day-four-asynchronous-cosmic-deployment.jpg",
-    "assets/09-day-five-water-and-sky-life.jpg",
-    "assets/10-day-six-land-life-and-humanity.jpg",
-    "assets/11-day-six-genesis-2-timeline.jpg",
-    "assets/12-day-seven-rest.jpg",
-    "assets/13-before-the-fall.jpg",
-    "assets/14-the-fall-and-the-promise.jpg",
-    "assets/15-the-fall-and-the-lapsarian-covenant.jpg",
-    "assets/16-the-covenants-of-god.jpg",
-    "assets/17-considerations-divider.jpg",
-    "assets/18-time-is-not-a-mechanism.jpg",
-    "assets/19-radiogenic-heat-budget.jpg",
-    "assets/20-creation-kinds.jpg",
-    "assets/21-what-about-the-dinosaurs.jpg",
-    "assets/22-miracles-and-the-sovereignty-of-god.jpg",
-    "assets/23-synthesis.jpg",
-    "assets/24-back-cover.jpg"
+    "/illustrated/book/assets/00-front-cover.jpg",
+    "/illustrated/book/assets/01-dear-reader.jpg",
+    "/illustrated/book/assets/02-the-principle-of-revealed-causal-priority.jpg",
+    "/illustrated/book/assets/03-the-model-of-designed-functional-maturity.jpg",
+    "/illustrated/book/assets/04-day-one-light-and-order.jpg",
+    "/illustrated/book/assets/05-day-two-division-of-waters.jpg",
+    "/illustrated/book/assets/06-day-three-land-and-vegetation.jpg",
+    "/illustrated/book/assets/07-day-four-heavens-appointed.jpg",
+    "/illustrated/book/assets/08-day-four-asynchronous-cosmic-deployment.jpg",
+    "/illustrated/book/assets/09-day-five-water-and-sky-life.jpg",
+    "/illustrated/book/assets/10-day-six-land-life-and-humanity.jpg",
+    "/illustrated/book/assets/11-day-six-genesis-2-timeline.jpg",
+    "/illustrated/book/assets/12-day-seven-rest.jpg",
+    "/illustrated/book/assets/13-before-the-fall.jpg",
+    "/illustrated/book/assets/14-the-fall-and-the-promise.jpg",
+    "/illustrated/book/assets/15-the-fall-and-the-lapsarian-covenant.jpg",
+    "/illustrated/book/assets/16-the-covenants-of-god.jpg",
+    "/illustrated/book/assets/17-considerations-divider.jpg",
+    "/illustrated/book/assets/18-time-is-not-a-mechanism.jpg",
+    "/illustrated/book/assets/19-radiogenic-heat-budget.jpg",
+    "/illustrated/book/assets/20-creation-kinds.jpg",
+    "/illustrated/book/assets/21-what-about-the-dinosaurs.jpg",
+    "/illustrated/book/assets/22-miracles-and-the-sovereignty-of-god.jpg",
+    "/illustrated/book/assets/23-synthesis.jpg",
+    "/illustrated/book/assets/24-back-cover.jpg"
   ];
   var pf = new PF(el, {
     width: 1448, height: 1086, size: "stretch",
