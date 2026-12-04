@@ -41,3 +41,10 @@ Refactor the public site's front page so the Illustrated flip book is the front-
 ## Registration note
 
 Registered 2026-12-04 at JD's direction. Scope is the front page and the essay series presentation; the reader (WP-BWM-0039) and print production (WP-BWM-0038) are unaffected.
+
+## Amendment 2026-12-04 - sidebar reconciliation and a home link (JD-directed)
+
+JD's review of the deployed front page: "you need to reconcile the sidebars and make sure it has a link back to the home page." Two changes, both on the front page only:
+
+- The site navigation sidebar and the front page's own header were two competing navigation systems, and at desktop widths the sidebar rendered in flow over the full-bleed page (a quirk carried from the previous homepage design). They are now reconciled into one mechanism at every width: the sidebar is an off-canvas drawer on the front page, opened and closed by the page's own menu button (previously mobile-only), exactly as the mobile pattern already worked. No other page's layout changes; the standard sidebar behaviour elsewhere is untouched.
+- The front page's brand header (the BWM mark and name) is now a link to the home page. The drawer's navigation already leads with Home, and every other page reaches home through the standard site header, so the front page's brand was the one header on the site that did not link home.
