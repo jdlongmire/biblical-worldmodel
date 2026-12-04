@@ -6,7 +6,7 @@ description: "BWM Illustrated web reader - Time Is Not a Mechanism. Read in the 
 
 <figure class="book-plate" markdown="block">
 
-![Plate: Time Is Not a Mechanism - on Timergence: the mere passage of time is not a mechanism of change.](assets/17-time-is-not-a-mechanism.jpg)
+![Plate: Time Is Not a Mechanism - on Timergence: the mere passage of time is not a mechanism of change.](assets/18-time-is-not-a-mechanism.jpg)
 
 </figure>
 

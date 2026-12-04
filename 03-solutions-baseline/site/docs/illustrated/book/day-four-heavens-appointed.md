@@ -6,7 +6,7 @@ description: "BWM Illustrated web reader - Day Four: Heavens Appointed. Read in 
 
 <figure class="book-plate" markdown="block">
 
-![Plate: Day Four, Heavens Appointed - the sun, moon and stars set in the expanse for signs, seasons, days and years.](assets/06-day-four-heavens-appointed.jpg)
+![Plate: Day Four, Heavens Appointed - the sun, moon and stars set in the expanse for signs, seasons, days and years.](assets/07-day-four-heavens-appointed.jpg)
 
 </figure>
 

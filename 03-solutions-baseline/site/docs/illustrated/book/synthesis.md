@@ -6,7 +6,7 @@ description: "BWM Illustrated web reader - God's Word, God's World: The Coherenc
 
 <figure class="book-plate" markdown="block">
 
-![Plate: God's Word, God's World - the coherence of the biblical world model, the concluding synthesis.](assets/22-synthesis.jpg)
+![Plate: God's Word, God's World - the coherence of the biblical world model, the concluding synthesis.](assets/23-synthesis.jpg)
 
 </figure>
 
