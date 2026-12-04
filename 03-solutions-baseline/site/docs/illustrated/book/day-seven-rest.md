@@ -6,7 +6,7 @@ description: "BWM Illustrated web reader - Day Seven: Rest. Read in the book's a
 
 <figure class="book-plate" markdown="block">
 
-![Plate: Day Seven, Rest - God rests from the finished work of creation; the day blessed and made holy.](assets/11-day-seven-rest.jpg)
+![Plate: Day Seven, Rest - God rests from the finished work of creation; the day blessed and made holy.](assets/12-day-seven-rest.jpg)
 
 </figure>
 

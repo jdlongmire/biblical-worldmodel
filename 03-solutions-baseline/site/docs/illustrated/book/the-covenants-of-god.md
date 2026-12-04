@@ -6,7 +6,7 @@ description: "BWM Illustrated web reader - The Covenants of God. Read in the boo
 
 <figure class="book-plate" markdown="block">
 
-![Plate: The Covenants of God - one eternal covenant of grace unfolded in time, from Eden to the New Covenant.](assets/15-the-covenants-of-god.jpg)
+![Plate: The Covenants of God - one eternal covenant of grace unfolded in time, from Eden to the New Covenant.](assets/16-the-covenants-of-god.jpg)
 
 </figure>
 

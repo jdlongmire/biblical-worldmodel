@@ -6,7 +6,7 @@ description: "BWM Illustrated web reader - Miracles and the Sovereignty of God. 
 
 <figure class="book-plate" markdown="block">
 
-![Plate: Miracles and the Sovereignty of God - extraordinary acts of God within His creation, from the parting of the sea to the resurrection.](assets/21-miracles-and-the-sovereignty-of-god.jpg)
+![Plate: Miracles and the Sovereignty of God - extraordinary acts of God within His creation, from the parting of the sea to the resurrection.](assets/22-miracles-and-the-sovereignty-of-god.jpg)
 
 </figure>
 
