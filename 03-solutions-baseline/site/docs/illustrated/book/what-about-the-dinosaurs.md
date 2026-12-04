@@ -6,7 +6,7 @@ description: "BWM Illustrated web reader - What About the Dinosaurs?. Read in th
 
 <figure class="book-plate" markdown="block">
 
-![Plate: What About the Dinosaurs? - dinosaurs and the reptile kinds within the biblical account.](assets/20-what-about-the-dinosaurs.jpg)
+![Plate: What About the Dinosaurs? - dinosaurs and the reptile kinds within the biblical account.](assets/21-what-about-the-dinosaurs.jpg)
 
 </figure>
 

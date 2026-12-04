@@ -6,7 +6,7 @@ description: "BWM Illustrated web reader - Day Two: Division of Waters. Read in 
 
 <figure class="book-plate" markdown="block">
 
-![Plate: Day Two, Division of Waters - the expanse separating the waters above from the waters below.](assets/04-day-two-division-of-waters.jpg)
+![Plate: Day Two, Division of Waters - the expanse separating the waters above from the waters below.](assets/05-day-two-division-of-waters.jpg)
 
 </figure>
 

@@ -8,7 +8,7 @@ description: The Biblical World Model - An Illustrated Atlas of Creation, Histor
 
 ![The front cover of The Biblical World Model Illustrated: an open Bible before a sunrise over mountains and a river valley, framed by a galaxy, the earth, a dinosaur skull, a DNA helix and the figure of man](book/assets/00-front-cover.jpg)
 
-*The front cover of the book, by James D. (JD) Longmire. The web reader below presents the whole book in its approved order: this cover, twenty-two plates, and the back cover. The atlas's earlier cover plate stands in the [Plate Gallery](gallery.md).*
+*The front cover of the book, by James D. (JD) Longmire. The web reader below presents the whole book in its approved order: this cover, twenty-three plates, and the back cover. The atlas's earlier cover plate stands in the [Plate Gallery](gallery.md).*
 
 This sub-site is the home of *BWM Illustrated*, a coffee-table book in the making. The book is built from individual landscape plates - a large hand-coloured plate, concise prose panels, Scripture references, and a statement of what the text states, what is inferred, and what remains a proposal - and this site is where each plate is first published.
 
@@ -44,7 +44,7 @@ Where the plates stand so far:
 
 ## Read the book
 
-The whole book stands here as a click-through volume: front cover, twenty-two plates in their approved order, and the back cover. Turn the pages with the arrows, the arrow keys, or a swipe, and open the book full screen with the F key.
+The whole book stands here as a click-through volume: front cover, twenty-three plates in their approved order, and the back cover. Turn the pages with the arrows, the arrow keys, or a swipe, and open the book full screen with the F key.
 
 [Begin Reading](book/index.md){ .book-btn .book-begin }
 
@@ -54,6 +54,7 @@ The whole book stands here as a click-through volume: front cover, twenty-two pl
 
 **Model**
 
+- [The Principle of Revealed Causal Priority](book/the-principle-of-revealed-causal-priority.md)
 - [The Model of Designed Functional Maturity](book/the-model-of-designed-functional-maturity.md)
 
 **Creation**
@@ -106,7 +107,7 @@ The book's backbone on one plate: one eternal covenant of grace, purposed before
 
 ## Start reading
 
-- [Read the Book](book/index.md) - the whole book as a flip book with realistic page turning: both covers and all twenty-two plates in order.
+- [Read the Book](book/index.md) - the whole book as a flip book with realistic page turning: both covers and all twenty-three plates in order.
 - [Plate Gallery](gallery.md) - every published plate on one page, each linked to its place in the book and to its record.
 - [The Creation Day Plates](creation-day-plates.md) - the production line, beginning with Day One: Light and Order.
 - [First Concepts (Archived)](first-concepts.md) - the first round of concept artwork, kept as the record of how the book's visual language was worked out.
