@@ -40,6 +40,7 @@ This register is the repository front-door index for governed BWM work. Individu
 | [WP-BWM-0038](WP-BWM-0038-print-production/README.md) | BWM Illustrated print production: 14 x 11 layflat hardcover print masters, PDF compilation, and proof | Registered 2026-11-29; specification approved, execution planned | Illustrated plate register + print-production specification |
 | [WP-BWM-0039](WP-BWM-0039-web-reader/README.md) | BWM Illustrated web reader: click-through book on the public site, 21 approved images in the approved sequence | Registered 2026-12-01; built on branch, awaiting JD acceptance | WP-BWM-0038 + owner-approved publication sequence (2026-11-30) |
 | [WP-BWM-0043](WP-BWM-0043-homepage-refactor/README.md) | Homepage refactor: the Illustrated flip book front and center, with an essay series beneath it (published essays mapped in, planned essays stubbed) | Registered 2026-12-04; built on branch, awaiting JD acceptance | WP-BWM-0039 web reader + Publications essay stock |
+| [WP-BWM-0044](WP-BWM-0044-revealed-causal-priority/README.md) | Revealed Causal Priority tenet: canonical Foundations statement, companion exposition, and biblical evidence ledger | Implemented on feature branch; held unmerged for adversarial review | WP-BWM-0009 + WP-BWM-0028 + DFM interface + WP-BWM-0039 |
 
 ## Register rules
 
