@@ -41,6 +41,8 @@ This register is the repository front-door index for governed BWM work. Individu
 | [WP-BWM-0039](WP-BWM-0039-web-reader/README.md) | BWM Illustrated web reader: click-through book on the public site, 21 approved images in the approved sequence | Registered 2026-12-01; built on branch, awaiting JD acceptance | WP-BWM-0038 + owner-approved publication sequence (2026-11-30) |
 | [WP-BWM-0043](WP-BWM-0043-homepage-refactor/README.md) | Homepage refactor: the Illustrated flip book front and center, with an essay series beneath it (published essays mapped in, planned essays stubbed) | Registered 2026-12-04; built on branch, awaiting JD acceptance | WP-BWM-0039 web reader + Publications essay stock |
 
+| [WP-BWM-0045](WP-BWM-0045-mereological-optimism/README.md) | Mereological optimism: objective composite unity, constitution, persistence, and programme interfaces | Active exploratory research; initial synthesis developed; promotion pending | WP-BWM-0009 + WP-BWM-0013 + TRT interface |
+
 ## Register rules
 
 - Work-package UIDs must be checked against the live directory and semantically equivalent open work before allocation.
