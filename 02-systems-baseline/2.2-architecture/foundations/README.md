@@ -2,6 +2,8 @@
 
 Purpose: canonical BWM foundations that govern the entire WorldModel across domains and historical categories.
 
+The [Foundational Model Statement](foundational-model-statement.md) integrates the Principal Operator-approved BWM commitments across ontology, history, epistemology, methodology and consummation. Its claim classifications govern interpretation; subordinate implementation hypotheses remain open.
+
 This surface owns BWM integration of:
 
 - ontology and metaphysics;
