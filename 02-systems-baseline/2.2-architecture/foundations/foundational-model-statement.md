@@ -32,6 +32,10 @@ The postdiluvian world developed through ecological recovery, biological adaptat
 
 ## Revelation and historical knowledge
 
+The Bible, comprising the canonical Scriptures of the Old and New Testaments, is the authoritative material source of divine truth for humanity. It has been delivered through history by ordinary human means and extraordinary divine agency. Its human authors exercised genuine agency under the inspiration of the Holy Spirit. Through the recording, collection, preservation and transmission of Scripture, the Holy Spirit exercised sovereign stewardship, faithfully communicating God's revealed Word across generations.
+
+Scripture is divinely inspired, trustworthy and authoritative. Its authority derives from God, and its preservation reflects His providential care for humanity and His Church. Divine inspiration of Scripture is distinguished from the providential preservation and transmission of its text; no claim of individual copyist or translator infallibility is implied. As the written Word of God, Scripture supplies the governing material epistemic authority of BWM, grounded ultimately in God Himself. (2 Timothy 3:16–17; 2 Peter 1:20–21; John 10:35; Isaiah 40:8; Matthew 24:35.)
+
 The accumulated testimony of Scripture and nature bears witness to this history within BWM's interpretation. Both proceed from the same divine Author and are ultimately coherent. Humanity apprehends this testimony through fallen faculties, incomplete knowledge, interpretive presuppositions and active suppression of truth. These conditions contribute to competing reconstructions and confusion and division within the Bride of Christ. Disagreement alone does not demonstrate deliberate suppression by any individual.
 
 Scripture is the primary epistemic authority for biblical-historical claims. Scripture interprets Scripture through immediate and canonical context; nature supplies authentic evidence. Empirical inquiry is a legitimate expression of stewardship. Human interpretations of both are fallible.
