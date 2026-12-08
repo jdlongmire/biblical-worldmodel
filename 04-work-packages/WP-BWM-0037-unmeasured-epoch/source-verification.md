@@ -23,3 +23,11 @@ Date: 2026-12-08. Initial audit; not release clearance.
 - Record independent critique and reconcile every finding before release.
 - No DOI or publication claimed.
 
+
+## Revision 0.2 evidence and figures
+
+- Reimer et al. (2020), Radiocarbon 62(4), 725–757, https://doi.org/10.1017/RDC.2020.41: publisher abstract verifies calibration coverage to 55,000 cal BP. It does not establish a Creation–Fall duration.
+- Hublin et al. (2020), Nature 581, 299–302, https://doi.org/10.1038/s41586-020-2259-z: publisher abstract verifies directly dated human remains and conventional chronology beyond 45 ka. Full sample-level audit pending.
+- Sarfati and Halley original pages rechecked; publication dates confirmed. Remaining linked objections and primary scholarly references require audit.
+- Three publication-staging PNG concepts were redrawn as editable repository-native SVG figures. Figure 2 was corrected to treat radiocarbon as relevant to all hypotheses; H2 cannot accommodate a 50–60 ka interval under its ordinary lifespan reading. Figure 3 includes reassessment of fallible exegesis. Original PNGs remain staging artifacts; GitHub SVGs are maintained sources. Render inspection and print legibility remain release gates.
+- Markdown and SVG remote readback succeeded. Repository-local start, verify, test, wrap, PDF build and independent review have not been executed in this session. No release, DOI or merge claimed.
