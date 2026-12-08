@@ -77,7 +77,7 @@ Historical jurisdiction:
 
 The interval is a BWM historical category. **PFH — Pre-Fall Hypothesis** is the BWM-owned hypothesis space for proposed reconstructions of underdetermined content within that interval.
 
-PFH may investigate duration, demography, geography, settlement, culture, technology, and related development. Inclusion in PFH does not convert a proposal into established history. Extended pre-Fall duration is one hypothesis within PFH, not a defining commitment of the interval.
+PFH may investigate duration, demography, geography, settlement, culture, technology, and related development. Inclusion in PFH does not convert a proposal into established history. The Principal Operator-approved [Foundational Model Statement](foundations/foundational-model-statement.md) (2026-12-08) adopts significant but underdetermined pre-Fall tenure and pre-Fall progeny as BWM interpretive model commitments. This revises the earlier model-level disposition without establishing a quantified duration, demographic reconstruction, or Genesis 5 chronological interpretation. PFH remains the hypothesis space for testing these commitments and their implementations; the historical interval itself is defined by its endpoints.
 
 ### Flood boundary and catastrophic interval
 
