@@ -4,7 +4,7 @@
 
 James D. (JD) Longmire | ORCID: 0009-0009-1383-7698
 
-**Status:** Working scholarly manuscript, revision 0.1, 2026-12-08. WP-BWM-0037. Not peer reviewed; not accepted for release. Repository is the maintained source. Adapted from the author's November 2026 manuscript.
+**Status:** Working scholarly manuscript, revision 0.2, 2026-12-08. WP-BWM-0037. Not peer reviewed; not accepted for release. Repository is the maintained source. Adapted from the author's November 2026 manuscript.
 
 ## Abstract
 
@@ -22,7 +22,11 @@ Let C denote human creation, F the Fall, S Seth's birth, and D Adam's death. The
 - H2: meaningful pre-Fall tenure with reproduction, S−C = 130 and D−C = 930 years.
 - H3: pre-Fall tenure with reproduction and an epoch-specific chronology, S−F = 130 and D−F = 930 years.
 
-H2 and H3 are logically separable. H3 needs affirmative contextual warrant to restrict the scope of Adam's lifespan. No hypothesis denies passage of time before F, and no hypothesis changes years into months. Scripture governs the inquiry; observations, explicit statements, plausible inferences and model hypotheses retain distinct epistemic status. Abduction requires comparison with the strongest available alternatives and cannot treat correlated evidence as independent confirmations.
+Pre-Fall reproduction and the proposed chronological reset are separable hypotheses. H3 needs affirmative contextual warrant to restrict the scope of Adam's lifespan. No hypothesis denies passage of time before F, and no hypothesis changes years into months. Scripture governs the inquiry; observations, explicit statements, plausible inferences and model hypotheses retain distinct epistemic status. Abduction requires comparison with the strongest available alternatives and cannot treat correlated evidence as independent confirmations.
+
+**Figure 1. Competing chronology models.** Schematic comparison, not to scale. H1 and H2 measure from C; H3 measures from F. In H2, the interval before the Fall must be shorter than 130 years if Seth follows the Fall.
+
+![Competing chronology models](figures/unmeasured-epoch/figure-01-competing-chronology-models.svg)
 
 ## 2. Creation mandate and covenantal tenure
 
@@ -71,15 +75,38 @@ Sarfati raises a justice objection to the corporate consequences for hypothetica
 | Genesis 5:3–5 | Ordinary lifespan reading | Ordinary lifespan reading | Requires independently warranted scope restriction |
 | Romans 5 and 8 | Corporate consequences through Adam | Federal compatibility requires defense | Same as H2 |
 
+**Figure 2. Evidence and hypothesis assessment.** Qualitative comparison of interpretive compatibility and outstanding burdens; no numerical scores or probabilities are implied.
+
+![Evidence and hypothesis matrix](figures/unmeasured-epoch/figure-02-evidence-assessment-matrix.svg)
+
 These are qualitative compatibility judgments, not likelihood scores. H1's short interval requires support for its firstbirth and conception assumptions. H2 must demonstrate demographic feasibility within the ordinary lifespan. H3 has the additional positive burden of textual support for its epoch. If inclusive lifespan language cannot be contextually restricted, revise or reject H3 while retaining separate assessment of H2. If evidence establishes firstbirth after the Fall, revise the pre-Fall reproduction claim. If federal representation cannot coherently encompass existing progeny, revise the theological proposal. Human bodily death remains post-Fall under BWM's I-07; any proposed pre-Fall archaeological attribution must respect that boundary and face contrary evidence.
 
-## 8. Conclusion
+## 8. Natural evidence and the candidate duration
+
+Within OAD, Scripture establishes the historical and covenantal boundaries; natural evidence may inform otherwise underdetermined parameters. A candidate pre-Fall interval of 50,000–60,000 elapsed terrestrial years is proposed for investigation under H3. It is neither a scriptural datum nor an established radiocarbon estimate.
+
+Radiocarbon measurements constrain the history of organic samples through decay and the history of carbon exchange. The IntCal20 calibration curve extends to 55,000 calibrated years before present (Reimer et al., 2020). The similarity between this calibration horizon and the proposed interval motivates investigation, but a measurement or calibration limit is not an estimate of the Creation–Fall interval. A calibrated age before present is also not a duration between creation and the Fall: both historical endpoints must be identified independently.
+
+Let T denote the sampling date, t the end of carbon exchange, and R the fraction of modern carbon after appropriate correction. A simplified closed-system model is R = R_initial exp[-λ(T−t)], with λ = ln(2)/5730 yr⁻¹. This illustrates sensitivity to initial carbon inventory and elapsed time; it is not a substitute for conventional radiocarbon reporting, laboratory correction or empirical calibration. Any proposed departure from calibrated chronology must quantitatively account for atmospheric production, reservoir effects, sample exchange, contamination, stratigraphic association and independent calibration archives. Altered boundary conditions cannot be invoked without independent constraints.
+
+Distinguish three sample classes: (i) human artifacts or activity-associated organic material, (ii) nonhuman remains, and (iii) directly dated human remains. Under BWM's post-Fall human mortality constraint, class (iii) cannot represent pre-Fall bodily death. Association with an artifact is not equivalent to direct dating of that artifact or its maker. Redeposition may change context but does not reset a sample's isotopic clock. Ancient human remains therefore present a serious empirical burden: Hublin et al. (2020) report directly dated Homo sapiens remains associated with Initial Upper Palaeolithic artifacts at Bacho Kiro Cave, with conventional chronology extending beyond 45,000 years ago. An OAD interpretation must explain these results and their independent corroboration rather than assigning all early human evidence to the pre-Fall epoch.
+
+A defensible duration estimate requires a registered sample selection protocol, explicit chronology and carbon-cycle models, calibrated uncertainty, sensitivity analysis, and comparisons against conventional chronology and H1/H2. Test whether an independently identifiable boundary separates activity evidence from mortality evidence after accounting for preservation and sampling bias. No such boundary or fit has yet been demonstrated. Reject or revise the candidate window if the joint evidence cannot be reconciled under independently warranted parameters. The present paper identifies a research programme, not a radiocarbon-derived estimate.
+
+**Figure 3. Epistemic integration in Open Age Designism.** Scripture and exegesis constrain model construction; empirical observations inform proposed parameters and test implementation adequacy. Revision includes reassessment of fallible exegesis and model commitments. The 50–60 ka interval is a candidate, not a result.
+
+![Epistemic integration diagram](figures/unmeasured-epoch/figure-03-epistemic-integration.svg)
+
+## 9. Conclusion
 
 The biblical Creation–Fall interval warrants separate investigation. A meaningful pre-Fall tenure and corporate curse are coherent model proposals; the evidence examined here does not demonstrate actual pre-Fall children or the restricted chronology of H3. The principal research task is to assess cumulative explanatory strength without treating textual silence as positive historical evidence. Sarfati's critique helps identify the assumptions and burdens that both approaches must address. Open Age Designism supplies the broader framework while leaving specific implementation and duration open.
 
 ## References and verification status
 
-- Hebrew Bible, Genesis 1–5, 9; New Testament, Romans 5 and 8; 1 Corinthians 15; James 3; Revelation 21. Primary passages; Genesis 3 and 5 Hebrew text accessible at https://www.mechon-mamre.org/p/pt0103.htm and https://www.mechon-mamre.org/p/pt/pt0105.htm. Detailed lexical verification pending.
+- Reimer, P. J. et al. (2020), 'The IntCal20 Northern Hemisphere Radiocarbon Age Calibration Curve (0–55 cal kBP)', Radiocarbon, 62(4), 725–757. https://doi.org/10.1017/RDC.2020.41. Publisher article abstract verified.
+- Hublin, J.-J. et al. (2020), 'Initial Upper Palaeolithic Homo sapiens from Bacho Kiro Cave, Bulgaria', Nature, 581, 299–302. https://doi.org/10.1038/s41586-020-2259-z. Publisher abstract verified.
+
+- Hebrew Bible, Genesis 1–5, 9; New Testament, Romans 5 and 8; 1 Corinthians 15; James 3; Revelation 21. Primary passages; Genesis 3 and 5 Hebrew text accessible at https://www.mechon-mamre.org/p/pt/pt0103.htm and https://www.mechon-mamre.org/p/pt/pt0105.htm. Detailed lexical verification pending.
 - Sarfati, J. (2026), 'Did Adam and Eve have children before the Fall?', Creation Ministries International, 29 July. https://creation.com/en/articles/adam-eve-pre-fall-children. Original article inspected 2026-12-08.
 - Halley, K. (2014), 'Adam and Eve: their lifespans and eternal destinies', Creation Ministries International, 19 February, updated 7 June. https://creation.com/en/articles/adam-eve-lifespans-eternal-destinies. Original exchange inspected 2026-12-08.
 
