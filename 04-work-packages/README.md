@@ -45,6 +45,8 @@ This register is the repository front-door index for governed BWM work. Individu
 
 | [WP-BWM-0046](WP-BWM-0046-ordained-contingency/README.md) | Ordained contingency, quantum correspondence and participatory agency | Active research; foundational candidate developed | WP-BWM-0009 + WP-BWM-0015 + DFM/TRT interfaces |
 
+| [WP-BWM-0047](WP-BWM-0047-foundational-model-statement/README.md) | Foundational Model Statement and architecture reconciliation | Principal-approved scope; implementation and integration tracked by PR | Foundations + WP-BWM-0009 + WP-BWM-0012 + WP-BWM-0037 |
+
 ## Register rules
 
 - Work-package UIDs must be checked against the live directory and semantically equivalent open work before allocation.
