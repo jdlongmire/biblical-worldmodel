@@ -80,4 +80,8 @@ Authoritative maintained manuscript: [The Unmeasured Epoch](../../02-systems-bas
 
 WP-BWM-0047 (PR #124) is a coordination dependency for OAD terminology and model-level disposition, not evidence that the proposed Genesis 5 epoch reading has been established. Maintain the distinct PFH research scope. No Zenodo publication or blog publication before the release gate. Muse's Zenodo capability is confirmed by JD; actual execution and DOI remain to be verified.
 
+## Revision 0.4 execution note, 2026-12-09
+
+Revision 0.4 of the manuscript (cumulative abductive method; work order BWM-0037-0041-CUMULATIVE-20261209) was executed by thinx-muse on a branch stacked on PR #126 and delivered as a PDF to the Drive review folder. JD rulings, 2026-12-09: revision 0.4 is a go; JD call 2 is settled (the paper states how its stance coexists with APLM's adopted PGST, at manuscript section 5); Zenodo is not authorized until JD finishes reviewing and accepts the manuscript, superseding the pipeline table's work-unit-05 expectation as a statement of current authority. APLM-side parallel amendments are recorded as pending in the review-reconciliation addendum (PR #114 merge conflicts). No merge of PR #125, PR #126 or the revision 0.4 pull request is made in this pass.
+
 Human-Curated, AI-Enabled (HCAE)
