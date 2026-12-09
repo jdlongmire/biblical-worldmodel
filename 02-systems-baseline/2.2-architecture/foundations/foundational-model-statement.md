@@ -22,6 +22,18 @@ OAD identifies the integrated BWM creational position; DFM supplies its initiali
 
 Functional maturity means immediate sufficiency for commissioned functions, with intrinsic capacities for continued development, reproduction, adaptation, diversification and ecological interaction. It does not require static perfection, maximal optimization or developmental completion. Terrestrial creation days do not independently determine elapsed time throughout the cosmos.
 
+### Principle of dynamic creational harmony
+
+**Creational goodness requires harmony. It does not necessarily require nonhuman biological perpetuity. The created order was never intended to be stasis.** (Principal Operator formulation, 2026-12-08.)
+
+God established a functionally mature creation with genuine developmental potential. The mandates to reproduce, fill, cultivate, subdue and exercise responsible dominion presuppose temporal development and meaningful change (Genesis 1:11–12, 20–28; 2:15). BWM understands original goodness as functional and relational harmony under God's providence, expressed through ordered growth, reproduction, regeneration, ecological cycling and human stewardship.
+
+Nonhuman biological finitude, including appropriate lifecycle completion and material recycling, is compatible in principle with creational goodness. Scripture does not require the indefinite biological preservation of every nonhuman organism. Lifecycle completion must be distinguished from destructive ecological violence, suffering and corruption; the latter are understood within BWM as disruptions of original harmony. Human bodily mortality is categorically distinct in its covenantal significance and remains governed by the post-Fall constraint (Genesis 2:17; Romans 5:12–19; 1 Corinthians 15:21–22). This principle neither establishes that every proposed nonhuman lifecycle mechanism operated before the Fall nor authorizes projecting present predation, disease or parasitism into the original order.
+
+The Fall subjected an already dynamic creation to futility and corruption (Romans 8:19–23). Local recovery, adaptation and resilience under providence do not constitute reversal of the curse. Isaiah 11:6–9 and 65:25 portray peace and the cessation of destructive interactions; BWM reads these as evidence of restored harmony, without inferring universal nonhuman immortality or a static consummation from those passages. Ultimate liberation from corruption belongs to God's redemptive work.
+
+This is a governing BWM interpretive commitment, not a demonstrated reconstruction of pre-Fall ecology. The specific boundaries of organismal finitude, ecological processes, post-Fall corruption and renewed creation remain subject to exegetical and empirical investigation. Preserve the distinction between the principle of dynamic harmony and domain-level mechanisms.
+
 All humanity descends from the historical Adam and Eve, the original human pair created in the image of God. Humanity is one family sharing common ancestry, inherent dignity, covenantal inheritance and need for redemption. Humanity immediately began fulfilling the stewardship covenant mandate to be fruitful, multiply, fill the earth, subdue it and exercise responsible dominion.
 
 BWM adopts a significant but scripturally underdetermined prelapsarian tenure during which humanity flourished, multiplied and developed knowledge, capabilities and civilization. The original created order supported harmonious ecological relationships and appropriate nonhuman biological lifecycle processes, free from the pervasive corruption, suffering and destructive conditions associated with the curse. The precise ecological distinctions, demographics and duration remain open to exegetical and scientific examination. (Genesis 1–2; 3:20; Acts 17:26.)
@@ -34,7 +46,7 @@ The Fall constituted a spiritual, moral, relational and physical discontinuity. 
 
 As humanity continued to flourish in this cursed state, human sin likewise flourished. Proliferating wickedness, corruption and violence culminated in divine judgment through a catastrophic worldwide cleansing. God graciously preserved Noah, his family and representative terrestrial creatures, providing for continuity of the created order and repopulation. The Noahic covenant reaffirmed the mandate to fill the earth and promised that all flesh would never again be destroyed by a flood.
 
-The postdiluvian world developed through ecological recovery, biological adaptation and diversification, geological and climatic adjustment, migration and civilizational development under transformed conditions. Specific physical mechanisms remain research hypotheses. (Genesis 3–9; Romans 5:12–19; 8:19–23.)
+The postdiluvian world developed through local ecological recovery within the continuing cursed order, biological adaptation and diversification, geological and climatic adjustment, migration and civilizational development under transformed conditions. Specific physical mechanisms remain research hypotheses. (Genesis 3–9; Romans 5:12–19; 8:19–23.)
 
 ## Revelation and historical knowledge
 
