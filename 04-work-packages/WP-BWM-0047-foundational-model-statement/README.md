@@ -19,3 +19,7 @@ I-01/I-02 govern epistemic ordering and canonical interpretation; I-03/I-04 gove
 EBCC-001 v1.0 retrieved from ai-bridge main; target AGENTS, MxM mission/mind/morals/methods, README, architecture, invariants, Foundations index and WP register reviewed. Base main commit: 007e63af429ed5a07d5ecdb3cd38724c68168c2b. GitHub repository read and branch/contents writes verified. Local Git access failed DNS resolution; required repository-local start, verify, test and wrap commands could not be executed against a checkout. Remote checks and PR disposition must be recorded separately; no independent review is claimed. The operator's merge direction is not evidence of successful validation.
 
 Human-Curated, AI-Enabled (HCAE)
+
+## Principal clarification: dynamic creational harmony (2026-12-08)
+
+The Principal directed capture in Foundations of the principle that creational goodness requires harmony, does not necessarily require nonhuman biological perpetuity, and that creation was never intended to be stasis. The foundational statement now distinguishes functional lifecycle completion, destructive ecological disorder, human covenantal mortality, local ecological recovery, and ultimate redemption. Specific mechanisms remain open. Scope: foundational statement only; no change to invariants, website, or external programmes. Remote content readback verified; local scripts and merge remain outstanding.
