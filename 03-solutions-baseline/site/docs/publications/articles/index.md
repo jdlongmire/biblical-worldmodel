@@ -17,3 +17,11 @@ An article's use of an external source does **not** imply that the source's auth
 ## Biology
 
 - [Life Is More Than Its Parts: Denis Noble and the Limits of Reductionist Biology](denis-noble-reductionist-biology.md) — systems biology, multilevel causation, stochasticity, purpose, abiogenesis, and what follows when the living system cannot be reduced to DNA alone.
+
+## In Preparation
+
+Essays in the front-page series that are still being written. Each stub page carries the essay's abstract and its place in the series.
+
+- [The Principle of Revealed Causal Priority](the-principle-of-revealed-causal-priority.md) — revealed events set the boundary conditions for reconstructing history; the wine at Cana is the precedent.
+- [The Deception Objection](the-deception-objection.md) — whether a functionally mature creation would make God a deceiver, answered from the distinction between appearance and testimony.
+- [Time Is Not a Mechanism](time-is-not-a-mechanism.md) — on Timergence: the mere passage of time is not a mechanism of change.

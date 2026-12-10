@@ -40,6 +40,11 @@ This register is the repository front-door index for governed BWM work. Individu
 | [WP-BWM-0038](WP-BWM-0038-print-production/README.md) | BWM Illustrated print production: 14 x 11 layflat hardcover print masters, PDF compilation, and proof | Registered 2026-11-29; specification approved, execution planned | Illustrated plate register + print-production specification |
 | [WP-BWM-0039](WP-BWM-0039-web-reader/README.md) | BWM Illustrated web reader: click-through book on the public site, 21 approved images in the approved sequence | Registered 2026-12-01; built on branch, awaiting JD acceptance | WP-BWM-0038 + owner-approved publication sequence (2026-11-30) |
 | [WP-BWM-0041](WP-BWM-0041-aplm-consolidation/README.md) | Ante-Post Lapsarian Model (APLM) consolidation: single authoritative namespace for pre-Fall, Fall transition, and post-Fall research | Implemented on feature branch 2026-12-03; held unmerged for thinx-claude adversarial review | WP-BWM-0009 + WP-BWM-0012 + WP-BWM-0014 + WP-BWM-0035 + WP-BWM-0037 |
+| [WP-BWM-0043](WP-BWM-0043-homepage-refactor/README.md) | Homepage refactor: the Illustrated flip book front and center, with an essay series beneath it (published essays mapped in, planned essays stubbed) | Registered 2026-12-04; built on branch, awaiting JD acceptance | WP-BWM-0039 web reader + Publications essay stock |
+
+| [WP-BWM-0045](WP-BWM-0045-mereological-optimism/README.md) | Mereological optimism: objective composite unity, constitution, persistence, and programme interfaces | Active exploratory research; initial synthesis developed; promotion pending | WP-BWM-0009 + WP-BWM-0013 + TRT interface |
+
+| [WP-BWM-0046](WP-BWM-0046-ordained-contingency/README.md) | Ordained contingency, quantum correspondence and participatory agency | Active research; foundational candidate developed | WP-BWM-0009 + WP-BWM-0015 + DFM/TRT interfaces |
 
 ## Register rules
 

@@ -6,7 +6,7 @@ description: "BWM Illustrated web reader - Day Three: Land and Vegetation. Read 
 
 <figure class="book-plate" markdown="block">
 
-![Plate: Day Three, Land and Vegetation - dry land and seas gathered, the earth sprouting vegetation.](assets/05-day-three-land-and-vegetation.jpg)
+![Plate: Day Three, Land and Vegetation - dry land and seas gathered, the earth sprouting vegetation.](assets/06-day-three-land-and-vegetation.jpg)
 
 </figure>
 

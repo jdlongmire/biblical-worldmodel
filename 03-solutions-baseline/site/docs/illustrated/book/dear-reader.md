@@ -12,5 +12,5 @@ description: "BWM Illustrated web reader - Dear Reader. Read in the book's appro
 
 <nav class="flip-nav" aria-label="Flip book">
 <a class="flip-arrow" data-book-prev href="../front-cover/" aria-label="Previous plate">&#8592;</a>
-<a class="flip-arrow" data-book-next href="../the-model-of-designed-functional-maturity/" aria-label="Next plate">&#8594;</a>
+<a class="flip-arrow" data-book-next href="../the-principle-of-revealed-causal-priority/" aria-label="Next plate">&#8594;</a>
 </nav>

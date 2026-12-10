@@ -6,7 +6,7 @@ description: "BWM Illustrated web reader - Considerations. Read in the book's ap
 
 <figure class="book-plate" markdown="block">
 
-![Section divider: Considerations - addressing key objections and reframing the evidence.](assets/16-considerations-divider.jpg)
+![Section divider: Considerations - addressing key objections and reframing the evidence.](assets/17-considerations-divider.jpg)
 
 </figure>
 
