@@ -45,3 +45,12 @@ Date: 2026-12-08. Initial audit; not release clearance.
 - All three SVG figures rendered and inspected at print scale. Figure 1 carries the F14 fixes (H1 Fall adjacent to Creation; H3 axis break; conditional H2 note). Figure 2 matches the section 7 table. Figure 3 carries the F16 fixes (no duration in the model-construction box; CHR-002 reassessment arrow to Nature). One technical defect fixed: the Nature box first line in Figure 3 overran its box; rewrapped to four lines.
 - Manuscript byte scan after editorial normalization: zero non-ASCII bytes, zero em dashes.
 - Still open (unchanged): BDB printed-edition pagination, Waltke and O'Connor passage and page, Murray and Walton primary passages (quarantined bibliography; no claim rests on them), prior-art video identification, sample-level audit of Bacho Kiro dates, exact calendar anchor for the Fall under the adopted post-Fall chronology.
+
+## Revision 0.4 addendum, 2026-12-09
+
+- No settled source was re-verified in this pass; the 2026-12-08 verification record above stands, and every citation carried into revision 0.4 was checked against it for accuracy of attribution.
+- New material in revision 0.4 is argument, not new evidence: the cluster architecture (C1-C9), the two-path structure, the seven-criterion comparison, the coexistence statement (section 5), and the dynamic creational harmony framing (section 2, defined in the paper as a descriptive term for the Genesis 1-2 picture; Genesis 1:29-30 and 2:10-12 are its textual basis). No new external source is cited, and no new factual claim rests on an unverified source.
+- Sarfati's fertility-timing premise, flagged at F9 as a possible missing third premise, is now stated explicitly in section 2 as part of the strongest form of his argument; the attributions remain those verified on 2026-12-08.
+- Figure 2 was redrawn for revision 0.4 (two inferential paths; seven-criterion summary), rendered and inspected at print scale; it matches section 7. Figures 1 and 3 are unchanged from revision 0.3.
+- Manuscript byte scan for revision 0.4: zero non-ASCII bytes, zero em dashes.
+- Still open (unchanged): BDB printed-edition pagination, Waltke and O'Connor passage and page, Murray and Walton primary passages (quarantined bibliography; no claim rests on them), prior-art video identification, sample-level audit of Bacho Kiro dates, exact calendar anchor for the Fall under the adopted post-Fall chronology.
