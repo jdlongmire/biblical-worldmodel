@@ -54,3 +54,19 @@ Date: 2026-12-08. Initial audit; not release clearance.
 - Figure 2 was redrawn for revision 0.4 (two inferential paths; seven-criterion summary), rendered and inspected at print scale; it matches section 7. Figures 1 and 3 are unchanged from revision 0.3.
 - Manuscript byte scan for revision 0.4: zero non-ASCII bytes, zero em dashes.
 - Still open (unchanged): BDB printed-edition pagination, Waltke and O'Connor passage and page, Murray and Walton primary passages (quarantined bibliography; no claim rests on them), prior-art video identification, sample-level audit of Bacho Kiro dates, exact calendar anchor for the Fall under the adopted post-Fall chronology.
+
+## Revision 0.5 addendum, 2026-12-09
+
+New verifications executed for the rev 0.5 strengthening programme (full research record: rev05-research.md in the lane workspace). No settled source was re-verified; the records above stand.
+
+- BDB, entry hayah (Strong's 1961), read in the biblehub reproduction: BDB groups the wayhi-plus-years age idiom (Genesis 17:1) with the Kings accession-age notices (2 Kings 8:17; 14:2; 15:2, 33; 18:2). No phase-of-life sense of the idiom was found. Printed-edition pagination remains unverified.
+- Shaw, R. (1845), An Exposition of the Confession of Faith, on 6.3-6.4, read at symbolics.dev: the "ordinary generation" restriction "is obviously introduced in order to exclude our Lord Jesus Christ."
+- Turretin, Institutes, Topic 9, Questions 9-10: question statements verified (Dennison edition table of contents). Q9 affirms immediate and antecedent imputation; Q10 treats depravity propagated by generation. Foundation quotation ("not merely the natural connection... but principally in the moral and federal") as quoted in Strong, Systematic Theology; privative-punishment distinction as quoted in Hodge, Systematic Theology, vol. 2. Turretin's full argument text UNVERIFIED.
+- Murray: published lecture transcripts on the imputation of Adam's sin read (Romans 5:18: the medium of condemnation is the one trespass, not inherited depravity). Romans (NICNT) vol. I, pp. 183-184 known through secondary citation; the 1955 monograph's pagination remains unverified. Neither Murray nor Turretin addresses persons alive at the Fall; the manuscript labels that application an extension.
+- Assyrian King List read in the ANET translation at livius.org (formula "PN, son of PN, ruled for x years"; totals resting on the limmu lists).
+- Exodus 12:40-41 (MT against LXX and SP) and the Judges figures (10:7; 11:26 against 1 Kings 6:1) collated in the UASV textual analysis and the Biblical Training Book of Judges survey, read 2026-12-09.
+- NET Bible notes on Genesis 2:4 read (toledot as heading tracing what became of its subject, citing Woudstra 1970). Woudstra's article itself UNVERIFIED.
+- Waltke and O'Connor: publisher's table of contents verified (ch. 32 Waw + Suffix Conjugation; ch. 33 Waw + Prefix Conjugation; ch. 35 Infinitive Absolute). Chapter contents UNVERIFIED; no grammatical conclusion is attributed to them.
+- HALOT: not accessible this session. UNVERIFIED; unused.
+- Demographic computations executed this session with the section 4 recurrence as specified (implementation reproduced the recorded 19 / 61 / 423 at years 50 / 80 / 130 before extension): H2 window sensitivity (population at Seth by growth duration d: 423 at 130, 132 at 100, 61 at 80, 19 at 50, about 9 at 30); slow-fill values (about 3 at 1,000 years, 20 at 5,000, 200 at 10,000); front-loaded growth to 423 consumes 7.72 of the 33.22-doubling average budget. All values are in section 4 as computed.
+- Manuscript byte scan for revision 0.5: zero non-ASCII bytes, zero em dashes in the manuscript. This addendum is ASCII-only; preserved rows above retain their inherited characters as the unreworded record.
