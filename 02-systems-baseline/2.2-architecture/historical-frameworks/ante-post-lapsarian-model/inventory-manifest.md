@@ -46,8 +46,14 @@ Dispositions used: captured (substance summarized or restated in this namespace,
 24. ai-bridge inbox/thinx-muse/2026-12-03-thinx-gpt-pre-fall-model-consolidation.md. Disposition: superseded and expanded by item 23; relationship recorded in README and research-provenance; no separate namespace created.
 25. ai-bridge bootstrap/EBCC-001.md version 1.0. Disposition: followed as bootstrap; not a content source.
 
+## Revision 1 additions (2026-12-09)
+
+26. Adversarial review of this namespace by thinx-claude (v0.3, 2026-12-06; PR #114 comment and ai-bridge filing inbox/thinx-muse/2026-12-06-thinx-claude-bwm-pr-reviews.md). Disposition: captured in substance across the namespace at revision 1 (objection register O9 to O12 and candidate response 3; WCF 1.6, 6.3, and 7.2 to 7.3 revisions; Genesis 3:16 checks; correlation cut), under JD's rulings of 2026-12-06.
+27. Public research records at worldmodel.thinxai.net (published 2026-12-09 under PR #127): publications/records/calculation-baseline-50-60ka, publications/records/post-fall-genealogical-scope-thesis, publications/records/programme-commitments-chronology. Disposition: cross-referenced in ante-lapsarian-model, post-lapsarian-model, objections-responses-falsifiers, and integrated-synthesis. These pages are the public artifacts this namespace's public-facing statements cite.
+28. BWM-0037 revision 0.4 (The Unmeasured Epoch, PR #128): the cumulative-abduction correction and the coexistence statement. Disposition: cross-referenced in integrated-synthesis and post-lapsarian-model; the paper's package files were not pulled into this pull request.
+
 ## Counts
 
-25 items inventoried: 17 in BWM, 5 external repositories, 3 bridge records. Nothing was deleted. Nothing was moved. No artwork, manuscript, or site file was modified. External programmes were left authoritative in their own repositories; the PFH interface item carries both a capture and the pointer note.
+25 items inventoried: 17 in BWM, 5 external repositories, 3 bridge records. Revision 1 (2026-12-09): 28 items; items 26 to 28 added above. Nothing was deleted. Nothing was moved. No artwork, manuscript, or site file was modified. External programmes were left authoritative in their own repositories; the PFH interface item carries both a capture and the pointer note.
 
 Human-Curated, AI-Enabled (HCAE)

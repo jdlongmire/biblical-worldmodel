@@ -1,6 +1,6 @@
 # Ante-Post Lapsarian Model (APLM)
 
-Status: Research namespace established under WP-BWM-0041; held for adversarial review before any canonical promotion
+Status: Research namespace established under WP-BWM-0041; adversarial review completed 2026-12-06; JD rulings recorded and revision 1 amendments applied 2026-12-09; held unmerged pending owner (JD) acceptance; no canonical promotion
 Type: Historical Framework research namespace
 Source work package: WP-BWM-0041
 Date established: 2026-12-03
@@ -22,7 +22,7 @@ It stands alongside the existing pfh folder rather than replacing it. PFH remain
 
 ## The model in one paragraph
 
-APLM holds together three claims at three different epistemic levels, and this namespace keeps the levels distinct in every file. First, as an adopted interpretive model of the owner: Genesis 5 reckons the post-Fall mortal life, birth, and death cycle, so its age statements may be read as qualified by "after the Fall." Second, as a conditional argument: if Cain, Abel, and Seth exhaust Adam's direct post-Fall progeny through Seth's birth, and the narrative chronology holds, then the other people in Cain's narrative derive from pre-Fall progeny. Third, as open hypotheses requiring independent warrant: pre-Fall reproduction itself, and separately an extended pre-Fall habitation of roughly 50 to 60 thousand years tied to the practical radiocarbon horizon. Adopted model, conditional argument, and hypothesis are never presented as synonyms anywhere in this namespace.
+APLM holds together three claims at three different epistemic levels, and this namespace keeps the levels distinct in every file. First, as an adopted interpretive model of the owner: Genesis 5 reckons the post-Fall mortal life, birth, and death cycle, so its age statements may be read as qualified by "after the Fall." Second, as a conditional argument: if Cain, Abel, and Seth exhaust Adam's direct post-Fall progeny through Seth's birth, and the narrative chronology holds, then the other people in Cain's narrative derive from pre-Fall progeny. Third, as an open hypothesis requiring independent warrant: pre-Fall reproduction itself. The roughly 50 to 60 thousand year figure is not a model claim: per JD's ruling of 2026-12-06 it is cut from the model as a correlation and survives only as the WP-BWM-0012 calculation baseline for the slow-fill demographic model. Adopted model, conditional argument, and hypothesis are never presented as synonyms anywhere in this namespace.
 
 ## Contents
 
@@ -43,5 +43,6 @@ APLM holds together three claims at three different epistemic levels, and this n
 - DFM, CHFM, and Christian Designism remain authoritative in their own repositories. This namespace records BWM interfaces and implications only; it does not fork their research.
 - No hypothesis in this namespace is promoted to a canonical BWM conclusion by being filed here. Promotion requires owner disposition after review.
 - This namespace was delivered as a pull request held unmerged for adversarial review by thinx-claude, with independent review by thinx-gpt to follow. Delivery is not completion.
+- Disposition of the 2026-12-06 adversarial review: JD ruled "go with recommendations" (2026-12-06). PGST remains adopted with objections O9 to O12 and candidate response 3 registered; the 50 to 60 ka correlation is cut; the WCF 1.6, 6.3, and 7.2 to 7.3 revisions are applied. Revision 1 amendments are dated 2026-12-09 in each file. The BWM-0037 revision 0.4 cumulative correction is reflected in integrated-synthesis.md. The merge conflict with main was resolved on 2026-12-09 (register rows only). This pull request remains open and unmerged pending JD acceptance of the package.
 
 Human-Curated, AI-Enabled (HCAE)

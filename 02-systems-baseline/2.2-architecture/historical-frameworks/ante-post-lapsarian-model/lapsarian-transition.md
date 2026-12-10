@@ -1,6 +1,6 @@
 # APLM Lapsarian Transition
 
-Status: Working model under WP-BWM-0041; held for adversarial review
+Status: Working model under WP-BWM-0041; adversarial review completed 2026-12-06; revision 1 amendments applied 2026-12-09
 Parent: ante-post-lapsarian-model/README.md
 
 ## The Fall as boundary
@@ -19,9 +19,11 @@ The owner holds a positional naming for the covenant of grace across its adminis
 
 The lapsarian covenant is therefore not a second, unrelated covenant. It is the covenant of grace in its post-Fall administration, announced in judgment speech, before any post-Fall birth is narrated. That ordering matters to APLM: grace is announced to the pair while, on the APLM reading, the question of who else was living remains a question about the pre-Fall side of the boundary.
 
+Relation to WCF 7.2 to 7.3 (recorded 2026-12-09). The Confession's own naming differs from the owner's positional naming above: 7.2 states that "the first covenant made with man was a covenant of works", and 7.3 that after the Fall the Lord made "a second, commonly called the covenant of grace" (wording checked 2026-12-06). The owner's naming, which calls the Edenic arrangement the covenant of grace in its first administration in time, is therefore not the Confession's naming, and this namespace, which names WCF as its control, records the divergence rather than smoothing it over. The owner's naming is his settled positional view and is his to hold; how it is to be stated relative to 7.2 to 7.3 remains an open item for the owner (review call 3, 2026-12-06).
+
 ## Federal headship at the boundary
 
-Adam stands as federal head over the human household under his representative headship and over the terrestrial creation placed under human stewardship (WP-BWM-0012, covenant-federal-headship.md). Romans 5:12 to 21 is the principal headship control and 1 Corinthians 15:22 its summary: in Adam all die. APLM preserves the source package's distinction between guilt and consequence: Adam is personally guilty of covenant transgression; humanity under his headship enters the fallen mortal condition; creation under his stewardship is subjected to curse; individual moral guilt attaches to actual sin. If pre-Fall progeny existed, they fall under the consequence side of that distinction as members of the household under Adam's headship. APLM does not claim that Adam's personal guilt is biologically transmitted.
+Adam stands as federal head over the human household under his representative headship and over the terrestrial creation placed under human stewardship (WP-BWM-0012, covenant-federal-headship.md). Romans 5:12 to 21 is the principal headship control and 1 Corinthians 15:22 its summary: in Adam all die. APLM preserves the source package's distinction between guilt and consequence, restated at revision 1 (2026-12-09) in the terms of WCF 6.3, the control this namespace adopts: "They being the root of all mankind, the guilt of this sin was imputed, and the same death in sin and corrupted nature" is conveyed to all their posterity "by ordinary generation" (wording checked 2026-12-06). Adam is personally guilty of covenant transgression; the guilt of his sin is imputed to his posterity, and death in sin and a corrupted nature are conveyed to them; creation under his stewardship is subjected to curse. Imputation is not biological transmission, and APLM does not claim that Adam's personal guilt is biologically transmitted. One question the Confession's wording does not settle is recorded as an open obligation (register O8): 6.3 conveys corrupted nature by ordinary generation, which cannot apply to persons already born before the Fall. If pre-Fall progeny existed, their fallen state would need imputation alone, with corruption following as penalty; the mode of their participation is not settled here.
 
 ## Interfaces
 

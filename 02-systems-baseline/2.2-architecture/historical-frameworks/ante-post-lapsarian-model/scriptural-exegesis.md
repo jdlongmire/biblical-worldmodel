@@ -1,6 +1,6 @@
 # APLM Scriptural Exegesis
 
-Status: Working exegesis under WP-BWM-0041; held for adversarial review
+Status: Working exegesis under WP-BWM-0041; adversarial review completed 2026-12-06; revision 1 amendments applied 2026-12-09
 Parent: ante-post-lapsarian-model/README.md
 Translation basis: ESV throughout. Paraphrases are labelled as paraphrase; quotation is kept short.
 
@@ -14,7 +14,9 @@ Marriage is instituted and the pair are naked and unashamed. The one-flesh union
 
 ## Genesis 3:16 (express text, with a grammatical limit)
 
-To the woman God says, in paraphrase, that He will surely multiply her pain in childbearing. The Hebrew construction uses an infinitive absolute with a finite verb of the same root (harbah arbeh), an intensifying construction: multiplying, I will multiply. Two readings of the experiential implication are coherent. On an experiential reading, pain that is multiplied is pain already known in some measure, which would cohere with prior childbearing. On a prospective reading, the sentence announces the multiplication of pain relative to the painless or lesser condition that childbearing would have had, without requiring a prior instance. APLM records the grammatical verdict plainly: prior childbirth is coherent with the construction but is not grammatically entailed by it. Any use of Genesis 3:16 as positive proof of pre-Fall births overstates the grammar and is not made in this namespace. The related noun for pain or toil (itsabon) also appears for the man's agricultural labor in Genesis 3:17, which supports reading the pair of judgments as intensifications of already instituted work, but that parallel is an argument from analogy, level 3 at strongest.
+To the woman God says, in paraphrase, that He will surely multiply her pain in childbearing. The Hebrew construction uses an infinitive absolute with a finite verb of the same root (harbah arbeh), an intensifying construction: multiplying, I will multiply. Two readings of the experiential implication are coherent. On an experiential reading, pain that is multiplied is pain already known in some measure, which would cohere with prior childbearing. On a prospective reading, the sentence announces the multiplication of pain relative to the painless or lesser condition that childbearing would have had, without requiring a prior instance. APLM records the grammatical verdict plainly: prior childbirth is coherent with the construction but is not grammatically entailed by it. Any use of Genesis 3:16 as positive proof of pre-Fall births overstates the grammar and is not made in this namespace. The related noun for pain or toil (itsabon) also appears for the man's agricultural labor in Genesis 3:17, which supports reading the pair of judgments as intensifications of already instituted work, but that parallel is an argument from analogy, level 3 at strongest in the original filing and downgraded at revision 1 (next paragraph).
+
+Revision 1 (2026-12-09). The intensifying construction harbah arbeh recurs at Genesis 16:10 (to Hagar, of offspring not yet born) and 22:17 (to Abraham, of offspring when the line of promise had one son), where the thing multiplied has no prior instances of the relevant kind or the multiplication is plainly prospective (forms checked 2026-12-06). The construction is therefore neutral: it gives the experiential reading no grammatical support at all, and "coherent" holds only in the trivial sense that the grammar does not exclude it. The itsabon parallel is downgraded accordingly: work is attested before the Fall (Genesis 2:15, express text) and childbearing is not, so the parallel assumes the premise it would be used to support. It is recorded as consistency only and cannot be used for PRT without circularity.
 
 ## Genesis 3:20 (express text; force disputed)
 
@@ -24,6 +26,8 @@ Adam names his wife Eve, in the text's own explanation, because she was the moth
 
 Cain fears that anyone who finds him will kill him; God marks him against avengers; Cain knows his wife; Cain builds a city and names it for his son Enoch. The narrative presupposes a social world wider than a single household: potential avengers, a wife, and enough people for a city to be a meaningful project. The text specifies neither the size of the city, nor the elapsed intervals, nor the wife's origin. Level: express text for fear, mark, wife, and city; the demographic source of that wider world is precisely the question the exhaustiveness dilemma addresses in objections-responses-falsifiers.md.
 
+Revision 1 (2026-12-09): of this material only Cain's fear (4:14) is tied to a time, his sentence; and that fear can be prospective ("whoever finds me" in the future). The Cainite line of 4:17 to 24 is topically arranged and runs past Seth's birth in 4:25, so Cain's marriage and city have no fixed temporal relation to Seth's birth. The dilemma's temporal force therefore reduces to 4:14 alone (registered as objection O10).
+
 ## Genesis 4:25 to 26 (express text; limited reach)
 
 Seth is born to Adam and Eve after Abel's death, and Eve's speech treats Seth as appointed in Abel's place. In Seth's line, with Enosh, people begin to call on the name of the LORD. This verse is dated by the narrative after Seth. It therefore does not, by itself, establish any population before the Fall, and APLM records that limit explicitly against looser uses of the owner's original five-premise form, in which this verse appeared as a premise about people already living.
@@ -31,6 +35,8 @@ Seth is born to Adam and Eve after Abel's death, and Eve's speech treats Seth as
 ## Genesis 5:1 to 5 (express text; scope is the question)
 
 Verses 1 to 2 form a creation prologue: God creates man in His likeness, male and female, blesses them, and names them Man. Verse 3 states that when Adam had lived 130 years he fathered a son in his own likeness, Seth. Verse 4 gives 800 further years and other sons and daughters. Verse 5 totals 930 years and records that Adam died. The recurrent pattern of the chapter is years, begetting, further years, total, and death, with Enoch as the stated exception to the death refrain. The scope question, whether the 130 and 930 count from creation or from the Fall, is the subject of post-lapsarian-model.md. Nothing in the wording of verses 1 to 5 states its own zero point; both the conventional reading (zero at creation) and the APLM reading (zero at the Fall) are interpretations of the formula, not translations of it.
+
+Revision 1 (2026-12-09) records two checks against the scope responses in post-lapsarian-model.md. Genesis 3:22 uses the same verb (chayah, Qal perfect) for the deathless life Adam would have had ("live forever") as 5:5 uses for Adam's lived years, which counts against restricting "lived" to mortal life. And 5:2's "in the day of their being created" (beyom hibbare'am) names the creation day in the clause immediately before the 130 years of 5:3, which counts against treating the prologue as set apart from the reckoning. Both are registered as objections O11 and O12; PGST remains adopted with them open.
 
 ## Genesis 9:6 (express text; control on likeness arguments)
 

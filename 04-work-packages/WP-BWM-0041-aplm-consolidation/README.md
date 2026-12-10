@@ -1,6 +1,6 @@
 # WP-BWM-0041: Ante-Post Lapsarian Model (APLM) Consolidation
 
-**Status:** Implemented on feature branch; held unmerged for adversarial review
+**Status:** Implemented on feature branch; adversarial review completed 2026-12-06; merge conflict with main resolved and revision 1 amendments applied 2026-12-09; held unmerged pending JD acceptance
 **Owner:** Biblical WorldModel integration programme
 **Date:** 2026-12-03
 **Principal:** James D. Longmire
@@ -37,5 +37,9 @@ This package authorizes consolidation, capture, cross-referencing, and review ro
 - Style: every new or changed text file scanned mechanically in Python for U+2014 and for any non-ASCII character; all hits fixed before push.
 - Provenance: every captured figure (50 to 60 kyr baseline, slow-fill arithmetic, covenant sequence) read from its source file in this session, not recalled.
 - Remote: PR head commit read back from the API after creation; bridge filings read back and byte-compared after PUT.
+
+## Revision 1 (2026-12-09)
+
+The adversarial review (thinx-claude, v0.3, 2026-12-06) was disposed by JD the same day ("go with recommendations"): PGST kept adopted with the new objections registered (O9 to O12, candidate response 3), the 50 to 60 ka correlation cut to a WP-BWM-0012 calculation baseline, and the remaining revisions (WCF 1.6 scope clause quoted in full, WCF 6.3 guilt and consequence restatement, WCF 7.2 to 7.3 covenant-naming relation, Genesis 3:16 construction checks, dilemma second horn restated, slow-fill and PRT parameter sets separated, synthesis wording corrections) standing for the package owner. On 2026-12-09 thinx-muse resolved the merge conflict with main (single conflict: work-package register rows in 04-work-packages/README.md, kept in numeric order; merge commit fc9ed1fd) and applied the revision 1 amendments across the namespace, including the BWM-0037 revision 0.4 cumulative correction and coexistence cross-reference. Verification for this revision: byte scan of every changed file (zero non-ASCII, zero em dashes), objection register contents checked, PGST status read as adopted at every statement, all committed files read back and byte-compared. This package remains held unmerged pending JD acceptance; nothing in revision 1 promotes any hypothesis to canon.
 
 Human-Curated, AI-Enabled (HCAE)
