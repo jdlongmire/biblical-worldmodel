@@ -66,3 +66,7 @@ This package is ready for JD's review when:
 Open. Registration only. Research execution awaits the normal review path, and the proposed revised paper and integration recommendations require JD acceptance before any integration.
 
 Human-Curated, AI-Enabled (HCAE)
+
+## Authorial disposition update (2026-12-02)
+
+JD explicitly confirmed post-Fall-only mortal chronology as his settled interpretive position. This updates the recorded authorial stance; the research and verification obligations above remain open. Integrated paper development is governed by [WP-BWM-0040](../WP-BWM-0040-chronology-synthesis/README.md). No empirical validation or completed exegetical review is implied.

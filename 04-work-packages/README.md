@@ -45,6 +45,8 @@ This register is the repository front-door index for governed BWM work. Individu
 
 | [WP-BWM-0046](WP-BWM-0046-ordained-contingency/README.md) | Ordained contingency, quantum correspondence and participatory agency | Active research; foundational candidate developed | WP-BWM-0009 + WP-BWM-0015 + DFM/TRT interfaces |
 
+| [WP-BWM-0040](WP-BWM-0040-chronology-synthesis/README.md) | Integrated scholarly biblical chronology | Draft capture; review pending | WP-BWM-0037 + PFH + DFM + FCD/CAC |
+
 ## Register rules
 
 - Work-package UIDs must be checked against the live directory and semantically equivalent open work before allocation.
