@@ -21,6 +21,7 @@ This register retains substantive objections in their strongest useful form. An 
 | BWM-OBJ-002 | Separating observation from historical inference selectively undermines historical science. | BWM epistemology | Burden remains | Apply the same observation/model/initial-condition decomposition symmetrically to BWM and conventional reconstructions. |
 | BWM-OBJ-003 | Functional maturity makes God a trickster: a young cosmos can be initialized to look old, collapsing into Last Thursdayism. | DFM / functional maturity | Answered; technical burden remains | Constrain functional and causal maturity against fabricated chronicle; model history-shaped astronomical information across the creation boundary. |
 | BWM-OBJ-004 | A universe this vast and materially extravagant is wasteful if it was designed substantially with humanity in view. | BWM doctrine of creation / design inference | Answered at the objective-function level | Do not overclaim that every cosmic feature has a known human-facing purpose; continue investigating physical and theological functions. |
+| BWM-OBJ-005 | Can an appeal to God shield any failed explanation? | Providence and historical inference | Burden remains | Give independent warrant for each exception and state what could defeat the model. |
 
 ## BWM-OBJ-003 — "Trickster God," Last Thursdayism, and distant supernovae
 
@@ -115,5 +116,23 @@ If BWM claimed that every apparently extraneous cosmic feature has a specific hu
 - BWM-OBJ-003: functional maturity, causal reality, and fabricated chronicle
 - Psalm 8; Psalm 19; Psalm 104; Job 38–41; Romans 1:20
 
+
+## BWM-OBJ-005 { #bwm-obj-005 }
+
+### Strongest form
+
+A programme that credits God for regularity and invokes Him again whenever a forecast fails appears to accommodate every possible result.
+
+### Response
+
+The [theological claim](foundations.md#the-god-of-the-system-thesis) is about dependence. A physical model goes further by specifying conditions and consequences. Providence alone gives no preference to one physical prediction over a rival.
+
+### Disposition
+
+Burden remains. For each extraordinary event, give the source, the grounds for trusting it, the precise departure it warrants and the ordinary expectations that remain in force.
+
+### Loss condition
+
+If a model predicts an outcome under specified conditions and the outcome fails under those conditions, record the failure. An unsupported intervention introduced afterward cannot turn that result into a success. A revised model needs a fresh test.
 
 Human-Curated, AI-Enabled (HCAE)

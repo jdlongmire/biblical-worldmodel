@@ -27,6 +27,10 @@ Cross-domain invariants are maintained under Integration as governing constraint
 
 Foundations govern the entire worldmodel. They define the ontological, epistemological, and hermeneutical commitments within which historical and domain-specific models are evaluated.
 
+### Theology
+
+The [God of the System Thesis](foundations/theology/god-of-the-system.md) relates creation, ordinary providence, revelation and extraordinary action. Christian Designism owns the formulation. BWM applies it across historical intervals and domains. Each proposed mechanism retains its own evidential burden.
+
 ### Ontology and metaphysics
 
 - **TRT — Triadic Reality Theory**: externally authoritative foundational-ontology research programme. BWM consumes its governed ontological outputs through a pinned interface.

@@ -44,6 +44,7 @@ This register is the repository front-door index for governed BWM work. Individu
 | [WP-BWM-0045](WP-BWM-0045-mereological-optimism/README.md) | Mereological optimism: objective composite unity, constitution, persistence, and programme interfaces | Active exploratory research; initial synthesis developed; promotion pending | WP-BWM-0009 + WP-BWM-0013 + TRT interface |
 
 | [WP-BWM-0046](WP-BWM-0046-ordained-contingency/README.md) | Ordained contingency, quantum correspondence and participatory agency | Active research; foundational candidate developed | WP-BWM-0009 + WP-BWM-0015 + DFM/TRT interfaces |
+| [WP-BWM-0048](WP-BWM-0048-god-of-the-system/README.md) | God of the System Thesis, BWM integration and illustrated proof | Integration prepared for review | WP-CD-0006, WP-BWM-0009 and WP-BWM-0013 |
 
 ## Register rules
 
