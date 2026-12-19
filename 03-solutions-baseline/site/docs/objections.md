@@ -16,6 +16,14 @@ These are stated at the strength a thoughtful skeptic would give them, not as th
 - **Doesn't functional maturity make God a trickster?** If a young cosmos contains states conventionally read as records of a long history, the concern is that initialization collapses into Last Thursdayism or fabricated chronicle. BWM treats this as a serious objection. The current response distinguishes functional and causal maturity from invented records of events that never occurred, while retaining distant starlight and similar history-shaped observations as technical research burdens. See [BWM-OBJ-003](objection-response-register.md#bwm-obj-003-trickster-god-last-thursdayism-and-distant-supernovae).
 - **Doesn't deferring to a "canonical source" let this site avoid being pinned down?** A summary layer that always points elsewhere for the real claim can look like it insulates itself from challenge. The programme repositories this site routes to are public, versioned, and open to the same scrutiny as any other research; this site's obligation is to represent their current status accurately and route a challenge to the source that owns it, not to shield a claim from correction. See [research programmes](research-programmes.md).
 
+## Does God fill gaps in scientific knowledge?
+
+If every unexplained result can be called a miracle, what could ever count against a Designist explanation?
+
+The [God of the System Thesis](foundations.md#the-god-of-the-system-thesis) places ordinary processes within divine providence. Explaining fermentation tells us more about how wine ordinarily forms. It also defeats any claim that yeast cannot produce alcohol under those conditions. A claim about a particular event carries a further burden. At Cana the case rests on testimony whose credibility can be examined.
+
+[See the remaining burden and loss condition](objection-response-register.md#bwm-obj-005).
+
 ## Make an objection inspectable
 
 State the target claim or page, your argument, primary evidence, and the conclusion you think follows. Explain what a satisfactory response would need to address.

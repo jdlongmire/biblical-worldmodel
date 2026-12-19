@@ -4,6 +4,7 @@ Purpose: canonical BWM foundations that govern the entire WorldModel across doma
 
 This surface owns BWM integration of:
 
+- theology, including [the God of the System Thesis](theology/god-of-the-system.md) and its application to BWM;
 - ontology and metaphysics;
 - epistemology;
 - hermeneutics;

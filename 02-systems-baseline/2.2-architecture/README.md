@@ -4,6 +4,8 @@ The intended implementation is MkDocs Material under `03-solutions-baseline/site
 
 ## Canonical BWM architecture artifacts
 
+- [The God of the System Thesis](foundations/theology/god-of-the-system.md) records how BWM applies the programme's theological commitments.
+
 - [`bwm-component-architecture.md`](bwm-component-architecture.md) — governing BWM component architecture: Foundations, historical intervals/boundaries/hypotheses, World Domains, and Integration.
 - [`integration/framework-domain-matrix.md`](integration/framework-domain-matrix.md) — cross-cutting matrix separating source type from BWM role across programme interfaces, hypotheses, comparison families, and world domains.
 - [`BWM-CANON-0001-worldmodel-interpretive-families.md`](BWM-CANON-0001-worldmodel-interpretive-families.md) — canonical definitions and distinctions for Designed Functional Maturity (DFM), Designed Time and Emergence (DTE), and Undirected Time and Emergence (UTE). Accepted by Principal Operator disposition on 2026-09-12. Logically classified as Integration; retained at its stable path during the initial restructure.

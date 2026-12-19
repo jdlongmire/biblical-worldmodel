@@ -21,6 +21,14 @@ The three basic inference models differ in what they can deliver:
 
 A single sentence can slide between these tiers without announcing it, for instance treating a model's output as though it carried the same warrant as the measurement that fed it. This site tries to keep the tiers separated in its own writing and treats a reader catching a place where it fails to do so as a legitimate [objection](objections.md), not a nuisance.
 
+## What can the wine tell us?
+
+The master of the feast could judge the wine at Cana without knowing where it came from (John 2:9–10). Imagine asking him how long the grapes had grown. The question assumes a vineyard history. John supplies information that changes which question to ask.
+
+The [God of the System Thesis](foundations.md#the-god-of-the-system-thesis) suggests a practical test. State what was observed. Identify the history an ordinary explanation requires. Then ask what independent evidence warrants changing that history and how far that evidence reaches.
+
+John identifies a sign at a particular wedding. That testimony gives no reason to question the vineyard history of a bottle on a grocer's shelf. A proposed exception elsewhere needs its own warrant.
+
 ## Presuppositional non-capitulation
 
 BWM does not treat the governing assumptions of a competing worldview as neutral rules of evidence merely because they are embedded in a dominant methodology.
