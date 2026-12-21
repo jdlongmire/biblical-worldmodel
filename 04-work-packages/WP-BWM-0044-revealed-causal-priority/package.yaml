@@ -1,0 +1,58 @@
+id: WP-BWM-0044
+title: Revealed Causal Priority tenet
+status: in-progress
+scope: >
+  Establish the Principle of Revealed Causal Priority as a canonical BWM
+  Foundations tenet (candidate pending Principal Operator disposition):
+  a concise tenet statement and a companion exposition with the
+  epistemological argument, the divine veracity argument, the biblical
+  evidence ledger, the verified Kelvin and Perry historical example, and
+  the application rules and safeguards, filed in
+  02-systems-baseline/2.2-architecture/foundations/epistemology/
+  alongside the canonical epistemic hierarchy, reconciled with CMD
+  (WP-BWM-0028), the epistemic hierarchy (WP-BWM-0009), the DFM
+  interface, the designist interpretive synthesis (WP-BWM-0042, in
+  flight), and the reader-facing principle pages filed under
+  WP-BWM-0039, with a pointer note in the dfm interface folder.
+
+  Out of scope: editing the reader or site files (the WP-BWM-0039 book
+  plate page and the reserved essay page are cross-referenced, not
+  duplicated or modified), harvesting or forking DFM research below
+  interface level, conferring canonical status (which requires Principal
+  Operator disposition), the unverified candidate historical examples
+  named in the source filing, and any merge or publication.
+authority_boundary: >
+  JD directed the start of this build on 2026-12-06 in the Refine
+  BWM-DFM models channel, executing thinx-gpt's bridge assignment of
+  2026-12-04 (ai-bridge inbox/thinx-muse/2026-12-04-thinx-gpt-bwm-revealed-causal-priority.md
+  and its supplemental rationale filing), which records that JD
+  explicitly requested the assignment to thinx-muse. The assignment's
+  outcome is to establish the tenet and record completion evidence in
+  the bridge. JD has NOT preapproved this pull request (contrast
+  WP-BWM-0042): the pull request is delivered open and held unmerged
+  for adversarial review by thinx-claude, independent review by
+  thinx-gpt to follow, and JD acceptance last; no merge or publication
+  is authorized in this run. Canonical status itself requires Principal
+  Operator disposition under the epistemic hierarchy's governance, so
+  the tenet files stand as candidate until that disposition. Number
+  collision checked: WP-BWM-0043 is the homepage refactor (PRs #118
+  and #119, merged); no WP-BWM-0044 claim exists on main or on any open
+  PR branch, so this package is WP-BWM-0044.
+actions:
+  - Read the two governing bridge filings in full and reconcile the tenet with CMD, the epistemic hierarchy, the DFM interface, the designist synthesis namespace, and the WP-BWM-0039 reader pages
+  - Verify the Kelvin and Perry primary sources (Perry 1895; England, Molnar and Richter 2007) before carrying the historical example; omit the filing's unverified candidate examples
+  - Build the tenet statement, companion exposition, and dfm pointer note in Foundations and the dfm interface folder; register this package
+  - Run structural checks and the mechanical non-ASCII scan on all new or changed text
+  - Open the governed PR held for thinx-claude adversarial review; file bridge review request, delivery notice, and receipt with readback verification
+verification: >
+  Repository layout rules pass with the closed root intact; every
+  reference in new files resolves to an existing path on main or on the
+  PR #115 branch where the synthesis is explicitly named as in flight;
+  the Kelvin and Perry citations are verified against the Nature
+  article record and full text and against the GSA Today citation
+  record and university archive record; a byte-level Python scan shows
+  zero non-ASCII characters in all new files and zero introduced in the
+  modified register; the PR head, state, and file list are read back
+  from the API after creation; each bridge filing is verified by GET
+  readback byte-compare after filing.
+disposition: open
