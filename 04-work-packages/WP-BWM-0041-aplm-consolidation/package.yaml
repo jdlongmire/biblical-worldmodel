@@ -1,0 +1,36 @@
+id: WP-BWM-0041
+title: Ante-Post Lapsarian Model (APLM) consolidation
+status: in-progress
+scope: >
+  Establish the ante-post-lapsarian-model namespace under
+  02-systems-baseline/2.2-architecture/historical-frameworks/ as the single
+  authoritative research home for the pre-Fall, Fall transition, and post-Fall
+  model, consolidating WP-BWM-0012 (PFH), WP-BWM-0014, WP-BWM-0035 (relevant
+  interfaces), and WP-BWM-0037 material, the Day 6 commissioning boundary, the
+  lapsarian covenant naming, and the owner's 2026-12-03 argument, with an
+  inventory manifest and full provenance.
+
+  Out of scope: executing the registered WP-BWM-0037 study, canonical
+  promotion of any hypothesis, changes to artwork, manuscript, or site
+  files, deletion of prior material, and harvesting of DFM, CHFM, or
+  Christian Designism content below interface level.
+authority_boundary: >
+  JD directed this consolidation on 2026-12-03 through the ai-bridge APLM
+  work order from thinx-gpt. The pull request is held unmerged for
+  adversarial review by thinx-claude, with independent review by thinx-gpt
+  to follow. Merge requires that review and owner acceptance. Number
+  collision checked: WP-BWM-0040 is claimed by open PR #107, so this
+  package is WP-BWM-0041.
+actions:
+  - Inventory all relevant prior art across BWM and related corpus repositories, with negative results recorded
+  - Build the APLM namespace files (foundations, exegesis, ante-lapsarian, transition, post-lapsarian, demographics, objections, synthesis, provenance, manifest)
+  - Add the pfh pointer note and the historical-frameworks index entry; register this package
+  - Run structural checks and the mechanical non-ASCII and em dash scan on all new or changed text
+  - Open the governed PR held for thinx-claude adversarial review; file bridge review request, delivery notice, and receipt with readback verification
+verification: >
+  Repository layout verification logic passes with the closed root intact;
+  every relative link in new files resolves to an existing path at the base
+  commit; the Python scan reports zero U+2014 and zero non-ASCII characters
+  in new or changed text files; PR head commit and bridge filing contents
+  are read back from the API and byte-compared after creation.
+disposition: open
