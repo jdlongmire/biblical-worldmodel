@@ -34,8 +34,9 @@ The following remain under investigation in WP-BWM-0012 and are not promoted as 
 - an extended pre-Fall duration;
 - pre-Fall population expansion;
 - substantial pre-Fall migration, settlement, cultural, symbolic, architectural, or technological development;
-- Adam's 930 years as specifically post-Fall/mortal age accounting;
-- a meaningful relationship between the open PFH interval and the approximately 50–60 ka practical radiocarbon horizon.
+- Adam's 930 years as specifically post-Fall/mortal age accounting.
+
+The practical limit of radiocarbon dating is not a reason, motivation, or support for any proposed length of the pre-Fall interval, and no relationship between the radiocarbon horizon and the interval is carried as an open hypothesis (WP-BWM-0049, JD ruling 2026-12-30). The interval is unmeasured; the 50,000-60,000-year range survives only as the WP-BWM-0012 calculation baseline, a placeholder for sensitivity analysis.
 
 ## Domain interfaces
 

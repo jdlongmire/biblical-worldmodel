@@ -36,7 +36,7 @@ Maintain an explicit register of unresolved tensions, missing mechanisms, eviden
 - Current evidence: radiocarbon dating loses practical resolving power in this range; BWM does not treat the method horizon itself as elapsed chronology.
 - Resolution condition: primary-source method characterization plus a non-circular reason to connect the horizon to a biblical-historical transition.
 - Responsible source: WP-BWM-0012
-- Status: OPEN; correlation confidence LOW
+- Status: CLOSED by ruling (WP-BWM-0049, JD ruling 2026-12-30). The correlation is withdrawn, not resolved in its favor: the practical limit of radiocarbon dating is not a reason, motivation, or support for any proposed length of the pre-Fall interval, the interval is unmeasured, and the 50,000-60,000-year range survives only as the WP-BWM-0012 calculation baseline, a placeholder. The problem statement above is preserved as the record of the withdrawn question.
 
 ## BWM-OP-004 — Human remains with deep conventional ages
 

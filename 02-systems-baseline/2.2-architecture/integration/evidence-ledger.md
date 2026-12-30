@@ -60,8 +60,8 @@ Methodology: `evidence-ledger-model.md`
 - Dependencies: method background, contamination sensitivity, pretreatment, calibration, and finite detection limits
 - Supporting evidence: radiocarbon method limitations and PFH chronology separation
 - Challenging evidence: any argument that independently converts the method horizon into an actual historical boundary
-- Current BWM disposition: ACCEPTED as a methodological distinction; proposed relationship to PFH remains OPEN
-- Confidence: HIGH for the distinction; LOW for any PFH correlation
+- Current BWM disposition: ACCEPTED as a methodological distinction; proposed relationship to PFH WITHDRAWN (WP-BWM-0049, JD ruling 2026-12-30: the radiocarbon limit is not a reason, motivation, or support for any proposed pre-Fall interval length)
+- Confidence: HIGH for the distinction; no PFH correlation is carried
 
 ## BWM-EV-006 — DFM, PFH, and CHFM govern distinct historical jurisdictions
 

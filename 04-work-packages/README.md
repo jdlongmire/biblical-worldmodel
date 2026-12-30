@@ -45,6 +45,7 @@ This register is the repository front-door index for governed BWM work. Individu
 
 | [WP-BWM-0046](WP-BWM-0046-ordained-contingency/README.md) | Ordained contingency, quantum correspondence and participatory agency | Active research; foundational candidate developed | WP-BWM-0009 + WP-BWM-0015 + DFM/TRT interfaces |
 | [WP-BWM-0048](WP-BWM-0048-god-of-the-system/README.md) | God of the System Thesis, BWM integration and illustrated proof | Integration prepared for review | WP-CD-0006, WP-BWM-0009 and WP-BWM-0013 |
+| [WP-BWM-0049](WP-BWM-0049-radiocarbon-cut/README.md) | Radiocarbon cut: the practical radiocarbon limit is not a reason, motivation, or support for any pre-Fall interval length; interval unmeasured, 50,000-60,000 years survives only as the WP-BWM-0012 calculation baseline placeholder | Drafted 2026-12-30 on branch wp-bwm-0049-radiocarbon-cut; awaiting JD acceptance, no merge without it | WP-BWM-0012 + WP-BWM-0014 + BWM-CHR-001/002 + Integration registers |
 
 ## Register rules
 

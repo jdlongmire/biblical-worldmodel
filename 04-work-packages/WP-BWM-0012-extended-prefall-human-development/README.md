@@ -84,17 +84,17 @@ PFH includes investigation of:
 7. What archaeological signatures of human activity without human death would be compatible with PFH?
 8. How should Neanderthal and Denisovan populations be classified if they display evidence of Adamic human agency?
 9. What role can radiocarbon dating legitimately play as secondary evidence without equating retrodictive age with actual elapsed history?
-10. Can the approximately 50–60 ka practical radiocarbon horizon serve as a provisional empirical boundary or transition worth investigating while remaining distinct from a scripturally established date?
+10. (Withdrawn, WP-BWM-0049, JD ruling 2026-12-30.) The approximately 50–60 ka practical radiocarbon horizon does not serve as a provisional empirical boundary, transition, reason, motivation, or support for any proposed length of the pre-Fall interval. The interval is unmeasured; the 50,000-60,000-year range survives only as this package's calculation baseline, a placeholder.
 
-## Radiocarbon boundary hypothesis
+## Radiocarbon boundary hypothesis (withdrawn)
 
-PFH shall investigate the approximately 50–60 ka limit of practical radiocarbon resolution as a secondary empirical datum.
+Withdrawn by WP-BWM-0049 (JD ruling 2026-12-30). PFH does not investigate the approximately 50–60 ka limit of practical radiocarbon resolution as a secondary empirical datum for the length of the pre-Fall interval, and the limit is not a reason, motivation, or support for any proposed interval length. The limit follows from the carbon-14 half-life and laboratory detection limits and would sit in the same place whatever the interval's length. The section below is preserved as the record of the withdrawn hypothesis and its discipline.
 
 `radiocarbon observability horizon != established elapsed-time boundary`
 
 Finite radiocarbon determinations, lower limits such as `>50 ka`, laboratory background, contamination sensitivity, pretreatment quality, and calibration assumptions must remain distinct. PFH shall not infer that humanity is 50–60 thousand elapsed years old merely because ordinary carbon dating loses resolving power in that range.
 
-The research question is whether the open biblical variable `T_preFall` and the observed radiocarbon transition are meaningfully related.
+The former research question, whether the open biblical variable `T_preFall` and the observed radiocarbon transition are meaningfully related, is withdrawn. `T_preFall` is unmeasured.
 
 ## Human mortality boundary
 
@@ -145,7 +145,7 @@ PFH does not:
 1. Perform close textual and lexical study of Genesis 1–5 focused on PFH temporal markers, reproduction, mortality, and genealogical age formulas.
 2. Examine later canonical references to Adam, death, mortality, genealogy, the image of God, and the pre-Fall commission.
 3. Build a PFH inference ledger separating explicit text, necessary inference, permissible inference, hypothesis, and empirical constraint.
-4. Research the physical and methodological basis of the radiocarbon 50–60 ka horizon using primary technical sources.
+4. (Withdrawn as interval support, WP-BWM-0049.) Method-specific radiocarbon analysis continues only where a dating claim itself is under examination, under WP-BWM-0014 and the retrodictive-burden work; it does not constrain `T_preFall`.
 5. Build a human-antiquity evidence ledger separating human activity evidence from human mortality evidence.
 6. Develop demographic scenarios for short, moderate, and extended PFH intervals without assuming the result.
 7. Identify discriminating observations that could count for or against extended pre-Fall development.
@@ -162,7 +162,7 @@ This package is ready for JD's review when:
 - Genesis 5:3–5 and the 930-year formula receive explicit treatment;
 - pre-Fall reproductive capacity is distinguished from demonstrated pre-Fall reproduction;
 - Scripture-primary / nature-secondary epistemic ordering is explicit throughout;
-- the 50–60 ka radiocarbon horizon is technically characterized without treating it as self-authenticating chronology;
+- the radiocarbon limit is nowhere used as a reason, motivation, or support for a proposed pre-Fall interval length (WP-BWM-0049);
 - Neanderthal and Denisovan implications are addressed without taxonomic question-begging;
 - human activity evidence and human mortality evidence are kept chronologically distinct;
 - the relationship with WP-BWM-0014 is explicit and non-conflicting;
