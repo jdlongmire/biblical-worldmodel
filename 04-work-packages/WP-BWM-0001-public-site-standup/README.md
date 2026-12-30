@@ -30,3 +30,11 @@ The verifier correction is deployed and live canonical/social metadata checks pa
 ## Homepage mobile styles, 2026-09-12
 
 Captured and resolved BWM-HOME-01 (configured styles omitted by the homepage) and BWM-HOME-02 (missing verification coverage). Mobile hero v2 is now active, with hosted build and live nine-width browser verification passing. See [issue and deployment record](home-styles-integration.md).
+
+## Publishing route decision recorded, 2026-12-30
+
+JD decision, main chat, 2026-12-30: publishing route C then A, HTTPS enforced now (recorded in full in WP-BWM-0050).
+
+- Interim (route C): GitHub Pages is the sanctioned public face of this site, declared on record now and revisited at Charter Gate B freeze exit.
+- End state (route A): ThinxGit is canon, with GitHub Pages remaining the public face, once the WP-ITOPS-0029 migration lands.
+- HTTPS enforcement executed 2026-12-30: Pages reports https_enforced true, certificate approved for worldmodel.thinxai.net to 2027-02-08, and http redirects to https with HTTP 301. No serving, domain, or pipeline change accompanies this record.
