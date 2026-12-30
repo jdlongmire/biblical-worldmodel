@@ -23,7 +23,7 @@ The historical framework is multi-stage:
 
 **initialization and normalization → substantial pre-Fall natural history → Fall → post-Fall/pre-Flood history → catastrophic Flood → post-Flood stabilization → written human history.**
 
-A current working estimate places the pre-Fall interval on the order of **50,000–60,000 years** and the period represented by written human history on the order of **5,000–6,000 years**. Those numbers are model-level estimates under investigation. They are not presented as dates explicitly supplied by the Genesis text.
+The pre-Fall interval is unmeasured: Scripture does not state its length, and the model does not estimate it. The 50,000–60,000-year range used in the programme's demographic calculations is a calculation baseline only, a placeholder for sensitivity analysis, not a working estimate of the interval and not derived from the practical limit of radiocarbon dating (WP-BWM-0049). The period represented by written human history is on the order of **5,000–6,000 years**. Neither figure is presented as a date explicitly supplied by the Genesis text.
 
 That pre-Fall interval is not geological dead space. Under DFM it can include real, comparatively gentle erosion, fluvial and shoreline sedimentation, repeated layering, exposure surfaces, soil development, microbial growth, track formation, compaction, and early diagenesis. The stratigraphic record is therefore not divided simply into “created” and “Flood.” Some genuine geological history may precede the Flood by tens of thousands of years.
 
@@ -103,7 +103,7 @@ If the second proposition is not established, a long-duration surface may instea
 
 This is not permission to relocate every difficult horizon outside the Flood. That would immunize the model against evidence. Phase assignments must be constrained by sedimentology, stratigraphy, basin geometry, paleoflow, paleontology, ichnology, geochemistry, tectonics, regional continuity, and the model's prior commitments. A pattern of reactive reassignment would count against CHFM.
 
-The pre-Fall interval also cannot become a dumping ground for inconvenient strata. Any proposed pre-Fall assignment must fit the available 50,000–60,000-year working window, the model's biological constraints, the observed depositional environment, and regional correlations.
+The pre-Fall interval also cannot become a dumping ground for inconvenient strata. Any proposed pre-Fall assignment must fit the model's biological constraints, the observed depositional environment, and regional correlations. Because the interval is unmeasured, its length cannot be used as a container that absorbs strata by stipulation; where a duration is needed for a calculation, the 50,000–60,000-year baseline is a placeholder and conclusions must be stated as conditional on it.
 
 ## Retrodiction and elapsed history
 

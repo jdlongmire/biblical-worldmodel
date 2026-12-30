@@ -8,7 +8,7 @@ description: "The Biblical WorldModel calculation baseline: a provisional 50,000
 
 ## What the baseline is
 
-The pre-Fall interval is provisionally modeled at approximately 50,000-60,000 elapsed terrestrial years, with 60,000 years used as the principal calculation baseline. Within that interval the programme's slow-fill demographic model assumes:
+For calculation purposes only, the pre-Fall interval is modeled at approximately 50,000-60,000 elapsed terrestrial years, with 60,000 years used as the principal calculation baseline. The interval itself is unmeasured; this range is a placeholder baseline, not an estimate of its length. Within that interval the programme's slow-fill demographic model assumes:
 
 - humanity begins with Adam and Eve as one mature male-female pair;
 - human mortality is absent before the Fall, so there is no mortality-driven replacement requirement;
@@ -22,7 +22,7 @@ The slow-fill arithmetic is elementary: going from 2 humans to 20 billion requir
 
 Genesis specifies the creation of humanity, the pre-Fall commission, the Fall, and the subsequent mortal genealogical order, but it does not explicitly specify the elapsed duration between human creation and the Fall. The duration is therefore an open variable, and a research programme that tests extended reconstructions needs a stated range to calculate against rather than an unexamined one.
 
-The range also sits near the approximately 50-60 ka practical horizon of radiocarbon resolution. The programme investigates that horizon as a secondary empirical datum, under an explicit discipline: the radiocarbon observability horizon is not an established elapsed-time boundary, and the programme does not infer that humanity is 50-60 thousand elapsed years old merely because ordinary carbon dating loses resolving power in that range. Finite radiocarbon determinations, lower limits such as ">50 ka", laboratory background, contamination sensitivity, pretreatment quality, and calibration assumptions remain distinct categories. Whether the open biblical variable and the observed radiocarbon transition are meaningfully related is a research question, not a premise.
+The range is not derived from, motivated by, or supported by the practical limit of radiocarbon dating. That limit follows from the carbon-14 half-life and laboratory detection limits and would sit in the same place whatever the interval's length, so it cannot set or corroborate the interval (WP-BWM-0049, JD ruling 2026-12-30). The radiocarbon observability horizon is not an established elapsed-time boundary, and no relationship between the horizon and the open biblical variable is carried as a research hypothesis. Finite radiocarbon determinations, lower limits such as ">50 ka", laboratory background, contamination sensitivity, pretreatment quality, and calibration assumptions remain distinct categories in any method-specific analysis.
 
 ## What the baseline is not
 

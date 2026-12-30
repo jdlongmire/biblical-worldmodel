@@ -76,7 +76,7 @@ Crater morphology, superposition, cross-cutting relationships, crater-density ob
 
 ### Radiocarbon method horizon
 
-The approximately 50–60 ka practical radiocarbon horizon is treated as a method/observability horizon rather than a biblical chronological boundary. Any relationship to PFH duration remains an open hypothesis.
+The approximately 50–60 ka practical radiocarbon horizon is a method/observability horizon only. It is not a biblical chronological boundary, and it is not a reason, motivation, or support for any proposed length of the pre-Fall interval; no relationship between the horizon and PFH duration is carried as a hypothesis (WP-BWM-0049, JD ruling 2026-12-30). The interval is unmeasured, and the 50,000-60,000-year range survives only as the WP-BWM-0012 calculation baseline, a placeholder.
 
 ## Chronology record schema
 

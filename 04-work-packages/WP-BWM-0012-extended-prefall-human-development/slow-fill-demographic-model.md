@@ -10,14 +10,14 @@ Capture the working demographic thought experiment for an extended pre-Fall huma
 
 ## Working hypothesis
 
-The pre-Fall interval is provisionally modeled at approximately 50–60 kyr, with 60 kyr used as the principal calculation baseline. Humanity begins with Adam and Eve as one mature male-female pair. Human mortality is absent. The founding human genome is genetically stable. Reproductive urgency is low because there is no mortality-driven replacement requirement. Humanity nevertheless fulfills the Genesis 1:28 mandate to be fruitful, multiply, and fill the earth through very gradual reproduction, pairing, dispersal, and settlement.
+The pre-Fall interval is unmeasured. For calculation purposes only it is modeled at approximately 50–60 kyr, with 60 kyr used as the principal calculation baseline; the range is a placeholder, not an estimate, and is not derived from or supported by the practical limit of radiocarbon dating (WP-BWM-0049). Humanity begins with Adam and Eve as one mature male-female pair. Human mortality is absent. The founding human genome is genetically stable. Reproductive urgency is low because there is no mortality-driven replacement requirement. Humanity nevertheless fulfills the Genesis 1:28 mandate to be fruitful, multiply, and fill the earth through very gradual reproduction, pairing, dispersal, and settlement.
 
 The demographic atomic unit is the paired household rather than the isolated individual. Descendants pair into new households while existing households remain alive. Population reporting therefore preserves even-numbered totals under the simplified 1:1 pairing assumption.
 
 ## Baseline parameters
 
 - Initial population: 2 humans / 1 paired household.
-- Pre-Fall duration: exploratory range 50–60 kyr; baseline 60 kyr.
+- Pre-Fall duration: unmeasured; calculation-baseline range 50–60 kyr (placeholder); baseline 60 kyr.
 - Human mortality: zero before the Fall.
 - Genetic condition: genetically stable, with high-fidelity inheritance; this does not require genetic uniformity.
 - Reproductive condition: low reproductive urgency and very slow long-run cadence.
