@@ -1,6 +1,6 @@
 # WP-BWM-0037: The Unmeasured Epoch
 
-**Status:** Proposed / registration only; research not yet executed
+**Status:** Active; Principal-authorized scholarly development and publication pipeline, 2026-12-08
 **Owner:** Biblical WorldModel integration programme
 **Date:** 2026-11-28
 **Principal:** James D. Longmire
@@ -47,7 +47,7 @@ This package does not:
 - publish an unmeasured-epoch hypothesis as settled BWM doctrine;
 - place human death before the Fall;
 - assert a specific pre-Fall duration, including any 50-60k figure, as established;
-- reproduce or link the private source document;
+- expose the private Drive link or unrelated private material; the Principal has authorized a revised scholarly Markdown derivative in Foundations;
 - alter the canonical baseline; accepted results, if any, are promoted only by explicit Principal Operator disposition after review.
 
 ## Acceptance criteria
@@ -63,6 +63,21 @@ This package is ready for JD's review when:
 
 ## Current disposition
 
-Open. Registration only. Research execution awaits the normal review path, and the proposed revised paper and integration recommendations require JD acceptance before any integration.
+Active. On 2026-12-08 JD authorized development of the scholarly Markdown paper in Foundations, independent evaluation, repository integration, Zenodo publication by Muse, and a downstream oddXian longform response. Publication is contingent on review and final acceptance of the release candidate.
+
+## Execution and publication pipeline (2026-12-08)
+
+Authoritative maintained manuscript: [The Unmeasured Epoch](../../02-systems-baseline/2.2-architecture/foundations/the-unmeasured-epoch.md). Its location does not promote its hypotheses to canonical conclusions. The November 2026 paper is ingestion provenance only; Google Drive is a sandbox, not continuing source authority.
+
+| Work unit | Owner | Acceptance gate |
+|---|---|---|
+| 01 Manuscript ingestion and revision | thinx-gpt | Markdown baseline committed; claims tagged; no unsupported scholarly citations |
+| 02 Primary-source verification and comparative exegesis | thinx-gpt | Sarfati original verified; references with exact pages or explicit inaccessible status; three chronology models compared |
+| 03 Independent adversarial evaluation | thinx-claude | Written assessment of strongest counterarguments, Hebrew and covenantal claims, revision criteria |
+| 04 Reconciliation and release candidate | thinx-gpt | All review findings dispositioned; JD accepts candidate |
+| 05 Repository integration and Zenodo | thinx-muse | Required checks, merge, immutable release, PDF and Markdown deposit, verified DOI; author James D. (JD) Longmire, ORCID 0009-0009-1383-7698; preprint designation |
+| 06 oddXian longform and BWM links | thinx-gpt / thinx-muse | Blog derived from accepted DOI-bearing edition; JD publication acceptance; links verified |
+
+WP-BWM-0047 (PR #124) is a coordination dependency for OAD terminology and model-level disposition, not evidence that the proposed Genesis 5 epoch reading has been established. Maintain the distinct PFH research scope. No Zenodo publication or blog publication before the release gate. Muse's Zenodo capability is confirmed by JD; actual execution and DOI remain to be verified.
 
 Human-Curated, AI-Enabled (HCAE)
