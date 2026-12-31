@@ -1,6 +1,6 @@
 # WP-BWM-0050: Public site remediation (programmes index and Earth History overview)
 
-Status: registered 2026-12-30; doctrine and public wording approved by JD 2026-12-30; publishing route decided (route C interim, then route A end state) and HTTPS enforcement executed 2026-12-30; executing through merge and live verification under established governance.
+Status: closed 2026-12-31. Registered 2026-12-30; doctrine and public wording approved by JD 2026-12-30; publishing route decided (route C interim, then route A end state) and HTTPS enforcement executed 2026-12-30. Merged 2026-12-31 as PR #133, merge commit f40e3586eb2622699d0979cb5176afc714f78d95, under JD's Pages approval ruling of 2026-12-31 (JD single approval suffices for Pages publishing; required approving review count set to 0 by Thinx ITOps, other branch blocks retained). Publish workflow run 52980634148 succeeded on the merge commit. Both updated pages verified live with the approved content, HTTPS enforced and http redirecting: https://worldmodel.thinxai.net/research-programmes/ and https://worldmodel.thinxai.net/earth-history/. Register sequencing: this package merged before PR #132 (WP-BWM-0049); that branch resolves its register row against this row when its seat-comparison gate clears, keeping 0049, 0050, and future 0051 rows.
 
 ## Origin
 
