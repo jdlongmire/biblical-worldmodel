@@ -1,0 +1,49 @@
+id: WP-BWM-0051
+title: Varves, Rhythmites, and Composite Sedimentary Chronology (WP-10B)
+status: proposed
+scope: >
+  Test, symmetrically, what laminated sedimentary records establish about
+  elapsed time and what they assume, under the Biblical Christian Designism
+  model. Covers terminology and claim accounting, ordinary accumulation
+  capacity over 10 to 60 kyr test scenarios, rapid and subannual lamination
+  mechanisms with physical bounds, preservation and composite-section
+  construction, a diagnostic rubric that permits mixed and indeterminate
+  classifications, dedicated Green River and Lake Suigetsu assessments,
+  cross-chronology dependency mapping, and registered hypotheses and
+  predictions with defeat criteria.
+
+  It does not decide doctrine, set a chronology, publish public wording, or
+  merge anything. The 50 to 60 kyr pre-Flood figure is carried only as an
+  explicit test scenario, distinct from a total chronology and from pre-Fall
+  duration. The radiocarbon cut (WP-BWM-0049) is in force: the practical
+  radiocarbon limit is not a reason, motivation, or support for any interval
+  length.
+authority_boundary: >
+  Research, analysis, drafting, reproducible bounding models, and a governed
+  draft pull request held for JD acceptance may proceed without re-asking.
+  Doctrine, public wording, publication, merge, and release decisions return
+  to JD. No public claim without JD acceptance. Negative findings are
+  preserved, never overwritten. Excess lamina counts are recorded as open
+  obligations and are never assigned to a preferred mechanism by subtraction.
+actions:
+  - Register WP-10B as WP-BWM-0051 after live duplicate and register check.
+  - Build terminology, claim ledger, bibliography, and evidence grades.
+  - Quantify ordinary accumulation scenarios and required subannual multipliers.
+  - Build and test bounding models M1 to M6.
+  - Assess Green River and Lake Suigetsu as dedicated test cases.
+  - Map cross-chronology dependencies and concordance.
+  - Register VAR-H01 to VAR-H08 and VAR-P01 to VAR-P08 with defeat criteria.
+  - Obtain independent adversarial review, remediate or record obligations.
+  - Apply JD-confirmed clarification on evidence interpretation and model
+    underdetermination as framing only (2026-12-31); no finding or status
+    changed.
+  - Deliver integration draft held for JD acceptance; no merge.
+  - Execute item 2 of JD-confirmed five-PR disposition plus authorized
+    source leads in extended development (VAR-11, 2026-12-31); draft
+    held, merge and publication gated to JD.
+verification: >
+  Model tests pass by execution (tests/test_varve_models.py). Citations carry
+  verified identifiers or an explicit unverified or as-cited-in label. Byte
+  scan confirms zero non-ASCII and zero em dashes in package text. Pull
+  request is draft and held; destination content is read back.
+disposition: open
