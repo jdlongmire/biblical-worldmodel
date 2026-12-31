@@ -45,6 +45,7 @@ This register is the repository front-door index for governed BWM work. Individu
 
 | [WP-BWM-0046](WP-BWM-0046-ordained-contingency/README.md) | Ordained contingency, quantum correspondence and participatory agency | Active research; foundational candidate developed | WP-BWM-0009 + WP-BWM-0015 + DFM/TRT interfaces |
 | [WP-BWM-0048](WP-BWM-0048-god-of-the-system/README.md) | God of the System Thesis, BWM integration and illustrated proof | Integration prepared for review | WP-CD-0006, WP-BWM-0009 and WP-BWM-0013 |
+| [WP-BWM-0051](WP-BWM-0051-varves-rhythmites-chronology/README.md) | Varves, rhythmites, and composite sedimentary chronology (WP-10B): symmetric test of laminated-record chronology, Green River and Lake Suigetsu assessments, diagnostic rubric, registered predictions | Registered 2026-12-31; draft package held for JD acceptance, no merge without it; register sequencing against WP-BWM-0049 (PR #132) and WP-BWM-0050 (PR #133) rows on their branches | WP-BWM-0012 + WP-BWM-0014 + WP-BWM-0021 + WP-BWM-0040 + WP-BWM-0041 + WP-BWM-0049 + DFM interface |
 
 ## Register rules
 

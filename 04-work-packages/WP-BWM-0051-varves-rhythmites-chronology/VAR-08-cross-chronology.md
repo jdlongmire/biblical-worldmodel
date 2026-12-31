@@ -1,0 +1,57 @@
+# VAR-08: Cross-chronology dependencies and concordance
+
+## Archives and what each actually counts
+
+| Archive | Counting basis | Anchor dependence |
+|---|---|---|
+| Tree rings | Annual growth rings, crossdated | Self-anchoring to present where living-tree overlap exists |
+| Ice cores | Seasonal chemistry and layer counting | Flow-model thinning at depth; volcanic and cosmogenic tie points |
+| Lake varves | Seasonal couplets where demonstrated | Floating unless tied by radiocarbon, tephra, or historical markers |
+| Speleothems | Growth banding, uranium-thorium ages | Radiometric anchor; banding annuality site-specific |
+| Corals | Density banding, uranium-thorium ages | Radiometric anchor |
+| Marine cores | Bioturbated, rarely laminated | Radiocarbon, tephra, paleomagnetic, orbital tuning |
+| Tephra | Isochronous ash horizons | Argon-argon or uranium-lead ages on the ash |
+| Paleomagnetism | Polarity and excursion features | Ages imported from radiometric or counted scales |
+| Cosmogenic isotopes | Production and decay balance | Production-rate models; decay constants |
+
+## Dependency discipline
+
+Concordance is evidence only where anchors are independent. Three
+recurrent circularities are named so they can be avoided rather than
+committed: radiocarbon calibrated partly on varve sequences then cited to
+validate varve counts at the same depths; orbital tuning that adjusts a
+sedimentation rate to match eccentricity then cites eccentricity pacing as
+confirmation; paleomagnetic ages imported from a counted scale then cited
+as independent agreement with counting. VAR-P08 requires every concordance
+claim in this programme to publish its dependency map.
+
+## What concordance currently shows, stated symmetrically
+
+Where genuinely independent anchors overlap, counted chronologies agree at
+percent level, and the dominant error direction in well-chosen varve lakes
+is undercounting against independent anchors (lost and merged units), not
+inflation. Baltic correlation gaps show the same direction. That pattern
+is what the conventional reading predicts and must be credited.
+
+The designist obligation is the conjunction: a compressed chronology must
+account for many archives, with different physics, erring in the same
+direction by large factors, or must locate a shared dependence that
+propagates one error through all of them. Shared dependence exists in
+places (calibration curves, decay constants, production models) and
+mapping it precisely is legitimate programme work. Asserting it globally
+without the map is not.
+
+The conventional obligation is reciprocal: concordance at percent level
+inside the last tens of thousands of years does not by itself validate
+extrapolated totals at million-year scale, where counting gives way to
+rate extrapolation and orbital tuning. Green River (VAR-06) sits in that
+regime and is assessed there, not by borrowed Suigetsu credibility.
+
+## Extension targets
+
+Lake Van, Lake Baikal, and Messel are registered as adversarial comparison
+targets for the next cycle: Van for long varved sequence with event layers,
+Baikal for long lacustrine record with biogenic silica cyclicity, Messel
+for laminated oil shale with exceptional fossil preservation directly
+comparable to Green River. None is assessed in this cycle; claiming
+otherwise would exceed the evidence gathered.
