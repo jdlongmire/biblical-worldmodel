@@ -7,6 +7,19 @@ and a passed prediction corroborates only the stated scope. No auxiliary
 hypothesis may be added after a failure without registering it as a new
 hypothesis with its own test. Priorities: VAR-P04, VAR-P07, VAR-P08.
 
+Under the confirmed clarification, the predictions below are the
+discriminating observations for the underdetermination this package
+records. Underdetermination is the reason predictions are registered in
+advance; it is not a reason to blunt their defeat criteria after the
+fact. Each prediction states which of the three questions it addresses:
+local annuality (VAR-P01, VAR-P02, VAR-P03, VAR-P07), continuity
+(VAR-P04, VAR-P05), or broader chronology (VAR-P06, VAR-P08). A result
+on one question is not transferred to another without a stated argument.
+Shared underdetermination does not imply equal evidential support, and a
+failed prediction keeps its stated scope of failure for every model,
+including Designed Functional Maturity (DFM) where its interface claims
+touch these records.
+
 ## Hypotheses
 
 VAR-H01, annual capacity. In a deep, stratified, low-inflow lake with

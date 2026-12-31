@@ -59,3 +59,16 @@ Observations, assumptions, inferences, model outputs, and open obligations
 are labelled as such throughout VAR-02 to VAR-10. Where a source was
 unavailable, the ledger says so and attribution is as-cited-in. Negative
 evidence is preserved with the same prominence as positive evidence.
+
+Under the confirmed clarification (README.md, framing question), each
+case additionally distinguishes observation, assumptions, independent
+constraints, viable alternatives, and remaining uncertainty, for all
+models including Designed Functional Maturity (DFM). Three questions are
+never merged: local annuality (does this couplet represent one year),
+continuity (is the sequence continuous across the claimed interval), and
+broader chronology (what total time and placement follow from independent
+anchors). A claim in the ledger above speaks to the clock and question
+its row states, and to no other. Shared underdetermination does not imply
+equal evidential support: two viable alternatives can stand at different
+evidential strength, and the grades record that difference rather than
+levelling it.

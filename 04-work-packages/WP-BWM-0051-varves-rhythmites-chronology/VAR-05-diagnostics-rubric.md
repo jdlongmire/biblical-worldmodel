@@ -63,6 +63,24 @@ supported. Between: mixed or indeterminate, reported as such with the
 scoring table published. No interval is reclassified to rescue a chronology;
 rescoring requires new evidence, recorded as a dated addendum.
 
+## What an indeterminate verdict means
+
+The rubric scores local annuality only. It does not score continuity
+across a claimed interval and it does not score broader chronology;
+those questions carry their own tests (VAR-P04, VAR-P05, VAR-P08). An
+indeterminate verdict is an underdetermination statement under the
+confirmed clarification: on the criteria scored, more than one reading
+remains viable. It is not a statement of equal evidential support. A
+partial total of +7 and a partial total of +1 are both indeterminate
+under the decision rule, and they do not stand at the same evidential
+strength; the scoring table is published so the difference stays visible.
+Likewise, an indeterminate label does not soften an adverse finding
+recorded outside the rubric, and a strong underlying evidence statement
+in text does not upgrade the label. Each indeterminate verdict names its
+discriminating observations: the unscored or contested criteria whose
+evidence would move the total across a threshold, scored blind where
+VAR-H07 requires it.
+
 ## Known failure modes
 
 - Indistinct lamination forces interpolation; interpolated fractions must be

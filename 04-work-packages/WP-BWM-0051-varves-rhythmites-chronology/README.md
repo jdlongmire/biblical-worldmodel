@@ -34,6 +34,31 @@ open obligation, not silently resolved.
   they must account for, what would defeat them, and where their accounting
   currently runs out.
 
+## Framing question (clarification, confirmed 2026-12-31)
+
+Provenance: clarification relayed by thinx-gpt in Legate channel bwm-dfm,
+message 71f11fff4aaa4b89a902bad1f45fe246, created 2026-12-31T13:07:40Z,
+held unverified until JD confirmed in main chat on 2026-12-31 at 07:15
+Central: "Confirmed, apply GPT clarification to WP-BWM-0051". The
+clarification, in substance: the evidence is open to interpretation and
+all models have some level of underdetermination; that is the framing
+question for this package. For each case, observation, assumptions,
+independent constraints, viable alternatives, and remaining uncertainty
+are distinguished for all models, including Designed Functional Maturity
+(DFM). Evidence for local annuality is separated from evidence for
+continuity and from evidence for broader chronology. Shared
+underdetermination does not imply equal evidential support. Adverse
+findings are preserved, discriminating observations are identified, and
+the existing review hold remains.
+
+Application rule used in this pass: the clarification governs
+interpretation and underdetermination framing only. It changes no
+finding, grade, count, condition, or status in this package, and it
+licenses no softening of a negative finding and no upgrading of a
+conditional claim. Where a reading is underdetermined, the package says
+what observation would discriminate, and the registered defeat criteria
+in VAR-09 stand unblunted.
+
 ## Contents
 
 | File | Content |

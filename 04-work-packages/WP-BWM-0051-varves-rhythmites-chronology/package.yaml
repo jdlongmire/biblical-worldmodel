@@ -34,6 +34,9 @@ actions:
   - Map cross-chronology dependencies and concordance.
   - Register VAR-H01 to VAR-H08 and VAR-P01 to VAR-P08 with defeat criteria.
   - Obtain independent adversarial review, remediate or record obligations.
+  - Apply JD-confirmed clarification on evidence interpretation and model
+    underdetermination as framing only (2026-12-31); no finding or status
+    changed.
   - Deliver integration draft held for JD acceptance; no merge.
 verification: >
   Model tests pass by execution (tests/test_varve_models.py). Citations carry

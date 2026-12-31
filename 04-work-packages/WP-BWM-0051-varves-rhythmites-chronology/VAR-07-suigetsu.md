@@ -82,6 +82,32 @@ proposed Flood interval and expected signature are specified. Recorded as
 an open obligation, with the continuity observation credited to the
 conventional reading within its detection limits.
 
+## Framing: observation, assumptions, constraints, alternatives, uncertainty
+
+Observation: seasonal laminae where preserved, event layers, tephra
+order, and a floating varve-based sequence of about 38,000 varve years,
+about half interpolated, with percent-level stated uncertainty.
+Assumptions: the interpolation model for indistinct cycles; the
+radiocarbon tie at the top, with calibration dependence running in both
+directions at different depths. Independent constraints: tephra order;
+macrofossil radiocarbon with dependence stated; uranium-thorium
+discordance of about 300 and 700 years in two intervals, preserved as
+facies-linked model failure, not smoothed away. Viable alternatives:
+conventional continuous accumulation; pre-Flood survival with a boundary
+signature; post-Flood accumulation, defeated on count at annual rates;
+straddling with an identifiable disruption horizon. Remaining
+uncertainty: where a proposed Flood interval would sit, and detection
+limits, weakest in facies zone II. Separation of questions: local
+annuality in well-preserved intervals is strongly evidenced and
+credited; continuity across a proposed Flood interval is open and
+untested at a specified position; broader chronology follows from
+anchors and dependencies (VAR-08), not from capacity fit inside the test
+scenario. Shared underdetermination does not imply equal support: the
+continuity observation within detection limits is credited to the
+conventional reading, and the location obligation remains on the test
+scenario. Discriminating observation: the VAR-P04 boundary search, run
+at a specified position against a specified signature.
+
 ## Rubric application (provisional)
 
 Partial scoring: seasonal succession demonstrated in well-preserved

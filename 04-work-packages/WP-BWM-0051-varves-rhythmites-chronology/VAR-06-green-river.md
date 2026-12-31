@@ -90,6 +90,35 @@ an extrapolated total inherits every assumption in the rate.
    precision pattern from its decay-system account; lamina arguments do
    not touch this constraint. Recorded, not discharged.
 
+## Framing: observation, assumptions, constraints, alternatives, uncertainty
+
+Observation: the deposit, couplets, tuffs, evaporites, and fish as
+described above; lateral counts rising toward the margin between the
+same tuffs, replicated in the Church and Buchheim (2002) primary
+abstract. Assumptions: annuality carried into the extrapolated
+six-million total (C09, Grade C) on the conventional side; sustained
+subannual production near 109 units per year or an equivalent Flood term
+on the test-scenario side; assumed density and organic fraction in the
+derived budget arithmetic. Independent constraints: tuff concordance
+and stratigraphic order under radioisotopic assumptions, calibration
+dependence stated, constraining duration at Ma scale without proving
+couplet annuality; mass balance bounds that bind every mechanism.
+Viable alternatives: annual-plus-storm at basin centre, facies mixture,
+extrapolation artifact in the total, or an unevidenced subannual term.
+Remaining uncertainty: counted versus extrapolated composition of the
+total; basin-centre and distal annuality; budget inputs unmeasured.
+Separation of questions: the gradient defeats strict local annuality for
+every lamina in the Fossil Lake unit; it settles neither continuity of
+the full stack nor broader chronology. The excess obligation is a
+broader-chronology and capacity statement, conditional on C09, and is
+preserved at full strength. Shared underdetermination here does not
+imply equal support: the conventional reading carries the tuff
+concordance obligation discharged only under its decay assumptions, and
+the test scenario carries the excess and budget obligations
+undischarged. Discriminating observations: primary-verified lateral
+counts, an independent annual marker at basin centre, primary budget
+measurements under a stated interval.
+
 ## Rubric application (provisional)
 
 Partial scoring only, four criteria: seasonal succession not demonstrated

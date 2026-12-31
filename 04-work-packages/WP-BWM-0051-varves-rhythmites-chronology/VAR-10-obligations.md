@@ -39,6 +39,18 @@
    level; a quantitative concordance audit with shared-anchor removal is
    future work.
 
+9. Framing maintenance. The confirmed clarification (README.md) is applied
+   in this pass as interpretation and underdetermination framing only, with
+   no finding, grade, count, condition, or status changed. Future passes
+   must keep the five-part separation (observation, assumptions,
+   independent constraints, viable alternatives, remaining uncertainty)
+   and the three-question separation (local annuality, continuity, broader
+   chronology) for all models including Designed Functional Maturity
+   (DFM), must not read shared underdetermination as equal evidential
+   support, and must preserve adverse findings with discriminating
+   observations named. Any future application that would alter a finding's
+   status returns to JD rather than proceeding silently.
+
 ## Decisions for JD
 
 1. Doctrine: whether the 50 to 60 kyr pre-Flood test scenario is retained,

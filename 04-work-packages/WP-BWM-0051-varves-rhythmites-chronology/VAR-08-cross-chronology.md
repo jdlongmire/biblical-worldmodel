@@ -47,6 +47,24 @@ extrapolated totals at million-year scale, where counting gives way to
 rate extrapolation and orbital tuning. Green River (VAR-06) sits in that
 regime and is assessed there, not by borrowed Suigetsu credibility.
 
+## Underdetermination at the broader-chronology level
+
+Broader chronology is the third question in the confirmed clarification,
+separate from local annuality and from continuity in any single archive.
+Every archive above is underdetermined in some respect: counting error,
+anchor dependence, production-rate models, decay constants. Shared
+underdetermination does not imply equal evidential support, and it does
+not license treating concordance and discordance as equivalent. Where
+anchors are genuinely independent and counts agree at percent level with
+undercounting dominant, that is positive evidence and is credited above.
+Where agreement is manufactured by shared anchors, the dependency map
+removes the credit. The discriminating observation at this level is the
+quantitative concordance audit with shared-anchor removal (VAR-10
+obligation 8, VAR-P08): it states, archive by archive, how much agreement
+survives independence. Until it is run, both the conventional concordance
+claim and the designist shared-dependence claim carry stated uncertainty,
+at the strengths recorded above and no stronger.
+
 ## Extension targets, with dependency correction
 
 Lake Van, Lake Baikal, and Messel are registered as adversarial comparison

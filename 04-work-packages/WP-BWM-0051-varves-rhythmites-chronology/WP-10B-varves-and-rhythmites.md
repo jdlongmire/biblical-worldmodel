@@ -3,6 +3,39 @@
 WP-BWM-0051 main synthesis. Draft, held for JD acceptance. No merge,
 publication, doctrine, or public wording decision is taken here.
 
+## Framing question
+
+The evidence is open to interpretation and all models have some level of
+underdetermination (clarification relayed by thinx-gpt, Legate bwm-dfm
+71f11fff4aaa4b89a902bad1f45fe246, confirmed by JD in main chat
+2026-12-31 07:15 Central; provenance and application rule in README.md).
+That sentence is the framing question of this synthesis, applied as
+follows. For each case the package distinguishes observation,
+assumptions, independent constraints, viable alternatives, and remaining
+uncertainty, for the conventional reading, for the designist test
+scenario, and for the Designed Functional Maturity (DFM) interface
+alike. Three questions are kept separate throughout, because evidence
+for one is not evidence for the others:
+
+1. Local annuality: does this couplet, in this facies, represent one
+   year? The VAR-05 rubric addresses this question only.
+2. Continuity: is the sequence continuous across the interval claimed,
+   without truncation, duplication, or an unmarked boundary? Splice
+   construction, event-layer census, and the VAR-P04 boundary search
+   address this question.
+3. Broader chronology: what total elapsed time and historical placement
+   follow, given independent anchors and their dependencies? VAR-08
+   addresses this question; no lamina count answers it alone.
+
+Shared underdetermination does not imply equal evidential support. A
+case can be underdetermined in the sense that more than one model
+remains viable while the evidence still favours one of them, and the
+verdicts below state the favouring where it exists, in both directions.
+Underdetermination framing changes no verdict, grade, count, or
+condition in this package. Adverse findings stand at full strength with
+their conditions explicit, and each verdict names the discriminating
+observation that would move it.
+
 ## Verdicts
 
 1. Lamination is not a clock by itself. Annual varves are demonstrated in
@@ -43,6 +76,60 @@ publication, doctrine, or public wording decision is taken here.
    refused in both directions: Suigetsu does not validate Green River
    extrapolation, and Green River difficulties do not invalidate Suigetsu
    counting.
+
+## Case framing under the clarification
+
+Green River (VAR-06). Observation: laminated carbonate and organic-rich
+oil shale with tuffs, evaporites, and articulated fish; a replicated
+lateral count gradient in Fossil Lake between the same tuffs.
+Assumptions in play: couplet annuality in the conventional total, which
+is extrapolated rather than counted (claim C09, Grade C); subannual
+production near 109 units per year, or an equivalent Flood term, in the
+test scenario. Independent constraints: tuff age concordance and order
+under radioisotopic assumptions, with calibration dependence stated;
+mass and productivity budgets, currently derived arithmetic with assumed
+inputs. Viable alternatives: annual-plus-storm at basin centre, facies
+mixture with non-annual near-shore laminae, extrapolated-total artifact,
+or a subannual term not yet evidenced. Remaining uncertainty: counted
+versus extrapolated composition of the six-million total, and annuality
+at basin centre and in distal facies. Local annuality is defeated for
+every lamina in the Fossil Lake unit and open elsewhere; continuity and
+broader chronology are not settled by the gradient either way.
+Discriminating observations: primary-verified lateral counts between
+tuffs, an independent annual marker at basin centre, a closed budget
+under a stated interval.
+
+Lake Suigetsu (VAR-07). Observation: seasonal diatom, clay, and siderite
+laminae where preserved, 369 catalogued event layers, tephra markers, a
+floating varve-based sequence of about 38,000 varve years with about
+half interpolated. Assumptions in play: interpolation model for
+indistinct cycles, radiocarbon tie at the top with calibration
+dependence in both directions. Independent constraints: tephra order,
+macrofossil radiocarbon with stated dependence, uranium-thorium
+comparison showing discordance of about 300 and 700 years in two
+intervals, preserved as model failure in those facies. Viable
+alternatives: pre-Flood survival with a boundary signature, post-Flood
+accumulation (count-defeated at annual rates), straddling with an
+identifiable disruption horizon, or the conventional continuous reading.
+Remaining uncertainty: location of any proposed Flood interval relative
+to the sequence; detection limits weakest where interpolation reaches
+about 70 percent. Local annuality is strongly evidenced in
+well-preserved intervals and credited; continuity across a proposed
+Flood interval is the open question, and broader chronology does not
+follow from capacity fit. Discriminating observation: the VAR-P04
+boundary search at a specified position with a specified signature.
+
+Designed Functional Maturity interface. This package assigns DFM no
+separate count claim. Where functional maturity or initialization is
+invoked for laminated records, it enters the same five-part separation:
+the observation is the laminated record itself; initialization is an
+assumption or viable alternative, not an observation; independent
+constraints are the rubric diagnostics, budgets, and anchor dependencies
+that any initialization account must still satisfy; remaining
+uncertainty is stated, not absorbed. Unrestricted initialization is not
+available in this package, and DFM underdetermination carries the same
+rule as every other model here: shared underdetermination does not imply
+equal evidential support, and adverse findings are preserved.
 
 ## Historical regimes
 
