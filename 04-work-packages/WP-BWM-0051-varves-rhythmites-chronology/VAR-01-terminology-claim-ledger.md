@@ -20,11 +20,17 @@
 
 ## Evidence grades
 
-- Grade A: established by independent dating or direct observation.
+- Grade A: established in the literature by independent dating or direct
+  observation.
 - Grade B: supported by convergent evidence with stated uncertainty.
 - Grade C: plausible mechanism, not demonstrated for the target deposit.
-- Grade U: unverified in this cycle; abstract-only, secondary, or
-  as-cited-in access is marked per claim in evidence-ledger.csv.
+- Grade U: unverified claim.
+Grades describe literature strength. Verification in this cycle is a
+separate axis, recorded per claim in the access column of
+evidence-ledger.csv and the note field of sources.bib: read in full,
+abstract only, secondary summary, or as-cited-in. A Grade A claim verified
+only at abstract level in this cycle must not be cited decisively until
+primary verification (VAR-10 obligation 3).
 
 ## Claim ledger (summary; machine-readable form in evidence-ledger.csv)
 
@@ -40,9 +46,11 @@
 | C08 | Green River couplets average about 0.18 mm (Bradley 1929) | B | Thickness, not time |
 | C09 | Green River total near six million couplets | C until counted vs extrapolated status is primary-verified | Count claim |
 | C10 | Lamina count rises toward basin margin between the same tuffs in Fossil Butte Member intervals | C until primary-verified | Lateral behaviour |
-| C11 | Astrochronological cyclicity in Green River beds | B as cyclicity, C as annuality proof | Periodicity, tuning-dependent |
+| C11 | Green River cyclicity: metre-scale orbital pacing supported, ENSO/sunspot couplet cycles contested (Ripepe et al. 1991 against Walters et al. 2020 and Church and Buchheim 2002) | B for metre-scale pacing, C for couplet annuality proof | Periodicity, tuning-dependent |
+| C15 | Suigetsu varve model short against uranium-thorium constraints by about 300 years (15 to 18 ka) and 700 years (29.3 to 32.6 ka); radiocarbon offset against Hulu negligible at 12 plus or minus 17 years | B | Concordance and discordance |
+| C16 | Lake Van, Baikal, and Messel long spans are not varve counts; they rest on alignment, polarity matching, orbital tuning, and radiometric anchors | B | Dependency structure |
 | C12 | Test scenario accounts for Suigetsu-scale count within annual capacity | A as arithmetic, no evidential weight for scenario truth | Capacity |
-| C13 | Test scenario does not account for Green River-scale count without an evidenced subannual term near 100 per year | A as arithmetic | Capacity |
+| C13 | If the Green River-scale count (C09) is established, the test scenario does not account for it without an evidenced subannual term near 100 per year | A as conditional arithmetic, dependent on C09 | Capacity |
 | C14 | Baltic annual mechanism sound, long chronology contains systematic missing-varve gaps | B | Deposition and correlation |
 
 ## Separation discipline

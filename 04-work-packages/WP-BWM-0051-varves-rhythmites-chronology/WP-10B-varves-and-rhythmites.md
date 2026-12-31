@@ -14,24 +14,27 @@ publication, doctrine, or public wording decision is taken here.
 2. Thickness is not the obstacle; count is. Ordinary accumulation over
    50 to 60 kyr builds tens of metres of section at lacustrine rates.
    A Suigetsu-scale count fits annual capacity in the test scenario. A
-   Green River-scale count exceeds it by about 5.94 million units,
+   Green River-scale count, if established (claim C09, Grade C,
+   extrapolated), exceeds it by about 5.95 million units at 55 kyr,
    requiring a sustained multiplier near 109 per year for which no
    analogue in this package provides support. Composite sufficiency
-   (VAR-H08) is therefore not demonstrated, and for Green River is
-   currently contradicted on count capacity. That negative finding is
-   preserved at full strength.
+   (VAR-H08) is therefore not demonstrated, and conditional on C09 is
+   contradicted on count capacity. That negative finding is preserved at
+   full strength, with its condition explicit.
 3. Suigetsu is a varve-based chronology, about half interpolated, floating
    and radiocarbon-tied, with percent-level stated uncertainty. Its
    authors' accounting is credited. The open question for the test
    scenario is location, not capacity: pre-Flood survival, post-Flood
    accumulation, and straddling each predict different observable
    structure, registered as the VAR-P04 test and currently unrun.
-4. Green River annual attribution is supported but not demonstrated at
-   couplet scale in sources accessed. The lateral count gradient reported
-   from Buchheim and Biaggi (1988) would, if primary-verified, defeat
-   simple annual attribution in that interval; it is not primary-verified,
-   secondary reports conflict on gradient direction, and neither side may
-   cite it as settled. Tuff age concordance spanning millions of years in
+4. Green River rubric verdict is indeterminate on partial scoring under
+   the VAR-05 rule; Suigetsu rubric verdict is likewise indeterminate at
+   +7 partial against a +8 threshold, with the underlying annual evidence
+   credited in text. The Fossil Lake lateral count gradient is replicated
+   in the Church and Buchheim (2002) primary abstract (margin higher;
+   reversed secondary summaries are contradicted) and defeats strict
+   annual attribution for every lamina in that unit, while leaving
+   basin-centre and distal-facies annuality open. Tuff age concordance spanning millions of years in
    conventional calibration is an explicit obligation for any compressed
    chronology, recorded and not discharged here.
 5. Cross-chronology concordance at percent level, with undercounting as

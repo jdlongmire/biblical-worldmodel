@@ -47,11 +47,15 @@ extrapolated totals at million-year scale, where counting gives way to
 rate extrapolation and orbital tuning. Green River (VAR-06) sits in that
 regime and is assessed there, not by borrowed Suigetsu credibility.
 
-## Extension targets
+## Extension targets, with dependency correction
 
 Lake Van, Lake Baikal, and Messel are registered as adversarial comparison
-targets for the next cycle: Van for long varved sequence with event layers,
-Baikal for long lacustrine record with biogenic silica cyclicity, Messel
-for laminated oil shale with exceptional fossil preservation directly
-comparable to Green River. None is assessed in this cycle; claiming
-otherwise would exceed the evidence gathered.
+targets for the next cycle, with a correction that applies now: none is a
+long varve count. Van's approximately 600 ka chronology rests on 49
+control points tied to Greenland, speleothem, and EPICA timescales with
+argon-argon checks; Baikal's long record rests on polarity-timescale
+matching and marine isotope correlation; Messel duration rests on
+astronomical tuning plus argon-argon revision, complete lamina count
+unverified. Citing any of them as counted years would commit the
+borrowed-credibility error this section prohibits. Full assessment is
+next-cycle work.

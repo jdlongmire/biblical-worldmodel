@@ -54,7 +54,7 @@ open obligation, not silently resolved.
 | models/varve_models.py | Bounding models M1 to M6, no dependencies |
 | tests/test_varve_models.py | Executable model tests |
 | data/provenance.md | Data provenance and access limits |
-| figures/ | Generated figures with generating code in models |
+| figures/ | Generated figures; generating code in models/make_figure.py |
 | parent-manuscript-integration-draft.md | Integration draft, held, not published |
 | validation-report.md | Independent checks and review disposition |
 

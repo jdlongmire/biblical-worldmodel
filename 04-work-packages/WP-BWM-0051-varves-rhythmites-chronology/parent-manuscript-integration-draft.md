@@ -13,8 +13,8 @@ established physics in flume and modern analogue settings, and annual
 couplets are established in independently dated lakes; neither result
 settles a contested ancient deposit by resemblance. Under the explicit
 test scenario of 50 to 60 kyr of pre-Flood ordinary accumulation, Flood
-turbidity, and 4 to 5 kyr post-Flood, a Suigetsu-scale count is within
-annual capacity while a Green River-scale count exceeds it by about
-5.94 million units. That excess is carried as an open obligation against
+turbidity, and 4 to 5 kyr post-Flood, the Suigetsu varve-based interval
+is within annual capacity while a Green River-scale count, if established,
+exceeds it by about 5.95 million units at 55 kyr. That excess is carried as an open obligation against
 composite sufficiency, with registered predictions (VAR-P04, VAR-P07,
 VAR-P08) stating what evidence would discharge or defeat each side.

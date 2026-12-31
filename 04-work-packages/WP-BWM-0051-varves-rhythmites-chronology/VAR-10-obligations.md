@@ -2,7 +2,7 @@
 
 ## Open obligations (ranked)
 
-1. Green River excess count. About 5.94 million units above annual capacity
+1. Green River excess count, conditional on count claim C09. About 5.95 million units above annual capacity
    under the 50 to 60 kyr test scenario (VAR-02). Discharge requires one
    of: evidenced subannual production near 100 units per year sustained or
    in a Flood term, a recount showing the six-million figure is an
@@ -16,11 +16,12 @@
    continuity across a proposed Flood interval is the open question
    (VAR-07).
 3. Primary-source verification gaps. Several load-bearing sources were
-   accessible only as abstracts or secondary summaries in this cycle.
-   evidence-ledger.csv and sources.bib mark every such case. Buchheim and
-   Biaggi lateral counts, Lambert and Hsu full text, and the June 12 1980
-   Mount St. Helens figures require primary verification before decisive
-   use.
+   accessible only as abstracts or secondary summaries in this cycle;
+   evidence-ledger.csv access column and sources.bib notes mark the cases
+   known. Buchheim and Biaggi 1988 printed abstract, Buchheim 1994 full
+   text, Lambert and Hsu full text, Meyers 2008, Smith et al. 2008, and
+   Machlus et al. 2015 full texts require primary verification before
+   decisive use.
 4. Rubric calibration. VAR-05 is calibrated by design on independently
    dated archives but has not yet been run blind on a calibration image
    set. Until it is, target classifications are provisional (VAR-H07).

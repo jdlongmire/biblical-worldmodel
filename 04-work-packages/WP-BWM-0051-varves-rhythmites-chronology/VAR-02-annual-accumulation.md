@@ -19,7 +19,7 @@ as a rate does not concede or deny annuality.
 | Years | 0.05 mm/yr | 0.18 mm/yr | 0.5 mm/yr | 1.0 mm/yr | 2.0 mm/yr |
 |---|---|---|---|---|---|
 | 10,000 | 0.5 | 1.8 | 5.0 | 10.0 | 20.0 |
-| 25,000 | 1.3 | 4.5 | 12.5 | 25.0 | 50.0 |
+| 25,000 | 1.25 | 4.5 | 12.5 | 25.0 | 50.0 |
 | 40,000 | 2.0 | 7.2 | 20.0 | 40.0 | 80.0 |
 | 50,000 | 2.5 | 9.0 | 25.0 | 50.0 | 100.0 |
 | 55,000 | 2.8 | 9.9 | 27.5 | 55.0 | 110.0 |
@@ -44,12 +44,13 @@ mechanism, never assigned by subtraction.
 
 | Claimed count | Over 10 kyr | Over 55 kyr | Over 60 kyr |
 |---|---|---|---|
-| 50,000 (Suigetsu scale) | multiplier 5.00, excess 40,000 | annual capacity suffices | annual capacity suffices |
+| 38,000 (Suigetsu varve-based interval, about 50 to 10 ka) | multiplier 3.80, excess 28,000 | annual capacity suffices | annual capacity suffices |
 | 6,000,000 (Green River scale) | multiplier 600, excess 5,990,000 | multiplier 109.1, excess 5,945,000 | multiplier 100, excess 5,940,000 |
 
 Two conclusions follow, and both cut symmetrically.
 
-1. A Suigetsu-scale count near 50,000 is arithmetically compatible with
+1. The Suigetsu varve-based interval of about 38,000 years (basal age
+   near 50 ka; the count is not 50,000) is arithmetically compatible with
    annual accumulation inside a 50 to 60 kyr pre-Flood test scenario. That
    compatibility is not evidence that the scenario is correct, and it does
    not locate the Flood boundary inside or outside the sequence. VAR-07
@@ -61,7 +62,8 @@ Two conclusions follow, and both cut symmetrically.
    total, or a recount showing the six-million figure is an extrapolation
    artifact rather than a counted quantity. Which of those is true is an
    empirical question about the deposit (VAR-06), not a definitional one.
-   Until one is evidenced, the excess of about 5.94 million units stands
+   Until one is evidenced, the excess of about 5.95 million units at 55 kyr,
+   conditional on count claim C09, stands
    as the single largest open obligation in this package.
 
 ## Accounting identity
@@ -86,5 +88,5 @@ sediment per event per unit area. Organic-rich laminae add a productivity
 or transport term: the organic mass in a unit must have been produced or
 delivered, at a rate the proposed interval allows, without double counting
 the same carbon across laminae. VAR-06 applies this to Green River oil
-shale; the calculation is only as good as the area, thickness, and organic
-fraction inputs, which are stated with sources there.
+shale, with derived per-area arithmetic and its density assumption stated
+there. The calculation is only as good as those inputs.

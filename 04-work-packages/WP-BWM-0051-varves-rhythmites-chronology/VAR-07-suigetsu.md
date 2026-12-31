@@ -13,8 +13,11 @@ does not reach the surface, and its top is tied to the absolute scale by
 radiocarbon in the upper non-varved interval, at event layer B-07-08,
 11,255 to 11,222 cal yr BP (IntCal09, 68.2 percent range).
 
-Schlolaut et al. (2018) extended the varve-based chronology to about 50 ka
-BP. Their own accounting is the starting point for any honest assessment:
+Schlolaut et al. (2014) catalogue 369 event layers, 362 interpreted as
+floods, in the upper about 31 m; the largest named event, EL-3107 at about
+11.1 cm, is an earthquake landslide with river rerouting, local and
+stratigraphically bounded. Schlolaut et al. (2018) extended the varve-based
+chronology to about 50 ka BP. Their own accounting is the starting point for any honest assessment:
 on average only 50 percent of annual cycles are represented by
 distinguishable seasonal layers; the remainder either did not form or were
 not preserved, and are interpolated by the Varve Interpolation Program from
@@ -67,17 +70,26 @@ it. Registered test (VAR-P04 applied):
   identifiable and the counts above and below it must fit post-Flood and
   pre-Flood capacities respectively.
 
-Current state: no boundary signature has been searched for under this
-test, and continuity claims in the literature were not made against this
-question. The test is registered, prioritized, and unrun. That is recorded
-as an open obligation, not as a result for either side.
+Current state: no basin-wide erosional megabed, tephra inversion, or
+systematic radiocarbon reversal was reported in the event-layer, facies, or
+tephra studies accessed; continuity with local events is the observed
+pattern within detection limits, which are weakest in facies zone II where
+up to 70 percent is interpolated. Bronk Ramsey et al. (2020) discordance
+(about 300 and 700 years in two intervals, varve model short against
+uranium-thorium constraints) is facies-linked model failure, not a single
+catastrophic horizon. A depth-specific test remains unrun until the
+proposed Flood interval and expected signature are specified. Recorded as
+an open obligation, with the continuity observation credited to the
+conventional reading within its detection limits.
 
 ## Rubric application (provisional)
 
-Seasonal succession: demonstrated in well-preserved intervals (+2).
-Event-layer exclusion: practised and stated (+1). Independent anchors:
-tephra and radiocarbon with stated dependence (+1). Indistinct fraction:
-about half interpolated, uncertainty stated (0, honesty credited, precision
-limited). Provisional verdict: annual attribution supported for the
-varve-based chronology within its stated uncertainty; scenario location
-unresolved pending the VAR-P04 test.
+Partial scoring: seasonal succession demonstrated in well-preserved
+intervals (+2, double-weighted criterion 1); event-layer exclusion
+practised and stated (+1, criterion 6); independent anchors with stated
+dependence (+1, double-weighted criterion 7). Weighted partial total: +7,
+below the VAR-05 +8 threshold and from a partial table, so the rubric
+verdict is indeterminate under the package rule, reported as such. The
+underlying evidence for annual attribution within stated uncertainty is
+strong and is credited in the text; the label follows the rule, not the
+impression. Scenario location unresolved pending the VAR-P04 test.
