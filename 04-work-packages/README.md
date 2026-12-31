@@ -45,6 +45,7 @@ This register is the repository front-door index for governed BWM work. Individu
 
 | [WP-BWM-0046](WP-BWM-0046-ordained-contingency/README.md) | Ordained contingency, quantum correspondence and participatory agency | Active research; foundational candidate developed | WP-BWM-0009 + WP-BWM-0015 + DFM/TRT interfaces |
 | [WP-BWM-0048](WP-BWM-0048-god-of-the-system/README.md) | God of the System Thesis, BWM integration and illustrated proof | Integration prepared for review | WP-CD-0006, WP-BWM-0009 and WP-BWM-0013 |
+| [WP-BWM-0050](WP-BWM-0050-site-remediation/README.md) | Public site remediation: PFH/APLM programmes-index entry and Earth History overview; publishing-route decision record | Registered 2026-12-30; JD wording approved 2026-12-30, publishing route C then A recorded, HTTPS enforced; executing through live verification | WP-BWM-0001 + WP-BWM-0012 + WP-BWM-0041 + WP-ITOPS-0029 |
 
 ## Register rules
 
