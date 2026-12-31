@@ -54,3 +54,7 @@ Date: 2026-12-08. Initial audit; not release clearance.
 - Figure 2 was redrawn for revision 0.4 (two inferential paths; seven-criterion summary), rendered and inspected at print scale; it matches section 7. Figures 1 and 3 are unchanged from revision 0.3.
 - Manuscript byte scan for revision 0.4: zero non-ASCII bytes, zero em dashes.
 - Still open (unchanged): BDB printed-edition pagination, Waltke and O'Connor passage and page, Murray and Walton primary passages (quarantined bibliography; no claim rests on them), prior-art video identification, sample-level audit of Bacho Kiro dates, exact calendar anchor for the Fall under the adopted post-Fall chronology.
+
+## Year-zero indexing correction, 2026-12-31
+
+- The demographic sequence in section 4 is indexed inclusively from year zero: the founding couple is present in year zero, the first annual update is applied for year zero, and the stock quoted for year Y follows Y+1 annual updates. Executed on that convention, 31, 51, 81, 101 and 131 updates reproduce rounded populations of 9, 19, 61, 132 and 423 (exact 8.6, 19.2, 61.1, 132.3, 422.9). Earlier entries in this record that attach 19, 61 and 423 to years 50, 80 and 130 are superseded on indexing only; the recurrence and its parameters are unchanged.
