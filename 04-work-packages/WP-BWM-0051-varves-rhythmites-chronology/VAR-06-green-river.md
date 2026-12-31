@@ -21,12 +21,21 @@ an extrapolated total inherits every assumption in the rate.
    counts of 1,160 to 1,568 between the same two tuffs, rising toward the
    basin margin with thickness rising from 8.3 to 22.6 cm (abstract text
    as transcribed in secondary sources; printed abstract not read).
-   Church and Buchheim (2002, GSA Abstracts with Programs 34(6):555),
-   primary abstract read in full in this cycle, replicate the pattern:
-   1,238 laminae and 10 cm at basin centre against 1,661 and 30 cm at the
-   margin over about 15 km, with no 11-year spectral cycle including in
-   distal samples. Secondary summaries reversing the gradient direction
-   are contradicted by the primary abstract. Buchheim (1994) states the
+   Church and Buchheim (2002, GSA Abstracts with Programs 34(6):555,
+   paper T244-1, primary abstract read in full 2026-12-31 at
+   geoapps.geosociety.org/abstracts/paper/45063) replicate the pattern
+   in the middle unit of the Fossil Butte Member, southwest Wyoming:
+   time-synchronous unit bounded by 2 cm tuffs, 5 localities in Fossil
+   Basin, 1,238 laminae and 10 cm at basin centre against 1,661 laminae
+   and 30 cm at the margin over about 15 km, with no 11-year spectral
+   cycle including in distal samples. The unit is laminae, not
+   couplets. Oard and Klevberg (2008) reverse the direction and
+   mislabel the unit; that secondary report is preserved in VAR-11 and
+   not used for numbers. For 1988, thickness is 8.3 to 22.6 cm in
+   Garner (1997) and the transcribed abstract; Oard and Klevberg give
+   8.1 cm, recorded as a likely transcription error. Garner (1997)
+   summarizes 1988 only and cannot cite the 2002 abstract; any
+   2002-via-1997 attribution is impossible and removed. Buchheim (1994) states the
    facies-dependent mixture position: near-shore laminae mostly non-annual
    inflow deposits, mid-lake laminae possibly annual or mixed. The
    gradient defeats strict annual attribution for every lamina at every
@@ -133,3 +142,24 @@ threshold, so the rubric verdict is indeterminate, reported as such.
 Separately from the rubric label: test-scenario sufficiency is not
 demonstrated, and conditional on count claim C09 it is contradicted by
 count capacity. Both statements stand, with the condition explicit.
+
+## Extended development: stress test, production split, leads
+
+Three separations are now explicit. First, direct counts: tuff-bounded
+interval laminae counts in C10, reported with locality, unit, and
+verification status. Second, the conditional extrapolation stress
+test: the near six-million total is extrapolated, Grade C, and the
+excess and multiplier follow only under the condition that it be
+treated as counted. Third, mechanism defeat: neither the gradient nor
+the stress test defeats a named mechanism by itself; defeat runs
+through VAR-05 diagnostics, budgets, and VAR-09 predictions.
+Production at each locality is split ordinary, episodic, Flood, and
+post-Flood with local time, preservation, missing, merged, and
+duplicated units, and facies or material caps (VAR-11, models).
+Whitmore (post-Flood lake) against Oard (Flood deposition), Journal of
+Creation 20(1) 2006 forum, is preserved as contested placement inside
+creationist geology; neither chronology is imported. Whitmore and Wise
+(ICC 2008) decay claims trace to Whitmore (2003) dissertation, not
+read, so burial-delay bounds are as-cited-in. Worraker thermal
+constraints bound any energetic Flood term. Clarey and Werner volumes
+await reproducible column data before quantitative use.

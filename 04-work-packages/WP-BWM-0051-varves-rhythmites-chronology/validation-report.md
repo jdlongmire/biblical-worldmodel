@@ -69,3 +69,19 @@ this branch.
 Primary-source access gaps are listed in VAR-10 obligation 3. Rubric blind
 calibration has not been run (obligation 4). No site reconstruction is
 claimed from bounding models.
+
+## Extended development validation, 2026-12-31
+
+Primary abstract for Church and Buchheim (2002) read at
+geoapps.geosociety.org/abstracts/paper/45063 (paper T244-1); C10
+direction, unit, thickness, locality, and tuff bound verified there.
+Buchheim and Biaggi (1988) printed abstract not obtained; secondary
+transcription status stated consistently. Model tests executed:
+python3 tests/test_varve_models.py, 17 of 17 pass, including new
+regression tests for Suigetsu scenarios, stress-test separation,
+production split, differential preservation, and rubric limits.
+Byte scan and destination readback results are recorded in the pull
+request comment for the revised head. thinx-003 adversarial review
+(seat-ops dispatch 081b4981) had not returned at validation time;
+re-review of the revised head is requested on seat-ops and findings
+will be dispositioned in this branch. Draft held.

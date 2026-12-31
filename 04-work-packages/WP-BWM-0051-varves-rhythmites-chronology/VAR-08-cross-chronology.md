@@ -77,3 +77,16 @@ astronomical tuning plus argon-argon revision, complete lamina count
 unverified. Citing any of them as counted years would commit the
 borrowed-credibility error this section prohibits. Full assessment is
 next-cycle work.
+
+## Extended development: shared anchors named per claim
+
+Every concordance claim must now name its independent constraints and
+its shared anchors separately (table in VAR-11). Radiocarbon
+calibration partly built on varve sequences, decay constants, Fish
+Canyon sanidine calibration, orbital tuning targets, and production
+models are shared anchors; agreement through a shared anchor earns no
+independence credit. Symmetric underdetermination applies archive by
+archive: underdetermination is stated with the discriminating
+observation, adverse discordance is preserved at the same prominence
+as concordance, and shared underdetermination is never read as equal
+support.

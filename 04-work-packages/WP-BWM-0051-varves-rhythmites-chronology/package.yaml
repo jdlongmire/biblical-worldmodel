@@ -38,6 +38,9 @@ actions:
     underdetermination as framing only (2026-12-31); no finding or status
     changed.
   - Deliver integration draft held for JD acceptance; no merge.
+  - Execute item 2 of JD-confirmed five-PR disposition plus authorized
+    source leads in extended development (VAR-11, 2026-12-31); draft
+    held, merge and publication gated to JD.
 verification: >
   Model tests pass by execution (tests/test_varve_models.py). Citations carry
   verified identifiers or an explicit unverified or as-cited-in label. Byte

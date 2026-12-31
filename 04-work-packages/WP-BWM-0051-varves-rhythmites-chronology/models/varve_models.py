@@ -164,7 +164,123 @@ if __name__ == "__main__":
     print("M6 accumulation scenarios, compacted metres:")
     for y, rates in accumulation_scenarios().items():
         print(" ", y, {r: round(v, 1) for r, v in rates.items()})
-    for target, label in ((50000, "Suigetsu-scale count"), (6000000, "Green River-scale count")):
+    for target, label in ((38000, "Suigetsu S38 duration estimate"), (40000, "Suigetsu S40 rounded span test"), (6000000, "Green River extrapolated-total stress test")):
         for years in (10000, 55000, 60000):
             mult, excess = required_multiplier(target, years)
             print(f"  {label} {target} over {years} yr: multiplier {mult:.2f}, excess {excess:.0f}")
+
+
+# --- Extended development (2026-12-31): shared-parameter scenarios ---
+
+SUIGETSU_SHARED = {
+    "counted_fraction": 0.5,          # about half of annual cycles distinguishable
+    "interp_uncertainty_low": -0.046, # Schlolaut et al. interpolation uncertainty
+    "interp_uncertainty_high": 0.089,
+    "event_layers_excluded": True,
+    "radiocarbon_cut": True,          # practical limit is not interval support
+}
+
+def suigetsu_scenarios():
+    """Three quantities that were conflated, kept distinct with shared
+    parameters. S38 is the varve-based duration estimate. S40 is a rounded
+    span used only as a capacity test. S50 is a basal-age marker near
+    50 ka, which is a timescale position, not a duration or a count.
+    Counted and interpolated units are reported separately; the split is
+    derived from the shared counted_fraction, not a primary exact count."""
+    out = {}
+    for key, years, kind in (("S38_estimate", 38000, "duration_estimate"),
+                             ("S40_rounded_span_test", 40000, "capacity_test_only"),
+                             ("S50_basal_age_marker", 50000, "timescale_position_not_count")):
+        counted = years * SUIGETSU_SHARED["counted_fraction"] if kind != "timescale_position_not_count" else None
+        out[key] = {
+            "years": years, "kind": kind,
+            "counted_units_derived": counted,
+            "interpolated_units_derived": (years - counted) if counted is not None else None,
+            "duration_range": (years * (1 + SUIGETSU_SHARED["interp_uncertainty_low"]),
+                               years * (1 + SUIGETSU_SHARED["interp_uncertainty_high"]))
+                              if kind == "duration_estimate" else None,
+            "shared": dict(SUIGETSU_SHARED),
+        }
+    return out
+
+
+def green_river_stress_test(extrapolated_total=6000000, years_available=55000,
+                            direct_interval_counts=(1238, 1661, 1160, 1568)):
+    """Conditional extrapolation stress test, separated from direct counts
+    and from any mechanism-defeat claim. The multiplier is valid only
+    under the stated condition that the extrapolated total is treated as
+    if counted. Direct tuff-bounded interval counts are returned
+    unchanged and carry no total-duration inference by themselves."""
+    mult, excess = required_multiplier(extrapolated_total, years_available)
+    return {"condition": "extrapolated total treated as if counted",
+            "extrapolated_total": extrapolated_total,
+            "years_available": years_available,
+            "multiplier": mult, "excess": excess,
+            "direct_interval_counts": tuple(direct_interval_counts),
+            "mechanism_defeat_claim": None}
+
+
+def production_split(ordinary_years=0, ordinary_rate=1.0,
+                     episodic_years=0, episodic_rate=0.0,
+                     flood_years=0, flood_rate=0.0,
+                     postflood_years=0, postflood_rate=1.0,
+                     preservation=1.0, missing=0, merged=0, duplicated=0,
+                     material_cap_units=None):
+    """Local-time production split. Counted units at one locality equal
+    preserved production summed over ordinary, episodic, Flood, and
+    post-Flood terms, minus missing and merged units, plus duplicated
+    units. Each term is separately evidenced or it stays zero. A material
+    cap (facies, carbonate, organic, or clastic supply limit expressed in
+    units) flags, but does not silently truncate, an over-cap total."""
+    terms = {"ordinary": ordinary_years * ordinary_rate,
+             "episodic": episodic_years * episodic_rate,
+             "flood": flood_years * flood_rate,
+             "postflood": postflood_years * postflood_rate}
+    produced = sum(terms.values())
+    counted = produced * preservation - missing - merged + duplicated
+    return {"terms": terms, "produced": produced, "counted_local": counted,
+            "preservation": preservation, "missing": missing,
+            "merged": merged, "duplicated": duplicated,
+            "over_material_cap": (material_cap_units is not None
+                                  and counted > material_cap_units)}
+
+
+def differential_preservation(years, centre_rate=1.0, margin_rate=1.0,
+                              centre_preservation=1.0, margin_preservation=1.0,
+                              centre_missing=0, margin_extra=0):
+    """Same elapsed local time, unequal counts. Shows three distinct
+    routes to a margin-minus-centre gradient: extra margin production,
+    centre loss or merging, and differential preservation. Count
+    inequality alone does not choose among them."""
+    centre = years * centre_rate * centre_preservation - centre_missing
+    margin = years * margin_rate * margin_preservation + margin_extra
+    return {"years": years, "centre_counted": centre,
+            "margin_counted": margin, "gradient": margin - centre,
+            "ratio": (margin / centre) if centre else None}
+
+
+RUBRIC_WEIGHTS = {1: 2, 2: 1, 3: 2, 4: 1, 5: 1, 6: 1, 7: 2, 8: 1, 9: 1, 10: 1}
+RUBRIC_CAPS = {4: 1, 8: 1}  # thickness distribution and spectral structure
+
+def rubric_report(scores):
+    """Explicit limits for the plus/minus 8 rule. The threshold is an
+    uncalibrated screening rule, not a probability and not calibrated on
+    a blind set. Reports the weighted total, the maximum attainable from
+    scored criteria, and the range still reachable from unscored
+    criteria, so a partial table can never masquerade as a verdict."""
+    total = 0; scored_max = 0
+    for crit, score in scores.items():
+        cap = RUBRIC_CAPS.get(crit, 2)
+        if abs(score) > cap:
+            raise ValueError(f"criterion {crit} capped at {cap}")
+        total += score * RUBRIC_WEIGHTS[crit]
+        scored_max += cap * RUBRIC_WEIGHTS[crit]
+    unscored_max = sum(RUBRIC_CAPS.get(c, 2) * RUBRIC_WEIGHTS[c]
+                       for c in RUBRIC_WEIGHTS if c not in scores)
+    verdict = ("annual_supported" if total >= 8 and not unscored_max else
+               "event_supported" if total <= -8 and not unscored_max else
+               "indeterminate")
+    return {"weighted_total": total, "scored_max": scored_max,
+            "unscored_range": unscored_max,
+            "reachable_range": (total - unscored_max, total + unscored_max),
+            "threshold": 8, "calibrated": False, "verdict": verdict}

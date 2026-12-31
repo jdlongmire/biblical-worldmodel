@@ -82,3 +82,19 @@ domains. None is established, by analogue alone, as the origin of the
 Green River or Suigetsu counts. The burden is deposit-specific
 discrimination under VAR-05, and VAR-09 registers predictions that can
 fail.
+
+## Extended development: production split and source leads
+
+Production is split into ordinary, episodic, Flood, and post-Flood
+terms with local time, preservation, missing, merged, and duplicated
+units, and facies or material caps (production_split in models,
+tested; VAR-11). Flood and post-Flood terms start at zero until
+evidenced in the target facies. Julien, Lan, and Berthault (1993),
+Hoskin (1997), and Berthault (1997) were dedup-checked against
+sources.bib; no duplicates added, and Hoskin's experimental scale
+limits bound transfer. Spencer (ICC 1998, pages 553-566 and 567-579)
+is credited with priority for the bombardment lead, including possible
+subduction-onset coupling, recorded as a testable lead whose heat cost
+falls under the Worraker (2018, 2019) thermal constraints in VAR-11.
+Clarey and Werner (2017) column volumes are not used as inputs until
+the underlying column data are obtained reproducibly.

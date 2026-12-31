@@ -90,3 +90,22 @@ delivered, at a rate the proposed interval allows, without double counting
 the same carbon across laminae. VAR-06 applies this to Green River oil
 shale, with derived per-area arithmetic and its density assumption stated
 there. The calculation is only as good as those inputs.
+
+## Extended development: scenarios, placeholder, stress test
+
+Suigetsu quantities are now explicit scenarios with shared parameters
+(models SUIGETSU_SHARED, tested): S38 duration estimate about 38,000
+varve years with counted and interpolated units reported separately
+(about 19,000 each as derived split, range 36,252 to 41,382); S40
+rounded 40,000 span as capacity test only; S50 basal-age marker near
+50 ka, neither duration nor count. The 50 to 60 kyr pre-Flood test
+window in the tables above is a capacity harness, distinct from the
+50,000 to 60,000 year terrestrial-age placeholder with unmeasured
+pre-Fall interval, which is not a lamina budget (VAR-01). The Green
+River six-million figure enters only as a conditional extrapolation
+stress test (green_river_stress_test): if the extrapolated total were
+treated as counted, excess 5,945,000 and multiplier 109.1 at 55 kyr.
+Direct tuff-bounded counts (1,238 and 1,661 laminae in 2002; 1,160 to
+1,568 in 1988) are separate observations and imply no total by
+themselves. The stress test is not a mechanism-defeat claim; defeat
+requires the deposit-specific tests in VAR-05, VAR-06, and VAR-09.

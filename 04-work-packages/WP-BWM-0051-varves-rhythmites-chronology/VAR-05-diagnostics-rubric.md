@@ -92,3 +92,19 @@ VAR-H07 requires it.
 - Analogue transfer: a mechanism demonstrated in a glacier-fed or tidal
   system does not transfer to a deep anoxic lake without a domain argument,
   and the reverse transfer is equally invalid.
+
+## Extended development: explicit limits of the plus/minus 8 rule
+
+The threshold is calibrated only by design, not by data. No blind
+calibration set has been run, so plus/minus 8 is an uncalibrated
+screening rule, not a probability, not a significance level, and not
+comparable across deposits with different scored criteria. Criteria are
+correlated (seasonal succession, composition cycling, and fabric often
+rise together), double weighting is judgement, and caps on criteria 4
+and 8 are judgement. Every application must publish the scoring table,
+the weighted total, the maximum attainable from scored criteria, and
+the reachable range from unscored criteria (rubric_report in models,
+tested). A partial table is always indeterminate. Calibration
+obligation: blind scoring of monitored modern lakes and independently
+dated event deposits, inter-observer agreement reported, threshold
+revised or retired on that evidence (VAR-H07).

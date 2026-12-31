@@ -139,3 +139,15 @@ but the obligation would transfer to the model undiminished and could not
 be discharged by relabelling. Success of VAR-P04 or VAR-P07 in either
 direction is evidence, credited symmetrically, and recorded with the same
 prominence whether welcome or not.
+
+## Extended development: discriminators added
+
+VAR-P01 now requires a missing, split, and merged unit census at each
+locality before lateral count comparison is scored. VAR-P02 requires
+the production split by term and locality, with material caps stated.
+VAR-H07 calibration must report inter-observer agreement and may revise
+or retire the plus/minus 8 threshold. Spencer bombardment coupling, if
+pursued, enters as a new registered hypothesis with impact flux,
+subduction timing, and Worraker heat budget as joint defeat criteria;
+it is not an auxiliary added after failure. Clarey and Werner
+quantitative use waits on reproducible column data.

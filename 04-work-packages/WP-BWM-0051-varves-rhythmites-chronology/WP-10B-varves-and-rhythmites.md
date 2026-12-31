@@ -155,3 +155,29 @@ pre-committed terms rather than post hoc ones.
 Doctrine (scenario retention or revision), public wording (default:
 nothing public), merge (not requested), and next-cycle commissioning are
 listed in VAR-10.
+
+## Extended development addendum, 2026-12-31
+
+Item 2 of the JD-confirmed five-PR disposition is executed in VAR-11.
+C10 is corrected on the primary abstract (GSA paper T244-1): laminae,
+margin 1,661 in 30 cm, centre 1,238 in 10 cm, 5 Fossil Basin
+localities, middle unit Fossil Butte Member; the Oard and Klevberg
+(2008) reversal and couplet label are preserved as documented
+secondary error, 1988 values are distinguished with 8.3 cm retained
+against 8.1, and the impossible 2002-via-Garner-1997 attribution is
+removed. Suigetsu S38, S40, and S50 scenarios share parameters with
+interpolation reported separately. The pre-Fall placeholder, the
+pre-Flood test window, and basal-age markers are distinguished
+throughout. The six-million figure is a conditional extrapolation
+stress test, separated from direct counts and from mechanism defeat.
+Production is split ordinary, episodic, Flood, and post-Flood with
+local time, preservation, missing and merged units, and material caps;
+unequal counts are reassessed under differential preservation. The
+plus/minus 8 rule is explicitly limited as uncalibrated screening.
+Source leads (Whitmore against Oard, Whitmore and Wise decay trace,
+Julien, Hoskin, and Berthault dedup, Spencer priority, Clarey and
+Werner reproducibility status, Worraker thermal constraints) are
+recorded with provenance and without importing author chronologies.
+Verdicts above stand with conditions explicit; adverse findings are
+preserved. Draft held; merge, publication, doctrine, and public
+wording gated to JD.

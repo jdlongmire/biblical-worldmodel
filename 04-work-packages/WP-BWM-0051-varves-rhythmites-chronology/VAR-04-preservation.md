@@ -60,3 +60,18 @@ which laminae are called annual because the chronology needs years or
 event deposits because the scenario needs speed, is prohibited; the rubric
 is calibrated on modern and independently dated archives before it is
 applied to contested ones.
+
+## Extended development: differential preservation
+
+Unequal counts between the same markers are reassessed under
+differential preservation (differential_preservation in models,
+tested). The Fossil Lake gradient, 1,238 centre to 1,661 margin
+laminae, is reachable over identical elapsed local time by extra
+margin production, by centre missing or merged units, by margin split
+units, or by preservation contrast. Count inequality alone chooses
+none of these. Required local checks before duration inference:
+missing, split, and merged unit census at each locality under a stated
+rule, with seasonal succession and event diagnostics by locality.
+Preservation probability, exposure count, and correlated-loss gaps
+must be stated per locality, not basin-wide, because margin and centre
+preservation differ by facies.

@@ -64,3 +64,21 @@
    source acquisition (obligations 3 and 4) as the next cycle, and whether
    thinx-003 adversarial review findings, once returned, are remediated in
    this branch or a successor.
+
+## Extended development obligations, 2026-12-31
+
+10. Obtain Buchheim and Biaggi (1988) printed abstract, GSA Abstracts
+    with Programs 20(7):A317, and confirm Lower Sandwich Horizon
+    locality details against the secondary transcription.
+11. Run missing, split, and merged unit census and seasonal succession
+    scoring at Fossil Basin centre and margin localities.
+12. Obtain Whitmore (2003) dissertation or peer-reviewed equivalent
+    before decisive use of decay timing bounds.
+13. Obtain Clarey and Werner column-level data as a reproducible
+    dataset before quantitative use of compiled volumes.
+14. Blind rubric calibration with inter-observer agreement; revise or
+    retire the plus/minus 8 threshold on that evidence.
+15. thinx-003 adversarial review of the revised head: re-requested on
+    Legate seat-ops; findings dispositioned in this branch when
+    returned. Draft, merge, publication, doctrine, and public wording
+    remain gated to JD.

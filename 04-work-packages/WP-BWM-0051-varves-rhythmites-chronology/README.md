@@ -94,3 +94,14 @@ WP-03, WP-04, WP-06, WP-08, and WP-10A in the originating plan were checked
 for actual artifact status; see VAR-10.
 
 Human-Curated, AI-Enabled (HCAE)
+
+## Extended development, 2026-12-31
+
+VAR-11 records execution of item 2 of the JD-confirmed five-PR
+disposition plus authorized source leads: C10 primary-identifier
+correction, Suigetsu scenario alignment, placeholder and test-window
+distinction, stress-test separation, production split with local time
+and material caps, differential-preservation reassessment, scoring
+limits, symmetric underdetermination table, and lead provenance.
+Tests: 17 of 17 pass by execution. Draft held; merge, publication,
+doctrine, and public wording gated to JD.

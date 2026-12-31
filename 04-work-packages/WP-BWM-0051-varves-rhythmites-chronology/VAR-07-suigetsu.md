@@ -119,3 +119,20 @@ verdict is indeterminate under the package rule, reported as such. The
 underlying evidence for annual attribution within stated uncertainty is
 strong and is credited in the text; the label follows the rule, not the
 impression. Scenario location unresolved pending the VAR-P04 test.
+
+## Extended development: scenario alignment
+
+The 38k, 40k, and 50k figures are distinct scenarios with shared
+parameters (SUIGETSU_SHARED in models, regression-tested). S38:
+duration estimate about 38,000 varve years, counted about 19,000 and
+interpolated about 19,000 reported separately as a derived split from
+the about 50 percent distinguishable fraction, range 36,252 to 41,382
+under interpolation uncertainty -4.6 to +8.9 percent. S40: rounded
+40,000 span, capacity test only, used in tests. S50: basal-age marker
+near 50 ka, a timescale position, not a duration and not a count; the
+former code label treating 50,000 as a Suigetsu count is removed.
+Capacity fit inside the 50 to 60 kyr pre-Flood test window remains
+arithmetic only and is distinct from the pre-Fall placeholder (VAR-01).
+Location, continuity, and the VAR-P04 boundary search remain open, with
+continuity within detection limits credited to the conventional
+reading and uranium-thorium discordance preserved.
